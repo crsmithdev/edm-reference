@@ -1,0 +1,503 @@
+{
+ "genres": {
+  "Acid techno": {
+   "page": "Acid techno",
+   "when": "Late 1980s, United Kingdom and United States",
+   "from": [
+    "Acid house",
+    "Techno",
+    "Trance",
+    "Hardcore"
+   ],
+   "to": [],
+   "def": "Techno that took the squelching synthesizer sound of Chicago acid house and set it against harder drums.",
+   "also": []
+  },
+  "Industrial techno": {
+   "page": "Industrial techno",
+   "when": "Late 1980s to early 1990s, United Kingdom, United States and Japan",
+   "from": [
+    "Techno",
+    "Industrial",
+    "Electronic",
+    "Industrial dance"
+   ],
+   "to": [],
+   "def": "Techno crossed with the bleak, noisy sound and look of early industrial music.",
+   "also": []
+  },
+  "Synthwave": {
+   "page": "Synthwave",
+   "when": "Mid to late 2000s, France and Western Europe",
+   "from": [
+    "Electronic",
+    "Synth-pop",
+    "New wave",
+    "1980s film soundtracks",
+    "Electro",
+    "Eurodisco",
+    "French house",
+    "Video game music",
+    "Italo disco",
+    "Chiptune"
+   ],
+   "to": [
+    "Darksynth",
+    "Dreamwave",
+    "Outrun",
+    "Scifiwave",
+    "Spacewave"
+   ],
+   "def": "Electronic music modelled on the soundtracks of 1970s and 1980s action, science fiction and horror films. It also borrows from the art and video games of the decade.",
+   "also": [
+    "retrowave"
+   ]
+  },
+  "Horrorcore": {
+   "page": "Horrorcore",
+   "when": "Early to mid 1980s, United States",
+   "from": [
+    "Shock rock",
+    "Horror fiction",
+    "Shock value",
+    "Hardcore hip-hop",
+    "Gangsta rap"
+   ],
+   "to": [],
+   "def": "Hip-hop built on horror imagery and dark, transgressive lyrics. It grew out of hardcore hip-hop and gangsta rap acts that began to write about the occult and psychological horror.",
+   "also": [
+    "horrorcore rap"
+   ]
+  },
+  "Dark ambient": {
+   "page": "Dark ambient",
+   "when": "Mid 1980s, Europe",
+   "from": [
+    "Ambient",
+    "Post-industrial",
+    "Drone",
+    "Noise"
+   ],
+   "to": [
+    "Dungeon synth",
+    "Neofolk",
+    "Black ambient",
+    "Isolationist ambient",
+    "Ritual ambient",
+    "Tribal ambient"
+   ],
+   "def": "Ambient music made of ominous drones and discordant overtones, with a gloomy, monumental atmosphere. First called ambient industrial.",
+   "also": []
+  },
+  "Trance": {
+   "page": "Trance music",
+   "when": "Late 1980s to early 1990s, Western Europe",
+   "from": [
+    "House",
+    "Techno",
+    "Acid house",
+    "Chill-out",
+    "Pop",
+    "Classical",
+    "Film score",
+    "Hardcore techno",
+    "New-age music",
+    "Detroit techno"
+   ],
+   "to": [
+    "Acid trance",
+    "Balearic trance",
+    "Goa trance",
+    "Hard trance",
+    "Progressive trance",
+    "Psychedelic trance",
+    "Tech trance",
+    "Uplifting trance",
+    "Vocal trance"
+   ],
+   "def": "Dance music at roughly 120 to 150 BPM with repeating melodic phrases. Tension builds across the track toward one or two peaks.",
+   "also": []
+  },
+  "Eurodance": {
+   "page": "Eurodance",
+   "when": "Late 1980s, Western Europe",
+   "from": [
+    "House",
+    "Techno",
+    "Hi-NRG",
+    "Pop",
+    "Eurodisco",
+    "Hip-hop",
+    "Disco"
+   ],
+   "to": [],
+   "def": "A mix of rap, techno and Eurodisco: rich sung vocals, sometimes rapped verses, strong bass and melodic synth hooks.",
+   "also": []
+  },
+  "Eurobeat": {
+   "page": "Eurobeat",
+   "when": "Mid 1980s, United Kingdom; late 1980s, Italy, West Germany and Japan",
+   "from": [
+    "Hi-NRG",
+    "Italo disco",
+    "Dance-pop",
+    "Synth-rock"
+   ],
+   "to": [],
+   "def": "Two related styles share the name: a British form of dance-pop influenced by Eurodisco, and a later, hi-NRG-driven form of Italo disco.",
+   "also": []
+  },
+  "Hard trance": {
+   "page": "Hard trance",
+   "when": "Early 1990s, Belgium, Germany and the Netherlands",
+   "from": [
+    "Trance",
+    "Hard house",
+    "Acid trance",
+    "New beat",
+    "Breakbeat hardcore"
+   ],
+   "to": [
+    "Hardstyle",
+    "Psychedelic trance",
+    "Tech trance",
+    "Uplifting trance",
+    "Happy hardcore",
+    "Mainstream hardcore"
+   ],
+   "def": "Trance with strong, hard kicks, resonant bass and extra reverb on the main beat. Its popularity peaked in the late 1990s.",
+   "also": []
+  },
+  "Psychedelic trance": {
+   "page": "Psychedelic trance",
+   "when": "Late 1990s, Goa (India) and Europe",
+   "from": [
+    "Trance",
+    "Psychedelia",
+    "Goa trance",
+    "Eurodance",
+    "Dream trance",
+    "Hard trance",
+    "Acid trance",
+    "Techno",
+    "New beat",
+    "Acid house",
+    "Psychedelic rock",
+    "Industrial"
+   ],
+   "to": [
+    "Psybient",
+    "Dark psytrance",
+    "Forest psytrance",
+    "Full-on",
+    "Progressive psytrance",
+    "Suomisaundi",
+    "Zenonesque"
+   ],
+   "def": "Trance built from fast riffs that stack into layered rhythms and melodies. Dark and forest psytrance are two of its subgenres.",
+   "also": [
+    "dark psytrance",
+    "forest psytrance",
+    "psytrance"
+   ]
+  },
+  "Amapiano": {
+   "page": "Amapiano",
+   "when": "Mid 2010s, South Africa (exact origin disputed)",
+   "from": [
+    "Kwaito",
+    "Gqom",
+    "Deep house",
+    "Jazz",
+    "Soul",
+    "Lounge"
+   ],
+   "to": [
+    "S’gija",
+    "Private School Piano",
+    "Quantum Sound",
+    "Bique",
+    "Afropiano",
+    "Bongopiano",
+    "Ojapiano",
+    "Popiano"
+   ],
+   "def": "A South African hybrid with synths and wide, percussive basslines. The name comes from the isiZulu word for “pianos”.",
+   "also": [
+    "south african amapiano"
+   ]
+  },
+  "Bossa nova": {
+   "page": "Bossa nova",
+   "when": "Late 1950s, South Zone of Rio de Janeiro, Brazil",
+   "from": [
+    "Samba",
+    "Jazz",
+    "Choro",
+    "Classical"
+   ],
+   "to": [
+    "Samba-jazz",
+    "Sambalanço",
+    "Sambass"
+   ],
+   "def": "A relaxed style of samba. Fingerstyle guitar carries a calm, syncopated version of the samba beat under unconventional chords.",
+   "also": []
+  },
+  "Grunge": {
+   "page": "Grunge",
+   "when": "Mid 1980s, Seattle, United States",
+   "from": [
+    "Alternative rock",
+    "Punk rock",
+    "Heavy metal",
+    "Garage rock",
+    "Indie rock",
+    "Hard rock",
+    "Noise rock"
+   ],
+   "to": [
+    "Bubblegrunge",
+    "Grungegaze",
+    "Nu metal",
+    "Post-grunge",
+    "Soft grunge",
+    "Zoomergaze"
+   ],
+   "def": "Alternative rock that fuses punk and heavy metal, with distorted guitar and introspective, angst-filled lyrics.",
+   "also": []
+  },
+  "Alternative rock": {
+   "page": "Alternative rock",
+   "when": "Late 1970s to early 1980s, United States and United Kingdom",
+   "from": [
+    "Punk rock",
+    "Post-punk",
+    "New wave",
+    "Hardcore punk",
+    "Power pop",
+    "Jangle pop"
+   ],
+   "to": [
+    "Britpop",
+    "College rock",
+    "Dream pop",
+    "Emo",
+    "Grunge",
+    "Indie rock",
+    "Math rock",
+    "Noise pop",
+    "Post-grunge",
+    "Post-rock",
+    "Shoegaze"
+   ],
+   "def": "A broad category of rock that grew from the independent underground of the 1970s and reached the mainstream in the 1990s.",
+   "also": [
+    "alternative"
+   ]
+  },
+  "Future bass": {
+   "page": "Future bass",
+   "when": "Early 2010s, Australia, United Kingdom and United States",
+   "from": [
+    "Purple sound",
+    "Dubstep",
+    "Trap",
+    "Footwork"
+   ],
+   "to": [
+    "Kawaii future bass",
+    "Futurecore"
+   ],
+   "def": "Elements of dubstep and EDM trap with warmer, less abrasive rhythms.",
+   "also": [
+    "kawaii future bass"
+   ]
+  },
+  "Dark wave": {
+   "page": "Dark wave",
+   "when": "Late 1970s to early 1980s, Europe",
+   "from": [
+    "New wave",
+    "Post-punk"
+   ],
+   "to": [
+    "Cold wave",
+    "Dark cabaret",
+    "Ethereal wave",
+    "Gothic rock",
+    "Neoclassical dark wave",
+    "Neofolk",
+    "Neue Deutsche Todeskunst"
+   ],
+   "def": "Dark, synthesizer-led music that came out of new wave and post-punk, mostly in minor keys.",
+   "also": [
+    "darkwave"
+   ]
+  },
+  "Industrial rock": {
+   "page": "Industrial rock",
+   "when": "Late 1970s to early 1980s, United States, United Kingdom and Germany",
+   "from": [
+    "Industrial",
+    "Rock",
+    "Post-punk",
+    "Experimental rock",
+    "Post-industrial",
+    "Noise rock",
+    "Post-hardcore",
+    "Noise"
+   ],
+   "to": [
+    "Industrial metal"
+   ],
+   "def": "A fusion of industrial music and rock.",
+   "also": []
+  },
+  "Glitchcore": {
+   "page": "Digicore",
+   "when": "Late 2010s to early 2020s, United States",
+   "from": [
+    "Hyperpop",
+    "Trap",
+    "Emo rap",
+    "Plugg",
+    "Cloud rap",
+    "Nightcore",
+    "Electronic",
+    "EDM",
+    "Dance"
+   ],
+   "to": [
+    "HexD",
+    "Jerk",
+    "Hyperplugg",
+    "Zoomergaze"
+   ],
+   "def": "Wikipedia covers glitchcore on its digicore page, as an offshoot of that internet style of hip-hop and electronic music. The lineage here is digicore’s.",
+   "also": []
+  }
+ },
+ "notes": {
+  "Warehouse Acid": {
+   "status": "coin",
+   "why": "No Wikipedia article uses this name, so it looks like a Suno coinage.",
+   "sound": "Hard, stripped techno with a 303 line doing the talking.",
+   "bpm": "138 to 150 BPM",
+   "groove": "Straight four-on-the-floor, little swing",
+   "kit": "Distorted kick, squelching 303, metallic hats",
+   "mood": "Sweaty, hypnotic, relentless",
+   "with": "Anthem Outrun for melody; Dreadwave for menace"
+  },
+  "Anthem Outrun": {
+   "status": "coin",
+   "why": "No Wikipedia article uses this name, so it looks like a Suno coinage.",
+   "sound": "Night-drive synthwave pushed toward a big, dark hook.",
+   "bpm": "100 to 125 BPM",
+   "groove": "Steady drive with heavy pumping",
+   "kit": "Saw bass, gated snare, wide leads",
+   "mood": "Defiant, nocturnal, nostalgic",
+   "with": "Warehouse Acid for force; Cryptcore for horror"
+  },
+  "Cryptcore": {
+   "status": "coin",
+   "why": "No Wikipedia article uses this name, so it looks like a Suno coinage.",
+   "sound": "Slow horror rap over a broken piano and a cold drone.",
+   "bpm": "70 to 95 BPM",
+   "groove": "Heavy, half-time hip-hop",
+   "kit": "Detuned piano, sub-bass, tape noise",
+   "mood": "Claustrophobic, morbid",
+   "with": "Dreadwave for texture; Neon Industrial for bite"
+  },
+  "Arena Horrorcore": {
+   "status": "coin",
+   "why": "No Wikipedia article uses this name, so it looks like a Suno coinage.",
+   "sound": "Horror rap scaled up to film-trailer size.",
+   "bpm": "75 to 150 BPM, counted in half or full time",
+   "groove": "Big half-time hits",
+   "kit": "Eerie synths, orchestral stabs, wide drums",
+   "mood": "Menacing, theatrical",
+   "with": "Eurotrance for speed; Anthem Outrun for hooks"
+  },
+  "Eurotrance": {
+   "status": "real",
+   "why": "Wikipedia redirects this name to its list of trance genres.",
+   "sound": "Bright, fast trance with a pop hook on top.",
+   "bpm": "136 to 145 BPM",
+   "groove": "Four-on-the-floor with offbeat bass",
+   "kit": "Supersaws, plucked arpeggios, claps",
+   "mood": "Euphoric, direct",
+   "with": "Vocafuture for sparkle; Arena Horrorcore for contrast"
+  },
+  "Cyber Darkpsy": {
+   "status": "unsure",
+   "why": "Dark psytrance is real. This exact name is not confirmed as its own style.",
+   "sound": "Fast, eerie psytrance with a machine voice.",
+   "bpm": "148 to 160 BPM",
+   "groove": "Rolling sixteenth-note bass",
+   "kit": "FM zaps, robotic voices, dense effects",
+   "mood": "Disorienting, cold",
+   "with": "Warehouse Acid for grit; Dreadwave for space"
+  },
+  "Amapiano": {
+   "status": "real",
+   "why": "An established South African genre with its own Wikipedia article.",
+   "sound": "Unhurried house where the log drum carries the bassline.",
+   "bpm": "110 to 115 BPM",
+   "groove": "Shuffling shakers, late bass accents",
+   "kit": "Log drum, soft keys, shakers",
+   "mood": "Warm, patient, social",
+   "with": "Bossa Nova for chords"
+  },
+  "Bossa Nova": {
+   "status": "real",
+   "why": "An established Brazilian genre with its own Wikipedia article.",
+   "sound": "Quiet, syncopated guitar and voice with rich chords.",
+   "bpm": "110 to 140 BPM, felt slowly",
+   "groove": "Soft samba pulse",
+   "kit": "Nylon-string guitar, brushed drums, hushed voice",
+   "mood": "Intimate, wistful",
+   "with": "Amapiano for low end; Slowgrunge for a strange one"
+  },
+  "Slowgrunge": {
+   "status": "coin",
+   "why": "No Wikipedia article uses this name, so it looks like a Suno coinage.",
+   "sound": "Grunge at a crawl: quiet verses, thick choruses.",
+   "bpm": "65 to 90 BPM",
+   "groove": "Loose and heavy, behind the beat",
+   "kit": "Fuzzy guitars, roomy drums",
+   "mood": "Weary, sullen",
+   "with": "Dreadwave for atmosphere"
+  },
+  "Vocafuture": {
+   "status": "coin",
+   "why": "No Wikipedia article uses this name, so it looks like a Suno coinage.",
+   "sound": "Sugary future bass with a synthetic voice and glitch edits.",
+   "bpm": "140 to 170 BPM",
+   "groove": "Half-time drops with stutters",
+   "kit": "Vocal synth, detuned chords, game bleeps",
+   "mood": "Hyper, cute, frantic",
+   "with": "Eurotrance for drive"
+  },
+  "Dreadwave": {
+   "status": "coin",
+   "why": "No Wikipedia article uses this name, so it looks like a Suno coinage.",
+   "sound": "Horror-film drone with a dark wave pulse underneath.",
+   "bpm": "Free, or 80 to 110 BPM",
+   "groove": "Little or no beat",
+   "kit": "Low drones, cold synths, distant voices",
+   "mood": "Dread, isolation",
+   "with": "Cryptcore for a voice; Warehouse Acid for a beat"
+  },
+  "Neon Industrial": {
+   "status": "coin",
+   "why": "No Wikipedia article uses this name, so it looks like a Suno coinage.",
+   "sound": "Synthwave with the polish scraped off and guitars added.",
+   "bpm": "100 to 130 BPM",
+   "groove": "Stomping, mechanical",
+   "kit": "Gated snare, distorted bass, metal hits",
+   "mood": "Hostile, glossy, urban",
+   "with": "Anthem Outrun for melody"
+  }
+ }
+}
