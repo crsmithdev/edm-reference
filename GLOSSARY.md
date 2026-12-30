@@ -23,13 +23,25 @@ A non-electronic wheel genre. It keeps its name, prompt and samples, and exists 
 ## Techniques
 
 **Technique**:
-A reusable structure, bassline, drum pattern or sound that genres link to. It carries prompt words, a recipe and an example.
+A reusable structure, chord progression, bassline, drum pattern or sound that genres link to. It carries prompt words, a recipe and an example.
 
 **Recipe**:
 The DAW instructions for a technique, in general synth terms with real values.
 
 **Pattern**:
 The MIDI notes of a technique, playable on the page.
+
+**Chord progression**:
+A technique written in Roman numerals. The page names its chords in the chosen key and plays them there.
+
+**Instrument**:
+A drum machine, synth, sampler, effect or hand drum, with its background and how to get its sound. It has no notes of its own.
+
+**Kind**:
+The group of a technique or instrument inside its section, such as "Fills" or "Bass synths". A genre has a family instead.
+
+**Toolkit**:
+The techniques and instruments that a genre page offers.
 
 ## Examples
 

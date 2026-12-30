@@ -1,0 +1,39 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Users
+
+One person, who makes electronic tracks in Suno and rebuilds electronic sounds in a DAW. The page is private.
+They do three jobs with equal weight: browse and listen across genres, build a Suno prompt, and read one genre in depth.
+
+## Product Purpose
+
+A reference of 760 electronic genres with full entries, 939 genres from Suno's wheel, 154 playable techniques and 57 instruments. Success is a
+prompt to paste into Suno, or a sound understood well enough to rebuild.
+
+## Positioning
+
+The page interleaves the prompts of several genres and techniques, one item from each in turn, and shows which genre
+each word came from. Each fact links to its source, and thin sources are stated.
+
+## Operating Context
+
+A desktop browser beside Suno or a DAW, often in a short window (about 1280 by 613 CSS pixels). Phones are second.
+
+## Capabilities and Constraints
+
+- Static page with no server: one `index.html` with its data, plus local clips. `bun build/page.ts` builds it.
+- 568 local clips, Web Audio playback of 154 patterns, MIDI download, one search over all things, light and dark modes.
+- The blend rule stays: one item from each in turn, repeats skipped, only the first tempo and key kept, 1,000 characters.
+- Every prompt shows if it is tested. Producer templates and unheard clips are labelled as such.
+- Words are defined in `GLOSSARY.md`.
+
+## Evidence on Hand
+
+Known faults of the first design, from the user on 2026-12-30: too little room for the list and entry, genres hard to
+find and compare, and a flat, dull look.

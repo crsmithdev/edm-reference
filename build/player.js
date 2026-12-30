@@ -1,7 +1,7 @@
 // The note data of a technique, the Web Audio player and the MIDI export. The player and the export both read notesOf.
 // A note is [start, length, MIDI pitch, velocity]; start and length are in sixteenth notes.
 const ACCENT = 110; // a velocity from here up is an accent
-const DRUMS = { kick: 1, snare: 1, hat: 1, ohat: 1, roll: 1, clap: 1, rim: 1, ride: 1, tom: 1 };
+const DRUMS = { kick: 1, snare: 1, hat: 1, ohat: 1, roll: 1, clap: 1, rim: 1, ride: 1, tom: 1, crash: 1, shaker: 1, perc: 1, cowbell: 1 };
 
 /** One list of notes per part, over the whole technique. A technique with sections lays its parts out bar by bar. */
 function notesOf(tech) {
@@ -123,18 +123,21 @@ function play(tech, fromBar, loop, onEnd) {
   const drum = {
     kick: (at, v, to) => tone("sine", 150, at, 0.35, env(at, v, 0.35, to)).frequency.exponentialRampToValueAtTime(45, at + 0.1),
     hardkick: (at, v, to, pitch, length) => tone("sine", hz(pitch) * 6, at, length, env(at, v, length * 1.5, to)).frequency.exponentialRampToValueAtTime(hz(pitch), at + 0.06),
-    snare: (at, v, to) => { hiss(at, 0.16, "bandpass", 1800, v, to); tone("triangle", 185, at, 0.1, env(at, v * 0.5, 0.1, to)); },
+    // written at MIDI pitch 38; another pitch tunes the drum, as in a roll that climbs
+    snare: (at, v, to, pitch) => { const tune = 2 ** ((pitch - 38) / 12); hiss(at, 0.16, "bandpass", 1800 * tune, v, to); tone("triangle", 185 * tune, at, 0.1, env(at, v * 0.5, 0.1, to)); },
     // noise held at one level, then cut off
-    gated: (at, v, to) => {
+    gated: (at, v, to, pitch) => {
       const gate = node("createGain", { gain: 0 }, to);
       gate.gain.setValueAtTime(v * 0.5, at);
       gate.gain.setValueAtTime(0, at + 0.28);
       const source = node("createBufferSource", { buffer: noise }, node("createBiquadFilter", { type: "bandpass", frequency: 1500, Q: 0.5 }, gate));
       source.start(at, Math.random() * 0.5, 0.3);
-      drum.snare(at, v, to);
+      drum.snare(at, v, to, pitch);
     },
     hat: (at, v, to) => hiss(at, 0.05, "highpass", 7000, v * 0.45, to),
     ohat: (at, v, to) => hiss(at, 0.22, "highpass", 7000, v * 0.4, to),
+    crash: (at, v, to) => hiss(at, 0.95, "highpass", 4500, v * 0.35, to),
+    shaker: (at, v, to) => hiss(at, 0.07, "bandpass", 6500, v * 0.35, to),
     ride: (at, v, to) => { hiss(at, 0.5, "highpass", 6000, v * 0.2, to); tone("square", 5200, at, 0.3, env(at, v * 0.04, 0.3, to)); },
     clap: (at, v, to) => { for (const [late, length] of [[0, 0.02], [0.012, 0.02], [0.024, 0.18]]) hiss(at + late, length, "bandpass", 1300, v * 1.2, to); },
     rim: (at, v, to) => tone("triangle", 820, at, 0.05, env(at, v * 0.6, 0.05, to)),
@@ -190,7 +193,7 @@ function play(tech, fromBar, loop, onEnd) {
     const accent = v.sound === "acid" && vel >= ACCENT;
     const level = (v.sound === "reese" ? 0.3 : 0.28) * (accent ? 1.35 : 1);
     for (const o of voice.oscillators.slice(0, v.sound === "reese" ? 2 : 1))
-      slideIn ? o.frequency.setTargetAtTime(hz(pitch), at, v.glide / 3) : o.frequency.setValueAtTime(hz(pitch), at);
+      slideIn ? o.frequency.setTargetAtTime(hz(pitch), at, (v.glide ?? 0.04) / 3) : o.frequency.setValueAtTime(hz(pitch), at);
     if (!slideIn) {
       voice.gate.gain.setTargetAtTime(level, at, 0.003);
       for (const f of voice.filters) {

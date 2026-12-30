@@ -25,6 +25,14 @@ Turn the approved mock (`mock/`) into a comprehensive EDM reference. Words are d
 16. The mock's 12 sound notes and 18 lineages return to the page.
 17. Hip-hop, R&B and rock styles get no full entry. Clips stay out of git. A clip whose license tags disagree is replaced.
 
+## Settled at the redesign
+
+18. Sections: Genres, Suno wheel, Structures, Chords, Basslines, Drums, Sounds, Instruments. This replaces the tabs of 9 and the look of 10. The look takes the line map's type, pills and family bullets, the deck's player, table and entry, and a Palenight palette (`docs/mocks/redesign/README.md`).
+19. The toolkit (`data/toolkit/*.ts`) holds the chords, instruments and added patterns as short step strings that `build/patterns.ts` turns into notes. `data/techniques.json` keeps the first 41 techniques.
+20. An instrument gives its background, how to get its sound, and records that used it. It plays a technique of the reference where one shows the sound.
+21. A genre shows the techniques written for it and the instruments its own text names. A section with fewer than two adds the techniques most common in the family, labelled as such.
+22. Facts and records come only from a source that was opened. Steps, voicings and bar counts are templates written for this reference, and the page says so.
+
 ## Milestone 1: sample, then stop
 
 - The genre inventory: `data/inventory.json`, every electronic genre with its sources, synonyms, wheel match and full or thin status.
