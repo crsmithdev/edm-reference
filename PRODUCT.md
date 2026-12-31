@@ -37,7 +37,8 @@ A desktop browser beside a DAW, often in a short window (about 1280 by 613 CSS p
 - The user can judge a clip or a prompt on the page and export the verdicts to `data/review.json`.
 - Every prompt shows if it is tested. Producer templates and unheard clips are labelled as such.
 - The values of a recipe move with sliders, and twelve concepts each have a figure to try.
-- 577 genres have a sourced year range and 516 a place. 278 have a history and production facts read from their own article.
+- 577 genres have a sourced year range and 516 a place. 510 have history or production facts: 278 read from their
+  own article, 232 from pages about a related genre or scene.
   22 scenes, from Kingston to Johannesburg, link the genres to places, people and labels.
 - Words are defined in `GLOSSARY.md`.
 

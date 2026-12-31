@@ -1723,6 +1723,13 @@
   ],
   "palette": [
    [
+    "One guide separates hard techno from fast techno by sound: a 145 BPM track with clean kicks and a hypnotic, minimal feel counts as fast techno.",
+    [
+     "fpms-hard-techno"
+    ],
+    "but the kicks are clean and the sound is hypnotic and minimal"
+   ],
+   [
     "Clipped kicks, industrial metal hits, rave stabs, screeching synths, shouted or spoken vocal hooks.",
     []
    ]
@@ -4620,17 +4627,41 @@
   ],
   "tempo": [
    [
-    "No source opened gives a tempo.",
-    []
+    "Splice says the tempo often runs from 130 to 160 BPM.",
+    [
+     "splice-funk"
+    ],
+    "Its tempo often ranges between 130 - 160 BPM"
    ]
   ],
   "groove": [
+   [
+    "Many tracks use off-kilter percussion and kicks that come from house.",
+    [
+     "btr-phonk"
+    ],
+    "Many mix off-kilter percussion, Portuguese vocal fragments, aggressive compression, house-derived kicks"
+   ],
+   [
+    "The style combines funk and phonk, and takes the tamborzão beat into the mix.",
+    [
+     "splice-funk"
+    ],
+    "namely the tamborzão beat and the maximalist, blown-out mixing aesthetic"
+   ],
    [
     "Syncopated funk kick pattern with gaps, hard claps, and a cowbell riff that doubles the rhythm.",
     []
    ]
   ],
   "palette": [
+   [
+    "The energy stays at maximum, with sirens, gun cocks, metallic hits, risers and vocal chops.",
+    [
+     "splice-funk"
+    ],
+    "employs sirens, gun cocks, metallic hits, and risers"
+   ],
    [
     "Clipped distorted 808 bass, pitched 808 cowbell, chopped Portuguese vocal shouts, sirens and risers.",
     []
@@ -4755,6 +4786,13 @@
      "mubert-phonk",
      "wp-phonk"
     ]
+   ],
+   [
+    "A Native Instruments tutorial uses 117 BPM for its example track.",
+    [
+     "mubert-phonk"
+    ],
+    "step-by-step production tutorial builds its example at 117 BPM"
    ]
   ],
   "groove": [
@@ -4764,6 +4802,20 @@
    ]
   ],
   "palette": [
+   [
+    "The pitched 808 cowbell carries the melody, over Memphis vocal samples and a bass turned up until it distorts.",
+    [
+     "mubert-phonk"
+    ],
+    "made the cowbell the lead melody and turned the bass up until"
+   ],
+   [
+    "The 808 cowbell's two pitches fall a little short of a perfect fifth, so it always sounds slightly out of tune. That unease is the hook.",
+    [
+     "mubert-phonk"
+    ],
+    "It sounds slightly out of tune with everything, forever."
+   ],
    [
     "Pitched 808 cowbell melody, distorted 808 bass, Memphis rap vocal chops, tape grit and bitcrushing.",
     []
@@ -5165,6 +5217,13 @@
     [
      "wp-funk-carioca"
     ]
+   ],
+   [
+    "Young people who live in and go out in São Paulo's outskirts create and develop it as the funk of the baile.",
+    [
+     "s2-g1"
+    ],
+    "explorado por jovens que moram e frequentam as periferias paulistanas"
    ]
   ],
   "to": [
@@ -5186,6 +5245,20 @@
    ]
   ],
   "palette": [
+   [
+    "Tools of the style include piano, synthesizer, sampler and computer.",
+    [
+     "wp-funk-carioca"
+    ],
+    "instruments used in mandelão are the piano, synthesizer, sampler"
+   ],
+   [
+    "This is the baile version of funk, apart from the streaming mainstream: it works noise into music and carries heavier lyrics.",
+    [
+     "s2-g1"
+    ],
+    "além de ser acompanhado por letras mais pesadas"
+   ],
    [
     "Overdriven kick, dry vocal chops, a thin piano or synth loop, sharp high beeps.",
     []
@@ -5718,6 +5791,13 @@
   ],
   "palette": [
    [
+    "Tracks do not use vocals; speech and other samples usually come from films, especially horror films, or occasionally from other tracks.",
+    [
+     "wp-trance-list"
+    ],
+    "Does not use vocals, though sampling is common"
+   ],
+   [
     "Short distorted kick, rolling 16th bass, horror film samples, squelching FM and acid effects, dark drones.",
     []
    ]
@@ -5828,8 +5908,15 @@
   ],
   "origin": [
    [
-    "No source opened gives a place or date of origin.",
+    "No source opened gives a date of origin.",
     []
+   ],
+   [
+    "Wikipedia's list of trance genres places full-on in Israel and also names it Israeli full-on.",
+    [
+     "wp-trance-list"
+    ],
+    "full-on psytrance, full-on trance, Israeli full-on Israel"
    ]
   ],
   "to": [
@@ -5849,11 +5936,32 @@
   ],
   "groove": [
    [
+    "Unlike a typical straight psytrance bassline, the full-on bassline moves over various notes across a few octaves, which makes its own rhythm and melody.",
+    [
+     "psytranceguide"
+    ],
+    "bassline plays on various notes across a few octaves"
+   ],
+   [
     "Kick on every beat with a crisp rolling bass in the three gaps, and bright builds into peaks.",
     []
    ]
   ],
   "palette": [
+   [
+    "The style draws mainly on radio-friendlier genres such as nitzhonot and Eurodance, with futuristic melodies, vocals and occasional electric guitar.",
+    [
+     "wp-trance-list"
+    ],
+    "radio-friendly genres such as nitzhonot and Eurodance, futuristic melodies"
+   ],
+   [
+    "Night full-on keeps the fast bass and leads of full-on but has a darker mood and twisted, synthetic sounds.",
+    [
+     "psytranceguide"
+    ],
+    "but with a darker vibe and twisted, synthetic sounds"
+   ],
    [
     "Tight kick, galloping 16th bass, melodic synth leads, acid squelches, spoken film samples, risers.",
     []
@@ -6232,10 +6340,17 @@
   ],
   "origin": [
    [
-    "No source opened gives a separate place or date. Psytrance grew out of Goa trance.",
+    "No source opened gives a separate date. Psytrance grew out of Goa trance.",
     [
      "wp-psytrance"
     ]
+   ],
+   [
+    "Progressive psytrance traces its heritage to minimal techno, tech and minimal house, and the list places it in Germany, Norway, Denmark and Sweden.",
+    [
+     "wp-trance-list"
+    ],
+    "traced back to the developments of minimal techno, tech, and minimal house"
    ]
   ],
   "from": [
@@ -6261,6 +6376,13 @@
    ]
   ],
   "palette": [
+   [
+    "Progressive psytrance joins a minimal-sounding progressive electronic style with the complex developments of psychedelic music.",
+    [
+     "wp-trance-list"
+    ],
+    "elements of minimal sounding progressive electronic music and complex developments"
+   ],
    [
     "Deep bass, short psychedelic stabs, delayed percussion, wide atmospheres, sparse vocal fragments.",
     []
@@ -7307,6 +7429,20 @@
     [
      "wp-trance"
     ]
+   ],
+   [
+    "AllMusic states that progressive trance became the sound of dance floors worldwide by the end of the millennium, with a more commercial, chart-oriented approach.",
+    [
+     "wp-trance"
+    ],
+    "became the sound of the world's dance floors by the end of the millennium"
+   ],
+   [
+    "A Beatportal piece argues that many releases now labelled progressive trance have lost the original ethos, and that deep trance is closer to the roots.",
+    [
+     "bpt-rdh-trance"
+    ],
+    "no longer have the original ethos of this sub-genre"
    ]
   ],
   "from": [
@@ -7340,6 +7476,13 @@
     [
      "wp-trance"
     ]
+   ],
+   [
+    "Progressive trance first differs from regular trance by having more breakdowns, a less acid sound and bass chord changes that make a repeating lead synth seem to progress.",
+    [
+     "wp-trance-list"
+    ],
+    "bass chord changes that gave the repeating lead synth a feeling"
    ],
    [
     "Warm pads, plucked arpeggios, a soft supersaw lead and filtered sweeps.",
@@ -7612,6 +7755,13 @@
     [
      "wp-trance"
     ]
+   ],
+   [
+    "It joins the progressive elements of trance with pop music.",
+    [
+     "wp-trance"
+    ],
+    "vocal trance \"combines [trance's] progressive elements with pop music\""
    ],
    [
     "Supersaw chords, piano, pads and plucks under the voice.",
@@ -8411,6 +8561,13 @@
     [
      "nlwp-industrial-hardcore"
     ]
+   ],
+   [
+    "In the Netherlands, room for experiments that lead to industrial hardcore opens once gabber house passes its commercial peak and turns more underground.",
+    [
+     "nlwp-industrial-hardcore"
+    ],
+    "ontstond er meer ruimte voor experimenten met de muziek"
    ]
   ],
   "from": [
@@ -8444,6 +8601,13 @@
     [
      "nlwp-industrial-hardcore"
     ]
+   ],
+   [
+    "The industrial hardcore influence heard in aggrotech is a straight Roland TR-909 techno kick and oscillator sounds, especially Roland JP-8000 supersaw leads.",
+    [
+     "wp-aggrotech"
+    ],
+    "especially Supersaw leads from Roland JP-8000"
    ]
   ],
   "structureNote": "A common template written for this page. The bar counts are not from a source.",
@@ -9109,6 +9273,20 @@
     [
      "wp-happy-hardcore"
     ]
+   ],
+   [
+    "It comes out of hardcore techno, breakbeat and Hi-NRG.",
+    [
+     "lsa"
+    ],
+    "Originating from Hardcore Techno, Breakbeat and Hi-NRG."
+   ],
+   [
+    "From the early 2000s it is the modern UK form of happy hardcore, usually quicker and more freeform, with a cleaner production.",
+    [
+     "hdrr-hh"
+    ],
+    "emerged in the UK from the early 2000s - typically faster, cleaner-produced"
    ]
   ],
   "from": [
@@ -9134,6 +9312,20 @@
    ]
   ],
   "palette": [
+   [
+    "The sound has harsh basslines and powerful synth breakdowns, often with high-pitched vocals that give a cartoon-like feel.",
+    [
+     "lsa"
+    ],
+    "powerful synthesiser-based breakdowns often with high-pitched vocals giving a cartoonish feel"
+   ],
+   [
+    "It keeps the uplifting, vocal-led spirit of happy hardcore.",
+    [
+     "hdrr-hh"
+    ],
+    "keeping the vocal-driven, uplifting spirit of the original"
+   ],
    [
     "Supersaw leads, piano chords, euphoric sung vocals, rave stabs, noise risers.",
     []
@@ -9246,6 +9438,20 @@
     [
      "wp-hard-house"
     ]
+   ],
+   [
+    "Hard house has its direct roots mainly in techno from Germany and Belgium, and also in US house built on disco samples, handbag house and early trance.",
+    [
+     "wp-hard-house"
+    ],
+    "immediate roots primarily in Belgian and German techno"
+   ],
+   [
+    "Hardbag, whose craze had faded by early 1997, is an influence on UK hard house.",
+    [
+     "wp-hardbag"
+    ],
+    "Hardbag created an influence on UK hard house"
    ]
   ],
   "from": [
@@ -9281,6 +9487,13 @@
    ]
   ],
   "palette": [
+   [
+    "Hard house is defined by aggressive sounds and distorted beats, and the hoover is one of its most recognizable sounds.",
+    [
+     "wp-trouse"
+    ],
+    "is defined by its aggressive sounds and distorted beats"
+   ],
    [
     "Offbeat bass stabs, hoovers, horns, long tense string note, vocal hooks, crowd samples.",
     []
@@ -9405,11 +9618,39 @@
   ],
   "groove": [
    [
+    "Jump-up drums are hard, compressed and overdriven, and the arrangement puts a big emphasis on fills and drops.",
+    [
+     "lsa"
+    ],
+    "Drums are hard, compressed and overdriven. There is a big emphasis"
+   ],
+   [
+    "Jump-up patterns often put an 1980s-style snare on beats two and four.",
+    [
+     "s2-splice-dnb"
+    ],
+    "often feature an '80s-style snare on the two and four beats"
+   ],
+   [
     "Two-step drum and bass beat with hard, compressed drums and big fills; the bass answers itself in call and response.",
     []
    ]
   ],
   "palette": [
+   [
+    "Jump-up tracks are mainly instrumental or carry only short vocal samples. Robotic heavy bass leads answer each other in talk and response patterns.",
+    [
+     "lsa"
+    ],
+    "Tracks are mainly instrumental or feature short vocal samples"
+   ],
+   [
+    "Jump-up bass lines are playful and wobbling.",
+    [
+     "s2-splice-dnb"
+    ],
+    "jump-up features playful, wob-style basslines"
+   ],
    [
     "Robotic talking bass, sub, short vocal samples, simple short melodies.",
     []
@@ -10576,6 +10817,13 @@
    [
     "No source opened names a place.",
     []
+   ],
+   [
+    "The roots of bass house are in house, UK bass, riddim, breakbeat music and fidget house.",
+    [
+     "lsa"
+    ],
+    "Originating from House, UK Bass, Breaks, Riddim and Fidget House."
    ]
   ],
   "from": [
@@ -10608,11 +10856,32 @@
   ],
   "groove": [
    [
+    "Bass house pairs jacking grooves with heavy basslines.",
+    [
+     "lsa"
+    ],
+    "heavy basslines, jackin' grooves heavy distortion"
+   ],
+   [
     "Punchy four-on-the-floor kick, clap on two and four, jacking swung bass phrases that answer the kick.",
     []
    ]
   ],
   "palette": [
+   [
+    "The sound uses heavy distortion, chopped vocals and fidget house sounds.",
+    [
+     "lsa"
+    ],
+    "heavy distortion, vocal chops and fidget sounds"
+   ],
+   [
+    "Bass house borrows growls from dubstep and bass music, yet much of it still favours the low frequencies and a deeper bass tone.",
+    [
+     "edmprod-genres"
+    ],
+    "a lot of bass house is still focused on the low end"
+   ],
    [
     "Distorted modulated bass, chopped vocals, short synth stabs, risers.",
     []
@@ -11125,6 +11394,20 @@
     [
      "wp-electro-house"
     ]
+   ],
+   [
+    "Dutch house takes influence from Detroit techno, hip hop and other urban music styles.",
+    [
+     "wp-electro-house"
+    ],
+    "Influences on the subgenre include Detroit techno, hip hop"
+   ],
+   [
+    "One school's genre list names fidget house, hardcore and Latin music, as well as Detroit techno and hip hop, among the roots of Dutch house.",
+    [
+     "lsa"
+    ],
+    "Originating from Fidget-Electro House, Hardcore, Detroit Techno, Hip-Hop"
    ]
   ],
   "from": [
@@ -11429,6 +11712,13 @@
    [
     "No source opened gives a city or an exact year.",
     []
+   ],
+   [
+    "Fidget house takes influence from hip hop, kuduro, Baltimore club, Detroit techno and Chicago house.",
+    [
+     "wp-electro-house"
+    ],
+    "influences from Chicago house, Detroit techno, Baltimore club, Kuduro"
    ]
   ],
   "from": [
@@ -11456,6 +11746,13 @@
     ]
    ],
    [
+    "Fidget house has an erratic, bouncing feel built around a repetitive bass line and a hypnotic beat.",
+    [
+     "wp-trouse"
+    ],
+    "based around a repetitive bass line, and hypnotic beat"
+   ],
+   [
     "Swung hats and sudden stops before the drop.",
     []
    ]
@@ -11466,6 +11763,13 @@
     [
      "wp-electro-house"
     ]
+   ],
+   [
+    "Fidget house uses squeaky lead synths with a lot of definition in the high end.",
+    [
+     "edmprod-genres"
+    ],
+    "featured squeaky lead synths with a lot of top-end definition"
    ]
   ],
   "structure": [
@@ -12870,10 +13174,17 @@
   ],
   "origin": [
    [
-    "No source opened gives a place or a date for melodic house itself. Wikipedia lists it as a later form of progressive house, which began in the United Kingdom in the early 1990s.",
+    "No source opened gives a place for melodic house itself. Wikipedia lists it as a later form of progressive house, which began in the United Kingdom in the early 1990s.",
     [
      "wp-progressive-house"
     ]
+   ],
+   [
+    "Melodic house derives from progressive house and also has roots in the deep house scene of the early 2010s.",
+    [
+     "wp-house-styles"
+    ],
+    "also draws its roots in the early 2010s deep house scene"
    ]
   ],
   "from": [
@@ -12894,15 +13205,36 @@
     [
      "lsa"
     ]
+   ],
+   [
+    "Melodic house stays around 120 BPM.",
+    [
+     "wp-house-styles"
+    ],
+    "The tempo of the genres stays around 120 bpm"
    ]
   ],
   "groove": [
+   [
+    "Melodic house keeps a house structure and is more beat-oriented than melodic techno.",
+    [
+     "wp-house-styles"
+    ],
+    "thus remains more beat-oriented, retaining house structure"
+   ],
    [
     "Steady four-on-the-floor with a soft kick, light offbeat hats and a bass that moves with the chords under rolling arpeggios.",
     []
    ]
   ],
   "palette": [
+   [
+    "Melodic house arrangements can be sparse or very full, with fluid melodies over a repetitive 4x4 beat.",
+    [
+     "lsa"
+    ],
+    "Melodic house can be minimal or maximal"
+   ],
    [
     "Arpeggiated synths, wide pads, piano or pluck motifs, airy vocal fragments and long reverb tails.",
     []
@@ -13308,11 +13640,25 @@
   ],
   "groove": [
    [
+    "Beats are stronger than in Brazilian bass, and songs open without a clap.",
+    [
+     "wp-house-styles"
+    ],
+    "the songs are lacking in clap at the beginning"
+   ],
+   [
     "Strong four-on-the-floor kick with a bouncing, plucked bass on the gaps and a snare or clap held back at the start.",
     []
    ]
   ],
   "palette": [
+   [
+    "Melodies are more elaborate than in Brazilian bass.",
+    [
+     "wp-house-styles"
+    ],
+    "even more elaborate melodies than their Brazilian version"
+   ],
    [
     "Punchy pitched bass plucks, a simple minor-key lead, filtered pop vocals and short risers.",
     []
@@ -14145,11 +14491,25 @@
   ],
   "groove": [
    [
+    "Its tempo, drum patterns and overall arrangement are much like those of original dubstep.",
+    [
+     "edmprod-genres"
+    ],
+    "you'll find a lot of similarities between Brostep and original Dubstep"
+   ],
+   [
     "Half-time drums with the snare on beat 3, and bass phrases that answer each other in the drops.",
     []
    ]
   ],
   "palette": [
+   [
+    "Simon Reynolds says that as the audience and venues grew, distorted bass riffs gradually took the place of sub-bass. They sit roughly where a heavy metal guitar does.",
+    [
+     "wp-dubstep"
+    ],
+    "sub-sonic content was gradually replaced by distorted bass riffs"
+   ],
    [
     "Growling and screeching mid-range bass, wobble, vocal shots, risers, big snare.",
     []
@@ -14266,6 +14626,13 @@
     [
      "soundbridge-darkstep"
     ]
+   ],
+   [
+    "Darkstep arises when producers mix darkcore, itself a direct source of drum and bass, back into drum and bass.",
+    [
+     "wp-darkstep"
+    ],
+    "was combined with influences of drum and bass itself leading to the creation"
    ]
   ],
   "from": [
@@ -14292,11 +14659,25 @@
   ],
   "groove": [
    [
+    "Darkstep beats are generally louder and much more distorted than neurofunk beats, with metallic snares and often compressed, chopped Amen breaks.",
+    [
+     "soundbridge-darkstep"
+    ],
+    "significantly more distorted, and have metallic-quality snares"
+   ],
+   [
     "Fast, dense breaks with chopped Amen edits and hard metallic snares.",
     []
    ]
   ],
   "palette": [
+   [
+    "Darkstep uses chromatic melodies, shaky Reese bass and dissonant soundscapes, with samples from horror and science fiction films.",
+    [
+     "soundbridge-darkstep"
+    ],
+    "chromatic scale melodies, shaky Reese bass sounds, and pounding, dissonant soundscapes"
+   ],
    [
     "Distorted Reese bass, dissonant stabs, industrial noise, film samples, dark pads.",
     []
@@ -14570,6 +14951,20 @@
    ]
   ],
   "palette": [
+   [
+    "Ragga jungle's key element is an MC-style recitation: hoarse, aggressive and on the edge of turning into song.",
+    [
+     "12edit-dubwise"
+    ],
+    "ключевым элементом является речитатив: хриплый, агрессивный, грозящий перейти в напев"
+   ],
+   [
+    "Artists such as General Levy and Congo Natty layer patois vocals and reggae samples over the beat, which puts MC culture at the centre.",
+    [
+     "s2-samplefocus-dnb"
+    ],
+    "layering patois vocals and reggae samples on the beat"
+   ],
    [
     "Ragga and dancehall vocals, deep sub bass, skank chords, sirens, dub delay.",
     []
@@ -15205,10 +15600,17 @@
   ],
   "origin": [
    [
-    "No source opened gives a place or a year of origin. Wikipedia lists Hybrid, BT and Way Out West among its artists.",
+    "No source opened gives a place of origin. Wikipedia lists Hybrid, BT and Way Out West among its artists.",
     [
      "wp-breakbeat"
     ]
+   ],
+   [
+    "Insomniac says progressive breaks arises as a micro-scene in the early 2000s, when the breaks scene fractures.",
+    [
+     "insomniac-funky-breaks"
+    ],
+    "like psych breaks and progressive breaks in the early '00s"
    ]
   ],
   "from": [
@@ -15234,6 +15636,13 @@
    ]
   ],
   "palette": [
+   [
+    "A trancey sound of long synth pads and washes, melodic synth leads and heavy reverb; any vocals are usually electronically altered snippets.",
+    [
+     "wp-breakbeat"
+    ],
+    "extended synthesizer pads and washes, melodic synth leads"
+   ],
    [
     "Wide pads, long reverbs, deep bass, arpeggios, processed vocal snippets.",
     []
@@ -15365,6 +15774,13 @@
    ]
   ],
   "palette": [
+   [
+    "Samba, bossa nova and further Latin styles feed into the sound.",
+    [
+     "wp-darkstep"
+    ],
+    "incorporates elements from samba, bossa nova and other Latin"
+   ],
    [
     "Nylon-string guitar, Rhodes chords, samba percussion, a warm deep sub and Portuguese vocal phrases.",
     []
@@ -18156,6 +18572,13 @@
     ]
    ],
    [
+    "Compared with slap house, the sound design is more bombastic and less melodic, and it aims at clubs rather than radio.",
+    [
+     "wp-house-styles"
+    ],
+    "comparing to club-oriented Brazilian bass"
+   ],
+   [
     "Plucked synths, a sung pop hook and short filtered risers.",
     []
    ]
@@ -19172,6 +19595,13 @@
     [
      "edmprod-genres"
     ]
+   ],
+   [
+    "In midtempo bass a sharp electronic snare is central, and the square and saw synths pulse as rhythm more than as harmony.",
+    [
+     "sonicscandals-midtempo"
+    ],
+    "pulsating rhythmically rather than harmonically, and a sharp electronic snare"
    ]
   ],
   "palette": [
@@ -21207,6 +21637,20 @@
     [
      "wp-glitch"
     ]
+   ],
+   [
+    "Stereofox says the glitch hop movement comes out of England in the early to mid 2000s.",
+    [
+     "s2-stereofox"
+    ],
+    "glitch hop movement, which came out of England in the early-mid 2000s"
+   ],
+   [
+    "London Sound Academy names UK bass music as a source beside glitch and hip-hop, and hears rapping and hip-hop song structures in it.",
+    [
+     "lsa"
+    ],
+    "Originating from Glitch, Hip-Hop and UK Bass music"
    ]
   ],
   "from": [
@@ -21355,6 +21799,13 @@
     [
      "wp-electro-industrial"
     ]
+   ],
+   [
+    "Aggrotech comes at the end of the 1990s as an offshoot of dark electro with strong techno and hard trance influence.",
+    [
+     "wp-ebm"
+    ],
+    "a strongly techno- and hard-trance-inspired style called"
    ]
   ],
   "from": [
@@ -21374,11 +21825,32 @@
   ],
   "groove": [
    [
+    "The kick is a straight techno bass drum from a Roland TR-909, taken from industrial hardcore, under aggressive beats.",
+    [
+     "wp-aggrotech"
+    ],
+    "straight techno bassdrum from Roland TR-909"
+   ],
+   [
     "A straight, hard 909-style kick on every beat with sixteenth-note synth bass and sharp offbeat hats.",
     []
    ]
   ],
   "palette": [
+   [
+    "Prominent lead synth lines use oscillator sounds, above all Roland JP-8000 supersaws.",
+    [
+     "wp-aggrotech"
+    ],
+    "especially Supersaw leads from Roland JP-8000"
+   ],
+   [
+    "Vocals are often distorted and pitch-shifted until they sound harsh and synthetic, with added static and glitch effects.",
+    [
+     "wp-aggrotech"
+    ],
+    "vocals are distorted and pitch-shifted to sound harsh and synthetic"
+   ],
    [
     "Straight TR-909 kick and supersaw leads in the JP-8000 manner, distorted pitch-shifted vocals, static and glitch effects.",
     []
@@ -22460,6 +22932,20 @@
     [
      "wp-electro-house"
     ]
+   ],
+   [
+    "Complextro gains popularity on YouTube gaming channels and in commercials, first on the Internet rather than in clubs.",
+    [
+     "wp-electro-house"
+    ],
+    "complextro gained popularity on YouTube gaming channels"
+   ],
+   [
+    "EDMProd says complextro lives on today in the similar form of bass house.",
+    [
+     "edmprod-genres"
+    ],
+    "complextro exists in the similar form of bass house"
    ]
   ],
   "from": [
@@ -24617,6 +25103,20 @@
     [
      "wp-electronic-indie"
     ]
+   ],
+   [
+    "Wikipedia names indietronica as one of the subgenres that electronic rock has helped to spur.",
+    [
+     "wp-electronic-rock"
+    ],
+    "helped spur subgenres such as indietronica, dance-punk and electroclash"
+   ],
+   [
+    "The rise of indietronica comes after 2000 with newer digital technology, mostly on small independent labels.",
+    [
+     "wp-synth-pop"
+    ],
+    "Indietronica began to take off in the new millennium"
    ]
   ],
   "from": [
@@ -25309,6 +25809,13 @@
     [
      "wp-electro-house"
     ]
+   ],
+   [
+    "It grows out of horn-heavy Dutch house, the synths of tech trance, stabs from electro house and bass from scouse house, crossed with underground Melbourne house and minimal.",
+    [
+     "wp-electro-house"
+    ],
+    "It started as a cross between elements, and underground Melbourne house/minimal style"
    ]
   ],
   "from": [
@@ -25333,11 +25840,25 @@
   ],
   "groove": [
    [
+    "Instead of huge sub kicks as in big room, the weight falls on an offbeat bass, close to psytrance but at house tempo.",
+    [
+     "edmprod-genres"
+    ],
+    "bounce had an emphasis on the off-beat bass, similar to psytrance"
+   ],
+   [
     "Four-on-the-floor kick with the bass bouncing on every offbeat, snare rolls into each drop.",
     []
    ]
   ],
   "palette": [
+   [
+    "Compressed leads with a shuffled drive sit on top of the bass.",
+    [
+     "edmprod-genres"
+    ],
+    "layered with compressed, shuffle-driven leads"
+   ],
    [
     "Short rubbery offbeat bass, high whining leads, vocal shouts, horn stabs, noise risers.",
     []
@@ -26449,6 +26970,13 @@
    ]
   ],
   "groove": [
+   [
+    "Fast percussive loops keep the kick and snare at the centre of the beat.",
+    [
+     "onestowatch-underground-2026"
+    ],
+    "Fast, percussive loops put the kick and snare at the center"
+   ],
    [
     "Hard four-on-the-floor kick under a short, gnarled percussion loop that repeats with little change, with offbeat hats that push the tempo.",
     []
@@ -27667,6 +28195,13 @@
     [
      "melodigging-bregafunk"
     ]
+   ],
+   [
+    "The success of MC Leozinho's romantic brega song 'Dois Corações' leads funk MCs to take up a lovesick style, as a way to stay active while the old funk dances seem doomed.",
+    [
+     "vice-bregafunk"
+    ],
+    "que previam o fim inevitável dos bailes de corredor"
    ]
   ],
   "from": [
@@ -27813,6 +28348,13 @@
      "billboard-br-djk",
      "wp-funk-carioca"
     ]
+   ],
+   [
+    "The radical minimalism of funk mineiro from Belo Horizonte reverberates into São Paulo's rising bruxaria scene.",
+    [
+     "crack-funk-mineiro"
+    ],
+    "notably towards São Paulo's rising bruxaria"
    ]
   ],
   "from": [
@@ -27854,6 +28396,13 @@
     [
      "mixmag-djk"
     ]
+   ],
+   [
+    "The dark, chaotic sound also uses reverb, sirens and glitchy textures.",
+    [
+     "splice-funk"
+    ],
+    "distortion, reverb, sirens, and glitchy textures"
    ]
   ],
   "structure": [
@@ -28263,6 +28812,13 @@
   ],
   "palette": [
    [
+    "Rasteirinha uses atabaque drums, tambourines and beatboxing.",
+    [
+     "wp-funk-carioca"
+    ],
+    "uses atabaques, tambourines and beatboxing"
+   ],
+   [
     "Drum machine, sampler, cavaquinho, pandeiro, atabaque and synth are listed instruments.",
     []
    ]
@@ -28549,11 +29105,32 @@
   ],
   "groove": [
    [
+    "The kick drops one of the four hits in each 4/4 bar, which leaves a delayed, syncopated three-kick pattern.",
+    [
+     "bsr-amapiano"
+    ],
+    "omitting one kick per 4/4 bar to create a delayed, syncopated"
+   ],
+   [
+    "Beats are often grouped in threes, which gives the music a triple-metre feel.",
+    [
+     "wp-gqom"
+    ],
+    "beats are often organized in sets of three"
+   ],
+   [
     "Three kicks per bar with rolling percussion and a broken, swinging feel.",
     []
    ]
   ],
   "palette": [
+   [
+    "The sound uses log drums, airy pads and rolling basslines, and sits between amapiano warmth and Afro-house polish.",
+    [
+     "clash-3step"
+    ],
+    "plays with log drums, airy pads, and rolling basslines"
+   ],
    [
     "Log drum, airy pads, rolling bassline, warm chant or sung vocals.",
     []
@@ -28675,17 +29252,34 @@
   ],
   "tempo": [
    [
-    "No source opened gives a tempo.",
-    []
+    "DJ Maphorisa puts the old Bacardi at about 120 to 122 BPM, and the newer amapiano blend at 112 to 113 BPM.",
+    [
+     "okayafrica-bacardi"
+    ],
+    "The old bacardi used to be around 120/122 bpm"
    ]
   ],
   "groove": [
+   [
+    "DJ Maphorisa says that Pretoria producers who blend Bacardi with amapiano keep its signature snares and hi-hats.",
+    [
+     "okayafrica-bacardi"
+    ],
+    "they're using signature bacardi snares and hi-hats"
+   ],
    [
     "Driving syncopated township house with busy toms and snares over a steady kick.",
     []
    ]
   ],
   "palette": [
+   [
+    "Bacardi has aggressive snare hits, metallic synth stabs and a raw street energy, which its slower amapiano fusion keeps.",
+    [
+     "bsr-amapiano"
+    ],
+    "maintains its aggressive snare hits, metallic synth stabs"
+   ],
    [
     "Tinny, jangly synth sounds, toms, claps, chanted vocal phrases; later crossovers add log drum.",
     []
@@ -28724,7 +29318,7 @@
     "Percussion."
    ]
   ],
-  "prompt": "bacardi house, Pretoria township dance, 118 BPM, G minor, syncopated toms and snares, steady kick, tinny jangly synth riff, rolling bass, chanted vocal phrases, raw street energy, repetitive hypnotic groove, short breaks",
+  "prompt": "bacardi house, Pretoria township dance, 120 BPM, G minor, syncopated toms and snares, steady kick, tinny jangly synth riff, rolling bass, chanted vocal phrases, raw street energy, repetitive hypnotic groove, short breaks",
   "references": [
    {
     "artist": "Sia TheBee, Benzoo, Dimphowadiwave and Mellow & Sleazy",
@@ -29322,6 +29916,20 @@
     [
      "md-psybreaks"
     ]
+   ],
+   [
+    "It is one of the many sub-genres that Goa trance spawns.",
+    [
+     "wp-trance"
+    ],
+    "Goa trance would go on to spawn many sub-genres of its own"
+   ],
+   [
+    "Wikipedia's list of trance genres places its origin in Goa, Israel, Spain, France and the United Kingdom.",
+    [
+     "wp-trance-list"
+    ],
+    "psy tech-funk Goa, Israel, Spain, France, and United Kingdom"
    ]
   ],
   "from": [
@@ -29466,6 +30074,13 @@
     [
      "md-zenonesque"
     ]
+   ],
+   [
+    "A list of psytrance varieties treats Zenonesque as the name for minimal psytrance.",
+    [
+     "wp-psybient"
+    ],
+    "full on, darkpsy, forest, minimal (Zenonesque)"
    ]
   ],
   "from": [
@@ -29498,6 +30113,13 @@
    ]
   ],
   "palette": [
+   [
+    "Zenonesque often sounds deep and dark ambient, at a lower tempo, and can include elements of techno.",
+    [
+     "wp-trance-list"
+    ],
+    "often deep, dark ambient sounding with a lower tempo"
+   ],
    [
     "Dry minimal percussion, swampy resonant bass, mechanical blips, organic sounds, sparse playful motifs, dark atmospheres.",
     []
@@ -29644,6 +30266,13 @@
    ]
   ],
   "palette": [
+   [
+    "A quoted description says Balearic trance borrows sounds such as oceans and birds from ambient trance.",
+    [
+     "wp-balearic-trance"
+    ],
+    "like oceans, birds, and other things borrowed from ambient trance"
+   ],
    [
     "Wide synth pads, delayed arpeggios, piano, strings, soft sub bass, reverb tails, field sounds.",
     []
@@ -29925,11 +30554,25 @@
   ],
   "groove": [
    [
+    "The drumming is intense and fast, and often distorted or overdriven.",
+    [
+     "blog-acidcore"
+    ],
+    "Acidcore is notorious for its intense, fast-paced drumming"
+   ],
+   [
     "Fast four-on-the-floor with a short distorted kick, sometimes a looped breakbeat on top, and a nonstop 16th-note acid line.",
     []
    ]
   ],
   "palette": [
+   [
+    "The TB-303 gives a squelching or squealing sound, set in highly repetitive, hypnotic melodies.",
+    [
+     "blog-acidcore"
+    ],
+    "usage of highly repetitive and hypnotic melodies"
+   ],
    [
     "Resonant 303 lines, screeching leads, distorted kicks, raw hats, film samples, filter and distortion automation.",
     []
@@ -30340,6 +30983,13 @@
   ],
   "groove": [
    [
+    "On the early blueprint track Frontal Sickness, the drums are slow and deep, with techno-like percussion and heavy reverb.",
+    [
+     "blog-overdogs-doom"
+    ],
+    "Slow, deep drums. Technoid percussion. An overload of reverberation"
+   ],
+   [
     "Heavy, slow four-on-the-floor with a reverberant kick, offbeat cymbal and a lot of empty space.",
     []
    ]
@@ -30448,6 +31098,13 @@
     [
      "wp-gabber"
     ]
+   ],
+   [
+    "Belgian hardcore techno, which grew out of new beat, influences the early hardcore of the Netherlands and other countries in the early 1990s.",
+    [
+     "wp-belgian-hardcore"
+    ],
+    "influenced the sound of early hardcore from Netherlands"
    ]
   ],
   "from": [
@@ -30467,15 +31124,43 @@
     [
      "wp-gabber"
     ]
+   ],
+   [
+    "Classic gabber typically runs at 160 to 190 BPM, and modern early-hardcore revival tracks stay in that range.",
+    [
+     "hdrr-gabber"
+    ],
+    "Classic gabber typically runs between 160 and 190 BPM"
    ]
   ],
   "groove": [
+   [
+    "Very fast, distorted kicks run with breakbeats and hi-hat fills taken from house style.",
+    [
+     "wp-gabber"
+    ],
+    "blended with house-style breakbeats and hi-hat fillers"
+   ],
    [
     "Pounding four-on-the-floor on a distorted 909-style kick with breakbeats, open hats and fills.",
     []
    ]
   ],
   "palette": [
+   [
+    "The sound has hoover stabs, chant samples and a rude, confrontational attitude.",
+    [
+     "hdrr-gabber"
+    ],
+    "hoover stabs, chant samples and zero politeness"
+   ],
+   [
+    "The vocals are roared, and samples come from films or other tracks.",
+    [
+     "wp-gabber"
+    ],
+    "with samples taken from films or other tracks"
+   ],
    [
     "Distorted kick, hoovers and rave stabs, film samples, shouted vocals, house-style breaks and hi-hats.",
     []
@@ -31423,6 +32108,13 @@
   ],
   "palette": [
    [
+    "Typical traits are cut-up voices, bass sounds taken from dubstep and long build-ups.",
+    [
+     "wp-electro-house"
+    ],
+    "chopped vocals, dubstep-influenced bass sounds and extensive build-ups"
+   ],
+   [
     "Wobble and growl FM bass, distorted reese, Latin percussion, vocal shouts, risers.",
     []
    ]
@@ -31826,6 +32518,13 @@
    ]
   ],
   "groove": [
+   [
+    "It sounds like 1990s ragga jungle played faster, close to breakcore but with friendlier dancehall beats.",
+    [
+     "wp-darkstep"
+    ],
+    "resembles a faster version of the ragga-influenced jungle music of the 1990s"
+   ],
    [
     "Densely rearranged jungle breaks with dancehall accents and sudden gabber-style kick runs.",
     []
@@ -32401,6 +33100,13 @@
   ],
   "palette": [
    [
+    "Older uptempo records can carry overdriven kicks in the nu style or rawstyle manner. Other kicks are as extreme as short blasts of noise.",
+    [
+     "eguide-uptempo"
+    ],
+    "overcharged nu style and rawstyle kicks"
+   ],
+   [
     "Piep kicks with a high attack and a distorted tail, rapid synth figures, shouted MC vocals, chant hooks.",
     []
    ]
@@ -32543,11 +33249,25 @@
   ],
   "groove": [
    [
+    "The euphoric hardstyle kick is less dominant than in raw hardstyle, usually pitched somewhat higher, less harsh and longer in body, which gives it more crunch.",
+    [
+     "s2-wpnl-hardstyle"
+    ],
+    "zijn wat minder 'heftig' en hebben een langere body"
+   ],
+   [
     "Four-on-the-floor punchy kick with a tuned tail that follows the lead in the climax, offbeat hats, clap on two and four.",
     []
    ]
   ],
   "palette": [
+   [
+    "Cheerful, flowing melodies and a lot of singing mark euphoric hardstyle.",
+    [
+     "s2-wpnl-hardstyle"
+    ],
+    "gebruik van (vrolijke en vloeiende) melodieën en veel zang"
+   ],
    [
     "Layered supersaw leads, piano and strings in the breakdown, sung toplines, screeches in the intro, big reverb.",
     []
@@ -32789,6 +33509,13 @@
     [
      "wp-hardcore-edm"
     ]
+   ],
+   [
+    "Ishkur's Guide says the name Hard Dance was coined after the 2000s, to group like-minded genres that DJs favoured for one kind of raver.",
+    [
+     "ishkur-german-trance"
+    ],
+    "It was coined after the 2000s when it seemed necessary to lump together"
    ]
   ],
   "from": [
@@ -32822,6 +33549,13 @@
    ]
   ],
   "palette": [
+   [
+    "Ishkur's Guide says almost anything fast and bouncy counted as Hard Dance at the time, from NRG and Hardstyle to Happy Hardcore.",
+    [
+     "ishkur-german-trance"
+    ],
+    "Just about anything fast and bouncey was considered Hard Dance at the time"
+   ],
    [
     "Distorted or punchy kicks, supersaw or hoover leads, vocal hooks, risers and snare rolls.",
     []
@@ -33098,6 +33832,13 @@
   ],
   "palette": [
    [
+    "Hardstep has a ragga and hip hop flavour.",
+    [
+     "wp-zinc"
+    ],
+    "through ragga and hip hop-styled hardstep and beyond"
+   ],
+   [
     "Heavy simple bassline, raw synth hook, MC or film samples, dry gritty drums.",
     []
    ]
@@ -33245,6 +33986,13 @@
      "s2-freitag-hardtekk"
     ],
     "lange aber nur harte Kicks und reine"
+   ],
+   [
+    "Heavy monotone kicks and repetitive vocals mark the sound, which is often described as \"dumb\" or \"asozial\".",
+    [
+     "wp-freetekno-movement"
+    ],
+    "characterized by heavy, monotone kicks and repetitive vocals"
    ]
   ],
   "structureNote": "The bar counts are a common template written for this page. They are not from a source.",
@@ -33491,6 +34239,13 @@
     [
      "wp-hardstyle"
     ]
+   ],
+   [
+    "In the late 2000s some hardstyle producers try harder distorted kicks and a darker mood, in reaction to the growing commercialisation of mainstream hardstyle.",
+    [
+     "s2-wpnl-rawstyle"
+    ],
+    "een reactie op de toenemende commercialisering van de mainstream hardstyle"
    ]
   ],
   "from": [
@@ -33511,15 +34266,36 @@
     [
      "melodigging-rawstyle"
     ]
+   ],
+   [
+    "Rawstyle usually runs between 150 and 155 BPM, as hardstyle does.",
+    [
+     "s2-wpnl-rawstyle"
+    ],
+    "doorgaans tussen de 150 en 155 BPM"
    ]
   ],
   "groove": [
+   [
+    "The core of the style is a complex distorted kick, called the raw kick, with aggressive, minimal basslines known as anti-climaxes.",
+    [
+     "s2-wpnl-rawstyle"
+    ],
+    "complexe, vervormde kickdrums (de \"raw kick\"), agressieve en minimalistische baslijnen"
+   ],
    [
     "Four-on-the-floor distorted kick with reverse-bass offbeats and kick rolls at phrase ends.",
     []
    ]
   ],
   "palette": [
+   [
+    "The mood is dark and often minimal, with more influence from hardcore and early hardstyle than the euphoric styles have.",
+    [
+     "s2-wpnl-rawstyle"
+    ],
+    "duistere, vaak minimalistische sfeer die sterker beïnvloed is door hardcore"
+   ],
    [
     "Distorted pitched kick, screech leads, dark pads, shouted or spoken vocal samples.",
     []
@@ -35424,6 +36200,13 @@
   ],
   "palette": [
    [
+    "Jackin house pairs funk-like bass lines, usually frequency-modulated analog waveforms, with old samples that call back to the 1980s.",
+    [
+     "wp-house-styles"
+    ],
+    "funk-like basslines usually constituted of frequency modulating analog waveforms"
+   ],
+   [
     "Funky electric or synth bass, chopped disco and funk samples, organ stabs, short vocal shouts.",
     []
    ]
@@ -35526,6 +36309,13 @@
     [
      "wp-footwork"
     ]
+   ],
+   [
+    "The music develops to suit the energy of footwork, a Chicago dance from ghettos, house parties and underground contests.",
+    [
+     "wp-ghetto-house"
+    ],
+    "Juke evolved to match the energy of footwork"
    ]
   ],
   "from": [
@@ -35548,11 +36338,25 @@
   ],
   "groove": [
    [
+    "Syncopated kicks pound quickly, or now and then very thinly, against crackling snares, claps and hi-hats.",
+    [
+     "wp-ghetto-house"
+    ],
+    "pounding rapidly (and at times very sparsely) in syncopation"
+   ],
+   [
     "Kicks that pound fast or skip beats in syncopation against crackling snares, claps and hats.",
     []
    ]
   ],
   "palette": [
+   [
+    "Samples come in very short pieces, the sounds recall old drum machines, and the production is often markedly lo-fi.",
+    [
+     "wp-ghetto-house"
+    ],
+    "The production style is often markedly lo-fi"
+   ],
    [
     "Drum-machine toms and claps, very short vocal samples repeated in loops, deep sub notes, lo-fi mix.",
     []
@@ -35652,6 +36456,13 @@
     [
      "wp-outsider-house"
     ]
+   ],
+   [
+    "Beatport's history ties the rise of lo-fi house to the period after the mid-2010s EDM bubble bursts, helped by YouTube's recommendation algorithms.",
+    [
+     "beatportal-dnb-history"
+    ],
+    "fueling the rise of lofi house alongside YouTube's star-making algorithms"
    ]
   ],
   "from": [
@@ -35678,6 +36489,13 @@
    ]
   ],
   "palette": [
+   [
+    "Lo-fi house often sets jazzy piano samples and warm percussion samples against its rough, saturated sound.",
+    [
+     "wp-outsider-house"
+    ],
+    "but also use jazzy piano samples and warm percussion samples"
+   ],
    [
     "Tape hiss, vinyl crackle, detuned pads, jazzy piano samples, hazy vocal snippets.",
     []
@@ -35943,6 +36761,20 @@
    ]
   ],
   "palette": [
+   [
+    "Keyboards give a deep sound like that of chill-out and lounge, often with piano, guitar, bass guitar or double bass.",
+    [
+     "wp-house-styles"
+    ],
+    "keyboards that give a deep sound, similar to the one from chill-out"
+   ],
+   [
+    "Saxophone or trumpet solos, typical of jazz, appear often.",
+    [
+     "wp-house-styles"
+    ],
+    "solos by typical jazz wind instruments, such as saxophone or trumpet"
+   ],
    [
     "Rhodes, piano and organ chords, live-style bass, rhythm guitar, strings or sax, full lead and choir vocals.",
     []
@@ -36477,6 +37309,13 @@
     [
      "md-atmospheric-drum-and-bass"
     ]
+   ],
+   [
+    "It grows out of breakbeat hardcore in the early 1990s as a contrast to darkside.",
+    [
+     "wp-jungle"
+    ],
+    "evolved out of the breakbeat hardcore scene in the early 1990s in contrast to darkside"
    ]
   ],
   "from": [
@@ -36501,11 +37340,25 @@
   ],
   "groove": [
    [
+    "Atmosphere and melody matter more here than complex, re-sequenced breakbeats.",
+    [
+     "wp-jungle"
+    ],
+    "stronger emphasis on atmospheric, melodic elements than complex, re-sequenced breakbeats"
+   ],
+   [
     "Rolling chopped break set back in the mix, soft sub bass that moves slowly against it.",
     []
    ]
   ],
   "palette": [
+   [
+    "Compared with liquid drum and bass, it is calmer and more synthetic. Smooth synth lines, deep bass and samples replace real instruments.",
+    [
+     "wp-liquid"
+    ],
+    "creates a calmer yet more synthetic sound, using smooth synth lines, deep bass"
+   ],
    [
     "Long pads, strings, Rhodes chords, field sounds, vocal sighs and a round sub.",
     []
@@ -37632,6 +38485,13 @@
   ],
   "palette": [
    [
+    "Jazzstep is heavily influenced by jazz and trip hop, and uses typical jazz scales, rhythms and instruments.",
+    [
+     "wp-darkstep"
+    ],
+    "It uses typical jazz scales, rhythms and instrumentation"
+   ],
+   [
     "Double bass, Rhodes, saxophone or trumpet phrases, brushed drums, warm sub.",
     []
    ]
@@ -37743,6 +38603,13 @@
     [
      "splice-dubstep"
     ]
+   ],
+   [
+    "The style appears around 2011 as a fusion of chillstep and brostep, with the focus on emotion and melody.",
+    [
+     "s2-wpfr-dubstep"
+    ],
+    "apparut vers 2011 lors de la fusion du chillstep"
    ]
   ],
   "lineageCite": [
@@ -37765,6 +38632,13 @@
    ]
   ],
   "palette": [
+   [
+    "Strings, pads, supersaw synths and female voices are typical. Because of the voices, it is sometimes called vocal dubstep.",
+    [
+     "s2-wpfr-dubstep"
+    ],
+    "des synthés supersaws et des voix féminines"
+   ],
    [
     "Supersaw chord stacks, wide pads, plucked arpeggios, sung vocals, sub bass under mid-range growls.",
     []
@@ -38453,6 +39327,13 @@
   ],
   "palette": [
    [
+    "Splice describes this aggressive side of dubstep by hyper-distorted, modulated basslines and frantic rhythms, with a chaotic energy that echoes punk or metal.",
+    [
+     "splice-dubstep"
+    ],
+    "a focus on hyper-distorted and modulated basslines, frantic rhythms"
+   ],
+   [
     "Distorted growl and screech basses, sub under them, metallic hits, film-style intro sounds, shouted samples.",
     []
    ]
@@ -38737,6 +39618,13 @@
   ],
   "palette": [
    [
+    "The mid-1990s sound has a mood that is a bit feral, a bit groovy and a bit silly.",
+    [
+     "insomniac-funky-breaks"
+    ],
+    "It was something a bit feral, a bit groovy, a bit silly"
+   ],
+   [
     "Funk guitar and horn samples, thick sub bass, rave stabs, vocal hooks, scratches.",
     []
    ]
@@ -38848,6 +39736,13 @@
      "wp-beyond-records",
      "md-ambient-dub"
     ]
+   ],
+   [
+    "Wikipedia credits King Tubby and other Jamaican sound artists as the pioneers of ambient dub.",
+    [
+     "wp-electronic-indie"
+    ],
+    "Ambient dub was pioneered by King Tubby"
    ]
   ],
   "lineageCite": [
@@ -38867,6 +39762,13 @@
    ]
   ],
   "palette": [
+   [
+    "Ambient dub uses deep bass lines and harmonic sounds, with elements of world music.",
+    [
+     "wp-electronic-indie"
+    ],
+    "elements of world music, deep basslines and harmonic sounds"
+   ],
    [
     "Deep round bass, echoed chords, long reverb pads, tape delay throws, field recordings, voice samples.",
     []
@@ -39130,6 +40032,13 @@
     [
      "wp-hyperpop"
     ]
+   ],
+   [
+    "The style draws on electronic scenes of the 1990s and 2000s, the early internet and genres related to bloghouse.",
+    [
+     "wp-hyperpop"
+    ],
+    "1990s and 2000s electronic music scenes, the early internet"
    ]
   ],
   "from": [],
@@ -40004,6 +40913,13 @@
     [
      "md-space-disco"
     ]
+   ],
+   [
+    "Today's space disco artists, such as Prins Thomas and Andy Meecham, have cosmic music cited as a reference point.",
+    [
+     "wp-afro-cosmic"
+    ],
+    "Cosmic music has been cited as a \"touchstone\" for contemporary \"space disco\" artists"
    ]
   ],
   "from": [
@@ -40334,6 +41250,13 @@
      "s2-beatportal-darkdisco"
     ],
     "tobacco-stained synths and angular riffs"
+   ],
+   [
+    "Moderna hears EBM, techno, acid, electro and rock in the genre, with a lighter, groove-oriented disco flavour on top of the serious sounds.",
+    [
+     "s2-beatportal-darkdisco"
+    ],
+    "EBM, techno, acid, electro and rock all permeate the genre"
    ]
   ],
   "structureNote": "The bar counts are a common template written for this page. They are not from a source.",
@@ -40572,6 +41495,13 @@
     [
      "wp-synthwave"
     ]
+   ],
+   [
+    "The seeds lie in the earliest Outrun releases, such as Kavinsky's \"Wayfarer\" and \"Deadcruiser\".",
+    [
+     "s2-electroz"
+    ],
+    "planted with the earliest Outrun releases"
    ]
   ],
   "from": [
@@ -40602,6 +41532,13 @@
    ]
   ],
   "palette": [
+   [
+    "Its identity comes from pulp sci-fi, comics and B-grade horror films, often with metal and industrial elements in the music.",
+    [
+     "s2-electroz"
+    ],
+    "often incorporating music elements from Metal and Industrial genres"
+   ],
    [
     "Distorted saw bass, ominous arpeggios, brassy minor leads, horror film pads and sometimes metal guitar.",
     []
@@ -40998,6 +41935,13 @@
    ]
   ],
   "palette": [
+   [
+    "The Rita (Sam McKinlay) sees it as Japanese harsh noise refined into a crunch: slow-moving, minimal texture that brings out the tone of distortion.",
+    [
+     "wp-harsh-noise"
+    ],
+    "crystallizes the tonal qualities of distortion in a slow moving minimalistic texture"
+   ],
    [
     "Layered distorted static, low rumble and fine crackle at a constant level.",
     []
@@ -41932,11 +42876,32 @@
   ],
   "groove": [
    [
+    "The music is beatless and typically moves at a waddling pace.",
+    [
+     "dazed-comfy"
+    ],
+    "a typically waddling pace"
+   ],
+   [
     "Usually no drum kit. A slow, even keyboard figure loops and carries the pulse.",
     []
    ]
   ],
   "palette": [
+   [
+    "It sounds much lighter than dungeon synth, with plinking pianos and hazy synth arrangements.",
+    [
+     "dazed-comfy"
+    ],
+    "the latter has a notably lighter sound, with plinking pianos and hazy synthesiser"
+   ],
+   [
+    "The production warbles and sounds compressed. A darker side can feel eerie or haunting.",
+    [
+     "dazed-comfy"
+    ],
+    "Its warbling, compressed production and occasionally eerie vibes"
+   ],
    [
     "Plain home-keyboard presets: toy piano, MIDI flute, soft organ and strings, with tape or vinyl hiss and small nature sounds.",
     []
@@ -42981,6 +43946,13 @@
   ],
   "groove": [
    [
+    "The 2010s internet wave speeds up the cinematic sound and merges it with darker but danceable forms of techno and synthwave.",
+    [
+     "rh-horror"
+    ],
+    "sped up its cinematic sound to meld it with darker yet danceable renditions"
+   ],
+   [
     "A pulsing repeated bass note or arpeggio over a stark drum machine.",
     []
    ]
@@ -43249,6 +44221,13 @@
     [
      "melodigging-keller"
     ]
+   ],
+   [
+    "The other name, Tänzelcore, comes from the German word tänzeln, which means to prance.",
+    [
+     "wp-dungeon"
+    ],
+    "The name is derived from the German tänzeln, meaning \"to prance.\""
    ]
   ],
   "from": [
@@ -43292,6 +44271,13 @@
     [
      "wp-dungeon-synth"
     ]
+   ],
+   [
+    "The aesthetic is absurdist and medieval. The artist TopfHelm likens the atmosphere to witches who gather in a dark forest at night for strange rituals.",
+    [
+     "wp-dungeon"
+    ],
+    "witches gathering in a dark forest at night to perform strange rituals"
    ],
    [
     "Thin brass and choir presets, tape saturation, room hiss.",
@@ -43400,6 +44386,13 @@
     [
      "wp-minimal-wave"
     ]
+   ],
+   [
+    "Veronica Vasicka names Kraftwerk's The Man-Machine, John Foxx's Metamatic and early Human League among the influences on minimal wave, which she says is sometimes called minimal synth.",
+    [
+     "wp-minimal-wave"
+    ],
+    "John Foxx's Metamatic, Kraftwerk's The Man-Machine, Yellow Magic Orchestra's Solid State Survivor"
    ]
   ],
   "from": [
@@ -44328,6 +45321,13 @@
     [
      "melodigging-electro-hop"
     ]
+   ],
+   [
+    "Electro hop develops when later forms of hip house combine with electro house.",
+    [
+     "lsa"
+    ],
+    "combined with Electro House evolved into Electro Hop"
    ]
   ],
   "from": [
@@ -44655,6 +45655,13 @@
     [
      "wp-live-electronics"
     ]
+   ],
+   [
+    "It takes further influence from electronic and electroacoustic music and from the American experimental composers John Cage, Morton Feldman and David Tudor.",
+    [
+     "wp-live-electronics"
+    ],
+    "American experimental composers such as John Cage, Morton Feldman and David Tudor"
    ]
   ],
   "from": [
@@ -46285,6 +47292,13 @@
     [
      "wp-ball-culture"
     ]
+   ],
+   [
+    "Ballroom house, also called vogue, emerges in the late 1980s from gay, transgender and drag ball culture.",
+    [
+     "wp-trouse"
+    ],
+    "a style of house music emerging in the late 1980s from the gay"
    ]
   ],
   "from": [
@@ -46304,11 +47318,25 @@
   ],
   "groove": [
    [
+    "The music puts hard-hitting rhythms before melody.",
+    [
+     "wp-trouse"
+    ],
+    "the music favors hard-hitting rhythms over melodies"
+   ],
+   [
     "Hard four-count pulse with syncopated kicks, and a loud metallic crash on every fourth beat that dancers hit with a dip.",
     []
    ]
   ],
   "palette": [
+   [
+    "Commentators (MCs) sometimes add rap or other vocal parts.",
+    [
+     "wp-trouse"
+    ],
+    "MCs (commentators) sometimes providing rapping or other vocal tracks"
+   ],
    [
     "Ha crash, punchy kicks, claps, chopped commentator chants, short vocal loops, sharp synth stabs.",
     []
@@ -46611,6 +47639,13 @@
   ],
   "palette": [
    [
+    "The lyrics deal with heartache, betrayal and failed love, themes typical of brega and piseiro.",
+    [
+     "s2-wppt-batidao"
+    ],
+    "letras que abordam a \"sofrência\", traições e desilusões amorosas"
+   ],
+   [
     "Piano chords, soft synth pads, punchy drum machine, deep bass, melodic male or female singing.",
     []
    ]
@@ -46750,6 +47785,13 @@
   ],
   "palette": [
    [
+    "John Diliberto's definition describes pieces of great length in which sequences loop under lead melodies that are improvised.",
+    [
+     "wp-space-music"
+    ],
+    "The music is characterized by long compositions, looping sequencer patterns, and improvised"
+   ],
+   [
     "Analog sequencer bass, long pads, Mellotron-like strings, filter sweeps, slow lead lines.",
     []
    ]
@@ -46853,6 +47895,13 @@
     [
      "wp-birmingham"
     ]
+   ],
+   [
+    "Surgeon's House of God residency and releases on Downwards help to pioneer a noisy, dissonant kind of techno that draws on Throbbing Gristle, Coil and Napalm Death.",
+    [
+     "ra-shellwave"
+    ],
+    "rooted in the noisy, anti-pop dissonance of Throbbing Gristle, Coil and Napalm Death"
    ]
   ],
   "from": [
@@ -46879,6 +47928,13 @@
    ]
   ],
   "palette": [
+   [
+    "Frankfurt DJs hear the techno of British producers such as Surgeon and Regis, tied to the Birmingham sound, as distorted and metallic.",
+    [
+     "wp-german-techno"
+    ],
+    "the distorted, metallic techno they were hearing from British producers such as Surgeon"
+   ],
    [
     "Distorted kick, metallic loops, noise, cold drones, harsh synth figures.",
     []
@@ -47714,6 +48770,13 @@
      "bandcamp-cruise",
      "pam-cruise"
     ]
+   ],
+   [
+    "A typical cruise song blends gqom and amapiano with techno elements, Afrobeats-influenced melodies and sharp percussion.",
+    [
+     "wp-gqom"
+    ],
+    "encompasses a blend of gqom and amapiano, integrated with elements of techno"
    ]
   ],
   "structure": [
@@ -47841,6 +48904,20 @@
    ]
   ],
   "palette": [
+   [
+    "Cyberpunk synthwave often adds science fiction themes to the 1980s nostalgia of synthwave, or replaces it with them, for a brooding, futuristic sound.",
+    [
+     "s2-electroz"
+    ],
+    "themes for a brooding, futuristic soundscape"
+   ],
+   [
+    "One blogger says that the Cyberpunk style of synthwave differs from Darksynth because it can carry a sense of hope.",
+    [
+     "s2-waste"
+    ],
+    "Darksynth in that it can have a sense of hope if it desires to"
+   ],
    [
     "Analog synth pads and leads, distorted bass, gated drums, glitches, bitcrushed textures and city ambience.",
     []
@@ -48860,6 +49937,13 @@
   ],
   "palette": [
    [
+    "In the early 2000s drumfunk sounds roughly like dubwise, with equal attention to rhythm and low drone and the same heavy use of echo.",
+    [
+     "12edit-dubwise"
+    ],
+    "оба в одинаковых количествах применяют эффект эха"
+   ],
+   [
     "Sampled drum kits, sparse sub bass, dark pads, jazz fragments and dub echo.",
     []
    ]
@@ -49111,6 +50195,13 @@
     [
      "wp-speedcore"
     ]
+   ],
+   [
+    "The name extratone comes from the German verb extrahieren, meaning to extract, joined with Ton, meaning sound.",
+    [
+     "wp-speedcore"
+    ],
+    "combining the two German words extrahieren (to extract) and Ton"
    ]
   ],
   "to": [],
@@ -49998,6 +51089,13 @@
   ],
   "groove": [
    [
+    "Tribal percussion and funk swing drive the rhythm, with more percussion against the kick and more rhythmic complexity.",
+    [
+     "fpms-hard-techno"
+    ],
+    "tribal percussion and funk-driven swing"
+   ],
+   [
     "Straight kick under swung, layered percussion loops with congas, toms and shakers.",
     []
    ]
@@ -50515,6 +51613,13 @@
     [
      "melo-kosmische-musik"
     ]
+   ],
+   [
+    "The name serves as a German counterpart to the English term \"space rock\".",
+    [
+     "wp-krautrock"
+    ],
+    "used as a German analogue to the English term"
    ]
   ],
   "from": [
@@ -50544,6 +51649,13 @@
    ]
   ],
   "palette": [
+   [
+    "The music is often instrumental, with spacy, ambient soundscapes.",
+    [
+     "wp-krautrock"
+    ],
+    "characterized by \"spacy\", ambient soundscapes"
+   ],
    [
     "Analogue sequencers, string machine pads, echoing guitar, organ, filter sweeps.",
     []
@@ -50814,6 +51926,13 @@
   ],
   "palette": [
    [
+    "Livetronica, also called trance-fusion, is mostly instrumental and blends rock, jazz, funk and electronica.",
+    [
+     "wp-trance-list"
+    ],
+    "It consists primarily of instrumental music. The terms jamtronica and livetronica"
+   ],
+   [
     "Electric guitar with delay, live bass, drum kit, synths, samplers, filter sweeps.",
     []
    ]
@@ -51062,6 +52181,13 @@
     [
      "melo-lowercase"
     ]
+   ],
+   [
+    "The lowercase movement of the mid-1990s takes a reductive approach to new digital technologies, led by so-called progressive electronica artists.",
+    [
+     "wp-progressive-music"
+    ],
+    "a reductive approach towards new digital technologies"
    ]
   ],
   "from": [
@@ -51614,11 +52740,32 @@
   ],
   "groove": [
    [
+    "One writer groups mega funk with southern blends that favour straighter beats; where these lean to rave, a four-on-the-floor 808 kick and a synth carry the baile funk syncopation.",
+    [
+     "s2-diffr"
+    ],
+    "starting with a four to-the-floor 808 kick drum"
+   ],
+   [
     "Heavy syncopated funk kick pattern that enters hard at the chorus, with sparse clipped percussion.",
     []
    ]
   ],
   "palette": [
+   [
+    "Like other Brazilian funk styles, mega funk has a strong vocal presence; Clementaum notes that it can sample the same vocal as brega funk and treat it in its own way.",
+    [
+     "splice-funk"
+    ],
+    "they can all sample the exact same vocal"
+   ],
+   [
+    "One writer finds mega funk and its southern relatives generally lighter and more polished than bruxaria.",
+    [
+     "s2-diffr"
+    ],
+    "generally lighter, more polished, and more \"middle class\""
+   ],
    [
     "Sliding 808 sub-bass, chopped Portuguese vocals, recognisable pop samples, car-audio test tones.",
     []
@@ -53401,6 +54548,20 @@
     [
      "xlr8r-purplewow"
     ]
+   ],
+   [
+    "Wikipedia dates it later, to late 2008, as the dubstep scene splinters.",
+    [
+     "wp-dubstep"
+    ],
+    "Purple sound emerged in Bristol in late 2008 out of the splintering dubstep scene"
+   ],
+   [
+    "It brings 1980s synth-funk and 1990s G-funk production into dubstep, with many traits of grime and 8-bit music. Wonky is another inspiration.",
+    [
+     "wp-dubstep"
+    ],
+    "It incorporates synth-funk from the 1980s and G-funk production from the 1990s"
    ]
   ],
   "from": [
@@ -53433,6 +54594,13 @@
    ]
   ],
   "palette": [
+   [
+    "Video game music is a large influence for several of its prominent artists.",
+    [
+     "wp-dubstep"
+    ],
+    "Several prominent purple sound artists cite video game music as a large influence"
+   ],
    [
     "Bright tremolo and pitch-bent synth leads, G-funk style chords, heavy sub bass, crisp grime drums.",
     []
@@ -53830,11 +54998,39 @@
   ],
   "groove": [
    [
+    "In its original form RKT has a clearly marked \"tumpa tumpa\" beat with sturdy bass, plus a fainter, calm, repeating sound.",
+    [
+     "izq-rkt"
+    ],
+    "el clásico \"tumpa tumpa\" bien marcado, acompañado de unos bajos robustos"
+   ],
+   [
+    "RKT keeps the tempo of original Colombian cumbia and takes the dry snare of reggaeton.",
+    [
+     "remezcla-rkt"
+    ],
+    "the dry snare of reggaeton, and boom"
+   ],
+   [
     "A marked cumbia pulse with a dry reggaeton snare and a heavy bass.",
     []
    ]
   ],
   "palette": [
+   [
+    "On top of the RKT beat and bass go Colombian plucked lines, cumbia melodies and reggaeton a cappellas.",
+    [
+     "izq-rkt"
+    ],
+    "punteos colombianos, melodías de cumbia y acapellas de reggaetón"
+   ],
+   [
+    "RKT takes its güiros from original Colombian cumbia and its accordion from Argentine cumbia.",
+    [
+     "remezcla-rkt"
+    ],
+    "the typical accordion of Argentina's take on cumbia"
+   ],
    [
     "Güiro, accordion or cumbia synth melodies, Colombian-style plucked lines, deep bass, reggaeton vocal samples and Argentine slang rap.",
     []
@@ -53960,6 +55156,13 @@
      "s2-gac-bucharest"
     ],
     "would return to Bucharest with bags of records"
+   ],
+   [
+    "Reid HT traces rominimal to 1990s tech house, and says it emerged in the late 2000s from minimal and deep kinds of tech house such as microhouse.",
+    [
+     "s2-reidht-rominimal"
+    ],
+    "rominimal emerged from-er-minimal and deep flavors of tech house like microhouse"
    ]
   ],
   "from": [
@@ -54000,6 +55203,13 @@
      "s2-eb-rominimal"
     ],
     "dubby basslines and hypnotic micro-melodies"
+   ],
+   [
+    "It weaves its characteristic chirps and beeps into repetitive, hypnotic loops.",
+    [
+     "s2-reidht-rominimal"
+    ],
+    "weaving in its characteristic chirps, beeps into repetitive hypnotic loops"
    ]
   ],
   "structureNote": "A common template written for this page. The bar counts are not from a source.",
@@ -54264,11 +55474,25 @@
   ],
   "groove": [
    [
+    "The schaffel rhythm, a dotted quarter and eighth shuffle, adds a sway to the conventional techno rhythm.",
+    [
+     "textura-schaffelfieber2"
+    ],
+    "adds a swaying feel to the conventional techno rhythm"
+   ],
+   [
     "Four beats in the bar with a triplet swing: the kick or the off-kick percussion lands on the last third of each beat, which gives a lope or gallop.",
     []
    ]
   ],
   "palette": [
+   [
+    "The tracks on Kompakt's compilation Schaffelfieber 2 share a clean, synth-laden, minimal sheen.",
+    [
+     "textura-schaffelfieber2"
+    ],
+    "a similarly clean and tasty synth-laden, minimalistic sheen"
+   ],
    [
     "Dry drum machine kick and snare, a swung synth bass, small metallic percussion, a short riff that repeats, sometimes a glam-rock style stomp or a deadpan vocal.",
     []
@@ -54636,6 +55860,13 @@
     [
      "rbma-weightless"
     ]
+   ],
+   [
+    "Mumdance collects near-beatless tracks to bridge gaps in DJ sets that jump between genres and tempos. They soon take up a whole section of Mumdance's Rinse FM show.",
+    [
+     "rbma-weightless"
+    ],
+    "Adams began seeking out verging-on-beatless \"palette cleansers,\" using them to bridge gaps"
    ]
   ],
   "from": [
@@ -54661,6 +55892,13 @@
    ]
   ],
   "palette": [
+   [
+    "The mood is reflective, and Vice ties it in part to how sparse and empty the production is.",
+    [
+     "vice-grime-2014"
+    ],
+    "the reflective tone or mood that a weightless track elicits"
+   ],
    [
     "Icy square-wave synths, grime sound palette, deep sub notes, long reverb tails, metallic and water-like sound design, wide empty space.",
     []
@@ -54759,6 +55997,13 @@
     [
      "melodigging-funk-automotivo"
     ]
+   ],
+   [
+    "It is a branch of funk carioca that blends funk mandelão with electronic and bass music.",
+    [
+     "wp-funk-carioca"
+    ],
+    "blends elements of funk mandelão, electronic music, bass music"
    ]
   ],
   "from": [
@@ -54780,11 +56025,25 @@
   ],
   "groove": [
    [
+    "Its rhythm is unlike phonk or drift phonk, despite the nickname Brazilian phonk.",
+    [
+     "wp-funk-carioca"
+    ],
+    "the rhythm is not similar to it and does not belong to either"
+   ],
+   [
     "Hard repeated kick pattern with funk syncopation, short loops, stutters and drops; the low end is pushed until it clips.",
     []
    ]
   ],
   "palette": [
+   [
+    "The sound is distinct and aggressive. The lyrics cover subjects such as drugs, sex and showing off wealth.",
+    [
+     "wp-funk-carioca"
+    ],
+    "with lyrics that address topics such as drugs, sex, and ostentation"
+   ],
    [
     "Overdriven bass and kick made for car speakers, sirens, sharp repeating synth notes, shouted Portuguese MC vocals with reverb.",
     []
@@ -55045,11 +56304,25 @@
   ],
   "groove": [
    [
+    "Phonk house drops the rap backbeat for a regular club kick, so every quarter note pushes forward.",
+    [
+     "btr-phonk"
+    ],
+    "instead of a rap backbeat, every quarter note pushes forward"
+   ],
+   [
     "Steady house kick on every beat, offbeat hats, clap on two and four, bass ducking under the kick.",
     []
    ]
   ],
   "palette": [
+   [
+    "Phonk house puts dark vocal chops, cowbell lines or textures from Memphis rap over the club kick.",
+    [
+     "btr-phonk"
+    ],
+    "places dark vocal chops, cowbell lines or Memphis-derived textures"
+   ],
    [
     "Cowbell lead, pitched-down rap vocal chops, distorted sliding bass, lo-fi tape texture, risers.",
     []
@@ -55182,6 +56455,13 @@
   ],
   "palette": [
    [
+    "The 2019 single \"Baita Jou Sabela\", by Die Antwoord and the rapper Slagysta, mixes Afrikaans, English and Sabela rap vocals.",
+    [
+     "wp-gqom"
+    ],
+    "a combination of Afrikaans, English and Sabela rap vocal-delivery"
+   ],
+   [
     "Deep booming drums, dark drones and stabs, Cape Afrikaans rap and chants, crowd shouts, whistles.",
     []
    ]
@@ -55290,6 +56570,13 @@
     [
      "grammy-amapiano-10"
     ]
+   ],
+   [
+    "Also called Nigerian amapiano, it gains prominence in the early 2020s as a variant of Afrobeats.",
+    [
+     "wp-amapiano"
+    ],
+    "gained prominence in the early 2020s as a popular variant"
    ]
   ],
   "from": [
@@ -55315,11 +56602,25 @@
   ],
   "groove": [
    [
+    "Nigerian Afrobeats percussion and vocal styles combine with the South African log drum.",
+    [
+     "bsr-amapiano"
+    ],
+    "blends traditional Nigerian Afrobeats percussion and vocal stylings"
+   ],
+   [
     "Mid-tempo swung groove with shakers, rim clicks and Afrobeats syncopation, the log drum answering the vocal.",
     []
    ]
   ],
   "palette": [
+   [
+    "Groovy melodies and soulful vocals sit over atmospheric synths, often with touches of jazz, deep house and hip-hop.",
+    [
+     "recentmusic-afropiano"
+    ],
+    "groovy melodies, soulful vocals, and rhythmic drum patterns"
+   ],
    [
     "Log drum bass, airy chords and pads, shakers, sung Pidgin or English hooks, light guitar or flute lines.",
     []
@@ -55840,6 +57141,13 @@
     [
      "md-psycore-038"
     ]
+   ],
+   [
+    "Psycore as a psytrance and hardcore fusion comes as more psytrance artists try 180 to 200 BPM and faster, in a scene that traditionally stays around 130 to 140.",
+    [
+     "harddata-psycore"
+    ],
+    "More and more psy artists from around the world started to experiment"
    ]
   ],
   "from": [
@@ -55867,11 +57175,32 @@
   ],
   "groove": [
    [
+    "Psycore is often so fast that a listener can hardly hear a groove.",
+    [
+     "psytranceguide"
+    ],
+    "It's often so fast that you hardly can hear any groove"
+   ],
+   [
     "Very fast kick with a one-note bass in rapid subdivisions that blurs into a rumble; few snares.",
     []
    ]
   ],
   "palette": [
+   [
+    "The sound is brutal and intense, with very aggressive soundscapes and glitchy effects.",
+    [
+     "psytranceguide"
+    ],
+    "the most aggressive soundscapes with glitchy special effects"
+   ],
+   [
+    "Wikipedia groups psycore with dark psytrance, a style without vocals that commonly samples speech from films, especially horror films.",
+    [
+     "wp-trance-list"
+    ],
+    "usually being taken from different kind of movies (especially horror movies)"
+   ],
    [
     "Noisy FM sounds, swirling layers, dark reverb pads, glitches, horror samples.",
     []
@@ -57131,6 +58460,13 @@
   ],
   "palette": [
    [
+    "The sound is darker and harder than vocal trance, with a continued stress on melodic figures.",
+    [
+     "crossfadr-trouse"
+    ],
+    "a darker, harder sonic palette - sometimes called trouse, sometimes called trance 2.0"
+   ],
+   [
     "Bright supersaws, piano or vocal in the breakdown, electro style plucks, big white-noise risers.",
     []
    ]
@@ -57556,6 +58892,20 @@
      "s2-jawiki-artcore"
     ],
     "音楽ゲームを中心とした同人音楽シーンにおいて独自の進化"
+   ],
+   [
+    "In the drum and bass sense, the name artcore arrives when intelligent producers appear on various labels, and it points to the artful side of the music.",
+    [
+     "12edit-artcore"
+    ],
+    "музыку подобного рода решили называть арткором, намекая на искусную составляющую музыки"
+   ],
+   [
+    "In a separate hardcore sense, artcore is a small, melodic subgenre that the Dutch DJ Patrick van Kerckhoven invents for Ruffneck Records.",
+    [
+     "12edit-artcore"
+    ],
+    "Ван Керкховен берет за основу artcore - свое музыкальное изобретение"
    ]
   ],
   "from": [
@@ -57584,6 +58934,13 @@
      "s2-jawiki-artcore"
     ],
     "高速ドラムンベースと様々なジャンルのEDM"
+   ],
+   [
+    "Most tracks use a more varied form of the usual drum and bass beat, with less bass.",
+    [
+     "eswp-artcore-058"
+    ],
+    "una versión más variada del beat comúnmente utilizado en el Drum and Bass"
    ]
   ],
   "palette": [
@@ -57593,6 +58950,20 @@
      "s2-jawiki-artcore"
     ],
     "クラシック音楽、アコースティックなピアノや弦楽器"
+   ],
+   [
+    "A separate hardcore style, also called artcore, is melodic because it makes wider use of the Roland Juno synth.",
+    [
+     "12edit-artcore"
+    ],
+    "отличается мелодичностью, благодаря расширенному присутствию синтезатора Roland Juno"
+   ],
+   [
+    "In the dōjin music style, piano is the lead instrument, and other instruments such as electric guitar often join it.",
+    [
+     "eswp-artcore-058"
+    ],
+    "utilizan el piano como el instrumento principal, aunque suelen utilizarse otros instrumentos"
    ]
   ],
   "structure": [
@@ -58729,6 +60100,13 @@
     [
      "wd-chicago-hard-house"
     ]
+   ],
+   [
+    "The style blends Chicago house with funky house and hard house, and is tied to a rebellious underground club subculture.",
+    [
+     "wp-house-styles"
+    ],
+    "mixing elements of Chicago house, funky house and hard house"
    ]
   ],
   "from": [
@@ -58896,6 +60274,13 @@
     [
      "wp-hardstyle"
     ]
+   ],
+   [
+    "Hardstyle's tempo starts in a range of 135 to 150 BPM and later rises to 150 to 160.",
+    [
+     "wp-hardstyle"
+    ],
+    "from a range of 135 to 150 to a range of 150 to 160"
    ]
   ],
   "groove": [
@@ -59317,6 +60702,20 @@
   ],
   "groove": [
    [
+    "Tracks often put five snares in a bar, stressing beats one and four, in place of the multiples of four that house and techno kicks use.",
+    [
+     "dazed-hard-drum"
+    ],
+    "hard drum tracks often fit five snares in a bar"
+   ],
+   [
+    "DJ JM's take on the style pairs crisp snares and syncopated rhythms with thundering basslines.",
+    [
+     "ra-djjm"
+    ],
+    "Crisp snares, syncopated rhythms and thundering basslines"
+   ],
+   [
     "Syncopated kick and snare pattern with accents on beats one and four, dense hand percussion and tom answers, gaps before each return.",
     []
    ]
@@ -59574,6 +60973,13 @@
      "md-hard-trap",
      "cultr-insane"
     ]
+   ],
+   [
+    "A Los Angeles producer helps develop it by crossing hard dance with trap and dubstep, for an aggressive sound.",
+    [
+     "ericalper-shoota"
+    ],
+    "helped develop the genre by combining hard dance, trap and dubstep"
    ]
   ],
   "lineageCite": [
@@ -60018,6 +61424,13 @@
    ]
   ],
   "palette": [
+   [
+    "Dark techno uses sparse vocal samples; uplifting hooks and emotional breakdowns are rarer than in melodic techno, and acid lines sometimes appear.",
+    [
+     "tracknack-dark"
+    ],
+    "fewer uplifting hooks or emotional breakdowns"
+   ],
    [
     "Rumbling low end, metallic hits, dissonant synth tones, long reverb and few melodies.",
     []
@@ -60577,6 +61990,13 @@
   ],
   "palette": [
    [
+    "Peak time techno has powerful kicks and sharp percussion, and its range includes acid-infused tracks.",
+    [
+     "volumo-peak"
+    ],
+    "with powerful kick drums, sharp percussion"
+   ],
+   [
     "Rumble bass, synth stabs, acid lines, low synth horns, white noise sweeps and repeated vocal samples.",
     []
    ]
@@ -60720,6 +62140,13 @@
    ]
   ],
   "groove": [
+   [
+    "It usually keeps the fast basslines of EBM and the hard snare on beats 2 and 4.",
+    [
+     "wpnl-tbm"
+    ],
+    "de snelle basslines en de harde snare op tel 2 en 4"
+   ],
    [
     "A steady four-on-the-floor kick, hard snare and a repeating sixteenth-note bass sequence that leads the track.",
     []
@@ -61101,6 +62528,13 @@
     [
      "crack-bubbling"
     ]
+   ],
+   [
+    "The young producers mix dancehall samples from their parents' records with house and US hip-hop. The tracks spread through MSN Messenger, torrents and Dutch social media.",
+    [
+     "crack-bubbling"
+    ],
+    "took samples from their parents' dancehall records and mixed them with house"
    ]
   ],
   "from": [
@@ -61125,6 +62559,13 @@
    ]
   ],
   "groove": [
+   [
+    "Towering drum fills build up to drops that defy gravity.",
+    [
+     "crack-bubbling"
+    ],
+    "towering drum fills that build to gravity-defying drops"
+   ],
    [
     "Four-on-the-floor house kick with dancehall syncopation in snares and percussion, busy snare rolls and sudden stops.",
     []
@@ -61413,6 +62854,13 @@
      "s2-bc-moodymann"
     ],
     "singular take on dusty, sample-based house music"
+   ],
+   [
+    "From the mid-1990s, Moodymann, Theo Parrish, Rick Wilhite and Marcellus Pittman develop a distinctive sample-based, often deliberately rough Detroit house sound.",
+    [
+     "wp-detroit-techno"
+    ],
+    "developed a distinctive, sample-based and often deliberately rough Detroit house sound"
    ]
   ],
   "structure": [
@@ -62355,6 +63803,13 @@
     [
      "wp-hard-house"
     ]
+   ],
+   [
+    "It later gives birth to the donk scene in Britain and to poky in Spain.",
+    [
+     "wp-hard-house"
+    ],
+    "Years later the genre gave birth to Britain's donk scene and Spain scene poky"
    ]
   ],
   "from": [
@@ -62388,6 +63843,13 @@
    ]
   ],
   "palette": [
+   [
+    "The style is built around the bamboo bass or donk, a metallic synthesizer bass.",
+    [
+     "wp-hardbass"
+    ],
+    "built around the bamboo bass, or donk bass (a type of metallic bass synthesizer sound"
+   ],
    [
     "Hollow metallic bamboo bass, simple rave stabs, sampled shouts, open hats and snare rolls.",
     []
@@ -62493,6 +63955,20 @@
     [
      "md-scouse-house"
     ]
+   ],
+   [
+    "The origin of the sound is debated, but it is thought to come from the Netherlands in the 1990s, before the style takes shape in North West England.",
+    [
+     "wp-hard-house"
+    ],
+    "thought to have come from the Netherlands in the 1990s"
+   ],
+   [
+    "Wikipedia dates the first appearance of scouse house to around 1999.",
+    [
+     "wp-trouse"
+    ],
+    "A style of UK hard house which first emerged around 1999"
    ]
   ],
   "from": [
@@ -62521,6 +63997,13 @@
    ]
   ],
   "palette": [
+   [
+    "The defining \"donk\" sound, which later gives the style its name, is a very rubbery, rebounding thwack.",
+    [
+     "wp-hard-house"
+    ],
+    "particularly rubbery, rebounding thwack"
+   ],
    [
     "Short rubbery pipe bass with octave jumps, bright synths, pop-style vocals, MC lines and rave stabs.",
     []
@@ -62647,6 +64130,13 @@
     [
      "testpressing-ukhouse"
     ]
+   ],
+   [
+    "The makers of early UK house come from soul, funk, hip-hop, alternative rock and industrial music, and carry some of those influences into it.",
+    [
+     "testpressing-ukhouse"
+    ],
+    "came from all kinds of musical backgrounds - soul, funk, hip-hop, alternative rock"
    ]
   ],
   "from": [
@@ -62787,6 +64277,13 @@
     [
      "rbma-footwork"
     ]
+   ],
+   [
+    "Footwork jungle rests on traits that footwork and jungle share, and on the excitement that mix creates in DJ sets.",
+    [
+     "rbma-footwork"
+    ],
+    "noticing the shared DNA of footwork and jungle"
    ]
   ],
   "from": [
@@ -62936,6 +64433,13 @@
     [
      "wp-dnb"
     ]
+   ],
+   [
+    "Under its other name, ambient jungle, it develops from early-1990s breakbeat hardcore as a counterpoint to darkside.",
+    [
+     "wp-jungle"
+    ],
+    "evolved out of the breakbeat hardcore scene in the early 1990s in contrast"
    ]
   ],
   "from": [
@@ -62961,11 +64465,25 @@
   ],
   "groove": [
    [
+    "The style puts atmosphere and melody ahead of complex, re-sequenced breakbeats.",
+    [
+     "wp-jungle"
+    ],
+    "atmospheric, melodic elements than complex, re-sequenced breakbeats"
+   ],
+   [
     "Edited breakbeats that roll softly, ghost snares, a round sub line and long gaps for pads.",
     []
    ]
   ],
   "palette": [
+   [
+    "The sound is calm and synthetic, with smooth synth lines, deep bass and samples where liquid drum and bass uses real instruments.",
+    [
+     "wp-liquid"
+    ],
+    "creates a calmer yet more synthetic sound, using smooth synth lines"
+   ],
    [
     "Wide warm pads, soft keys, bells, wordless vocal samples, deep sub and lightly chopped breaks.",
     []
@@ -63244,11 +64762,25 @@
   ],
   "groove": [
    [
+    "Neurohop does not rely on one type of percussion the way hybrid trap does, and takes a major influence from drum and bass.",
+    [
+     "sub-neurohop"
+    ],
+    "neurohop doesn't rely on one type of percussion as hybrid trap does"
+   ],
+   [
     "Swung half-time or hip hop beat with a big snare, fine edits, stutters and syncopated bass phrases.",
     []
    ]
   ],
   "palette": [
+   [
+    "Neurohop has glitchy, skittering sounds, synth distortion and jazz and funk influences. The bass design leads but is lighter and less brash than in some related styles.",
+    [
+     "sub-neurohop"
+    ],
+    "it also aligns with glitchy, skittering sonics and synth distortion"
+   ],
    [
     "Modulated reese and FM basses, crisp layered drums, foley clicks, glitch cuts, funk or jazz chords and vocal chops.",
     []
@@ -63803,6 +65335,20 @@
     [
      "insomniac-wcbreaks"
     ]
+   ],
+   [
+    "California producers build the sound on British breakbeat hardcore, with crisper and more repetitive production.",
+    [
+     "substack-wcbreaks"
+    ],
+    "developing the sound based off of British Breakbeat Hardcore but with crisper"
+   ],
+   [
+    "Insomniac says the funky breaks sound emerges in the mid-1990s in the UK as well as on the US West Coast.",
+    [
+     "insomniac-funky-breaks"
+    ],
+    "emerged in the mid '90s in more uptempo spaces in the UK"
    ]
   ],
   "from": [
@@ -64070,6 +65616,13 @@
     [
      "wp-dubstep"
     ]
+   ],
+   [
+    "Around the 2020s the term colour bass starts to take in the bright style of melodic riddim and to expand on it.",
+    [
+     "wp-riddim"
+    ],
+    "began to encompass this style of production and expand upon it"
    ]
   ],
   "from": [
@@ -64096,6 +65649,13 @@
    ]
   ],
   "palette": [
+   [
+    "Colour bass stresses melody, emotion and vibrancy, and sits midway from supersaw-heavy melodic dubstep to harder, impact-driven dubstep.",
+    [
+     "wp-riddim"
+    ],
+    "equidistant between supersaw-punctuated melodic dubstep and more aggressive"
+   ],
    [
     "Resonant tuned bass, comb filters and vocoder chords, shimmering plucks, wide supersaws, clean sub.",
     []
@@ -64210,6 +65770,13 @@
     [
      "wp-2step"
     ]
+   ],
+   [
+    "The late 1990s dark garage sound lays the ground for both grime and dubstep.",
+    [
+     "wp-ukg"
+    ],
+    "would set the groundwork for both grime and dubstep"
    ]
   ],
   "from": [
@@ -65616,6 +67183,13 @@
   ],
   "palette": [
    [
+    "R&B singers usually perform over the instrumentals without an MC, which shows a softer side of grime with a still rugged sound.",
+    [
+     "wp-grime"
+    ],
+    "usually without an MC rapping alongside them"
+   ],
+   [
     "Soft synth chords, strings, square-wave bass, crisp snares, sung R&B hooks, sometimes an MC verse.",
     []
    ]
@@ -65879,6 +67453,13 @@
    ]
   ],
   "palette": [
+   [
+    "The electronic textures of ambient pop can have a hypnotic, meditative quality.",
+    [
+     "wp-ambient"
+    ],
+    "with hypnotic and meditative aspects"
+   ],
    [
     "Washed guitar, warm pads, piano, soft distant vocal, tape echo, long reverb, gentle bass.",
     []
@@ -66790,6 +68371,13 @@
    ]
   ],
   "palette": [
+   [
+    "A gentler retro synth style with softly shaped textures, breathy vocals and a downtempo delivery.",
+    [
+     "s2-electroz"
+    ],
+    "softly sculpted textures, breathy vocals, and downtempo delivery"
+   ],
    [
     "Lush analog-style pads, chorus guitar, glassy bells, soft arpeggios, long reverb, breathy vocal.",
     []
@@ -67882,6 +69470,13 @@
      "s2-dazed-edbanger"
     ],
     "Though their ultra-distorted sound was often imitated"
+   ],
+   [
+    "French electro is a variant of electro house with influences from electroclash and nu-disco.",
+    [
+     "wp-house-styles"
+    ],
+    "French electro (electro house variant, influenced by electroclash and nu-disco)"
    ]
   ],
   "from": [
@@ -68588,11 +70183,25 @@
   ],
   "groove": [
    [
+    "Its own style of beats carries rattling drums built for clubs.",
+    [
+     "dazed-flex"
+    ],
+    "cannibalising obscure samples, and rattling club-ready drums"
+   ],
+   [
     "Heavy halting dancehall pulse with doubled kick hits, gaps for dancers' moves and hard accents.",
     []
    ]
   ],
   "palette": [
+   [
+    "Pop-culture samples collide with steely sound design over grooves close to dancehall.",
+    [
+     "ra-epicb"
+    ],
+    "collision of pop-culture samples, steely sound design and dancehall-like grooves"
+   ],
    [
     "Booming 808 sub, rattling club drums, chopped vocal samples, laser and impact effects, dark synth pads.",
     []
@@ -68724,6 +70333,13 @@
    ]
   ],
   "palette": [
+   [
+    "Leo PaLayeng sings in the manner of the Acholi and Luo people, with lyrics that speak much about them.",
+    [
+     "pam-palayeng"
+    ],
+    "The lyrics talk a lot about the people"
+   ],
    [
     "Programmed calabash and hand drums, ankle bells, call-and-response voices, harp or thumb-piano lines, simple synth bass.",
     []
@@ -68992,6 +70608,13 @@
   ],
   "palette": [
    [
+    "On FabricLive.50 the sound moves at a slow cruise, with rumbling low bass, minimal clicks and soulful a cappellas that float in now and then.",
+    [
+     "ra-fabriclive50"
+    ],
+    "minimal clicks of Code 3's \"Living Proof\""
+   ],
+   [
     "Deep sub, Detroit-style chords, cold or soft vocal fragments, tight small percussion, long reverbs.",
     []
    ]
@@ -69104,6 +70727,13 @@
     [
      "wp-ruta"
     ]
+   ],
+   [
+    "In the second half of the 1980s, bakalao is the local name for electronic dance music played in Valencian clubs alongside pop and rock.",
+    [
+     "wp-makina"
+    ],
+    "an association of electronic dance music played together with pop and rock"
    ]
   ],
   "from": [
@@ -69380,6 +71010,13 @@
     [
      "wp-vaporwave"
     ]
+   ],
+   [
+    "Its inspiration comes from many genres, such as downtempo, trip-hop, lounge, world music, jazz and house.",
+    [
+     "vanpaugam-barber"
+    ],
+    "comes from a wide variety of other genres like downtempo, trip-hop, lounge"
    ]
   ],
   "from": [
@@ -69402,6 +71039,13 @@
    ]
   ],
   "palette": [
+   [
+    "The sound tends to be bass-heavy and melodic rather than chaotic. It typically avoids the warbled, melted-tape quality of much vaporwave.",
+    [
+     "vanpaugam-barber"
+    ],
+    "The style tends to be heavy on bass and have a slant towards melodic"
+   ],
    [
     "Slowed jazz and lounge loops, saxophone and electric piano, round bass, reverb, gentle tape or vinyl haze.",
     []
@@ -69656,6 +71300,13 @@
     [
      "md-broken-transmission"
     ]
+   ],
+   [
+    "The name broken transmission is one of the subgenre terms that users on 4chan and Reddit invent after vaporwave's first wave.",
+    [
+     "wp-vaporwave"
+    ],
+    "new terms were invented by users on 4chan and Reddit"
    ]
   ],
   "from": [
@@ -69804,6 +71455,13 @@
    ]
   ],
   "groove": [
+   [
+    "In the 1990s the style develops alongside dance battles. Producers such as Serginho Boogie add breaks to suit pop-and-lock dancing.",
+    [
+     "crack-bubbling"
+    ],
+    "producers like Serginho Boogie added breaking rhythms to match pop-and-lock dance styles"
+   ],
    [
     "Fast dancehall pattern with stuttered, chopped repeats and short breaks for dancers.",
     []
@@ -70033,6 +71691,20 @@
     [
      "vice-berite"
     ]
+   ],
+   [
+    "Besides gqom, Afrotrap, Baltimore, ballroom and kuduro, the blend also takes from grime.",
+    [
+     "wp-gqom"
+    ],
+    "Baltimore house, ballroom house, kuduro and grime"
+   ],
+   [
+    "Teki Latex says the idea of a new French sound grew at club nights after the group lost its regular meeting place.",
+    [
+     "vice-berite"
+    ],
+    "We no longer had a place to meet regularly but that idea"
    ]
   ],
   "from": [
@@ -70165,6 +71837,13 @@
    ]
   ],
   "groove": [
+   [
+    "The 4/4 rhythm patterns of hardcore join the structures and atmospheres of darkstep.",
+    [
+     "soundbridge-darkstep"
+    ],
+    "It combined the 4/4 rhythm patterns of hardcore electronic dance music"
+   ],
    [
     "A hard distorted kick, often four-on-the-floor, layered with fast breaks and switches into two-step drum and bass.",
     []
@@ -70720,6 +72399,13 @@
    ]
   ],
   "palette": [
+   [
+    "Some dungeon chip artists join the chip sound to the look of old computer and tabletop RPGs, and most of those records share a raw production.",
+    [
+     "io-dungeon-chip"
+    ],
+    "a chip sound with an aesthetic of old computer and tabletop RPGs"
+   ],
    [
     "Square and triangle wave melodies, fast chip arpeggios, noise-channel percussion, FM bells and long reverb.",
     []
@@ -71436,6 +73122,13 @@
      "s2-dmnw"
     ],
     "wobbly basslines and some swinging percussion"
+   ],
+   [
+    "The sound seems to rest mainly on British breakbeat, mid-tempo breaks and glitch hop.",
+    [
+     "s2-stereofox"
+    ],
+    "exists largely in UK breaks, midtempo breaks, and glitch hop"
    ]
   ],
   "palette": [
@@ -71590,6 +73283,20 @@
   ],
   "groove": [
    [
+    "Halftime rearranges the rhythmic accents of drum and bass to get a hip hop feel, adding elements of footwork and trap to a dubstep influence.",
+    [
+     "beatportal-dnb-history"
+    ],
+    "rearranging the rhythmic accents of drum & bass to achieve a hip hop feel"
+   ],
+   [
+    "The drums run in half time, but the tempo and the sub-bass stay those of drum and bass.",
+    [
+     "wp-darkstep"
+    ],
+    "the beat structure is half time, while the remaining elements still adhere"
+   ],
+   [
     "Kick on the one, one big snare on beat three, with rolling hats and ghost percussion at double speed.",
     []
    ]
@@ -71718,6 +73425,13 @@
     [
      "wp-dark-ambient"
     ]
+   ],
+   [
+    "Some artists move to a darker ambient sound in reaction against the cosy side of early ambient techno; the 1994 Isolationism compilation sums up that tendency.",
+    [
+     "wp-ambient-techno"
+    ],
+    "served as a summary of this darker tendency"
    ]
   ],
   "from": [
@@ -71741,6 +73455,13 @@
    ]
   ],
   "palette": [
+   [
+    "The journalist David Segal calls isolationism the sinister, antisocial cousin of ambient.",
+    [
+     "wp-dark-ambient"
+    ],
+    "sinister, antisocial cousin"
+   ],
    [
     "Low drones, scraping textures, feedback, dissonant loops, field recordings and distant metallic hits.",
     []
@@ -72689,6 +74410,13 @@
    [
     "No source opened defines one place or date of origin for the genre label.",
     []
+   ],
+   [
+    "Around the end of the 1960s and into the early 1970s, novelty records use the new Moog to cover popular songs.",
+    [
+     "wp-moog-cookbook"
+    ],
+    "featured cover versions of popular songs using the then-new Moog synthesizer"
    ]
   ],
   "from": [],
@@ -73818,11 +75546,25 @@
   ],
   "groove": [
    [
+    "Outrun typically has a stiff four-on-the-floor beat that recalls house and its Euro disco roots.",
+    [
+     "s2-electroz"
+    ],
+    "typified by a stiff, four-on-the-floor beat reminiscent of House music"
+   ],
+   [
     "Steady four-on-the-floor or kick and snare drive with a running eighth or sixteenth bass.",
     []
    ]
   ],
   "palette": [
+   [
+    "Clean, articulate synth melodies and vibrant retro tones are typical, with vintage elements from films, television and video games.",
+    [
+     "s2-electroz"
+    ],
+    "clean and articulate synthesizer melodies"
+   ],
    [
     "Analog-style bass arpeggios, gated snare, bright saw leads, chorused pads, engine or road effects.",
     []
@@ -73949,6 +75691,13 @@
     [
      "yt-nvpRamkQNy0"
     ]
+   ],
+   [
+    "Wikipedia names powerstomp as one of the styles that inspired hardbass, a Russian style from the late 1990s.",
+    [
+     "wp-trouse"
+    ],
+    "bouncy techno, Scouse house, powerstomp and hardstyle"
    ]
   ],
   "to": [],
@@ -74944,6 +76693,13 @@
      "s2-ubc"
     ],
     "Antes de vir o rock doido, havia o tecnofunk"
+   ],
+   [
+    "Funk reaches Pará at scale as Southeastern MCs such as MC Brinquedo and Mr. Catra spread it, and the local aparelhagem scene takes it in a Pará version, tecnofunk.",
+    [
+     "s2-dol"
+    ],
+    "o funk não poderia entrar sem contar com uma versão \"mais paraense\""
    ]
   ],
   "from": [
@@ -75386,6 +77142,13 @@
   ],
   "groove": [
    [
+    "Twerk relies less than New Orleans bounce on the \"Brown\" and \"Triggerman\" drum loops, but keeps a bouncy groove.",
+    [
+     "runthetrap-twerk"
+    ],
+    "not as heavily based on the \"Brown\" or \"Triggerman\" beats"
+   ],
+   [
     "Bouncy syncopated kick at a slow tempo, clap on the backbeat, double-time hats and chanted accents.",
     []
    ]
@@ -75792,6 +77555,13 @@
    ]
   ],
   "palette": [
+   [
+    "\"Aura phonk\" often describes cinematic music that projects confidence.",
+    [
+     "btr-phonk"
+    ],
+    "\"Aura phonk\" often describes cinematic confidence music"
+   ],
    [
     "Distorted 808 bass, dark washed pads, chiptune-like bell leads, pitched vocal chops and reverb.",
     []
@@ -76206,6 +77976,13 @@
   ],
   "groove": [
    [
+    "A montagem marked MTG combines parts, beats and voices from different songs into a remix that is always in a funk rhythm.",
+    [
+     "billboard-br-mtg"
+    ],
+    "resultando num remix, sempre em ritmo de funk"
+   ],
+   [
     "A funk tamborzão or phonk-funk kick pattern with one short vocal sample repeated and re-cut over it.",
     []
    ]
@@ -76331,11 +78108,25 @@
   ],
   "groove": [
    [
+    "The groove is a loose, atmospheric hip-hop feel with spacious drums.",
+    [
+     "btr-phonk"
+    ],
+    "Loose, atmospheric hip-hop grooveJazzy or dreamy samples, soft vocal chops"
+   ],
+   [
     "Trap drums with a half-time clap, quick hi-hat rolls, cowbell or rim percussion and a long 808.",
     []
    ]
   ],
   "palette": [
+   [
+    "Samples in rare phonk can be dreamy, with soul loops or jazz harmony, and the result can sound airy and melodic.",
+    [
+     "btr-phonk"
+    ],
+    "Early and rare phonk may use jazz chords, soul loops"
+   ],
    [
     "Memphis rap vocal chops, jazzy or cartoon samples, clean 808, cowbell, soft tape saturation.",
     []
@@ -76442,6 +78233,13 @@
     [
      "scielo-technical-turn"
     ]
+   ],
+   [
+    "It arises as the Pacifying Police Unit (UPP) policies end. Those policies had occupied favelas and limited baile funk parties.",
+    [
+     "ptwp-funk-carioca"
+    ],
+    "surgiu no contexto do fim das políticas das Unidades de Polícia Pacificadora"
    ]
   ],
   "from": [
@@ -76462,6 +78260,13 @@
    ]
   ],
   "groove": [
+   [
+    "It is among Rio styles such as afrofunk that have faster rhythms with more swing, an afro-house influence and a warmer feel.",
+    [
+     "s2-diffr"
+    ],
+    "accelerated rhythms with a more pronounced swing, influenced by afro-house"
+   ],
    [
     "A tight tamborzão at 150 BPM with short kicks, claps and vocal commands on top.",
     []
@@ -76695,6 +78500,13 @@
     [
      "billboard-br-mtg"
     ]
+   ],
+   [
+    "The term MTG arises among Rio de Janeiro funk DJs, and the practice of building montages dates from the 1990s and 2000s. Belo Horizonte later adopts the tag.",
+    [
+     "ptwp-funk-carioca"
+    ],
+    "O termo surgiu entre os DJs de funk do Rio de Janeiro"
    ]
   ],
   "from": [
@@ -76985,6 +78797,13 @@
      "s2-g1"
     ],
     "é um som bem curto, estacado"
+   ],
+   [
+    "Ritmada is more percussive than bruxaria and tends to be driven by swing.",
+    [
+     "s2-diffr"
+    ],
+    "ritmada tends to be more erotic and swing-driven"
    ]
   ],
   "palette": [
@@ -77001,6 +78820,13 @@
      "s2-diffr"
     ],
     "often sampling Afro-Brazilian instruments such as atabaques"
+   ],
+   [
+    "Ritmada is more melodic and somewhat lighter than bruxaria, and tends to be more erotic.",
+    [
+     "s2-diffr"
+    ],
+    "more melodic, and somewhat lighter"
    ]
   ],
   "structureNote": "The bar counts are a common template written for this page. They are not from a source.",
@@ -77616,11 +79442,32 @@
   ],
   "groove": [
    [
+    "The fast, repetitive beat takes amapiano's log drum but usually plays a tighter, more urgent rhythm than amapiano, with insistent percussion.",
+    [
+     "ewn-lekompo"
+    ],
+    "usually pushes towards a tighter, more urgent rhythm"
+   ],
+   [
     "A steady, rickety and urgent dance rhythm with amapiano-style log drum hits.",
     []
    ]
   ],
   "palette": [
+   [
+    "Bright, piercing synths recall hard electro and sit with amapiano log drums over a steady, rickety rhythm.",
+    [
+     "okayafrica-lekompo"
+    ],
+    "bright, piercing synths that nod to hard electro; log drums borrowed"
+   ],
+   [
+    "Voices use Limpopo languages such as Sepedi and Xitsonga, both sung and spoken. Compact hooks and call-and-response phrases let a crowd join in.",
+    [
+     "ewn-lekompo"
+    ],
+    "Call and response phrases make tracks easy to claim in a crowd"
+   ],
    [
     "Bright piercing synth leads, log drum, communal vocals in Sepedi and other Limpopo languages.",
     []
@@ -77750,11 +79597,25 @@
   ],
   "groove": [
    [
+    "The log drum is not just support: it is the main melody of the track, over clattering shakers and dry rimshots.",
+    [
+     "bsr-amapiano"
+    ],
+    "the log drum does not merely support the track; it is the track's primary melody"
+   ],
+   [
     "Sparse kick, clattering shakers and dry rimshots, with the log drum as the main melody.",
     []
    ]
   ],
   "palette": [
+   [
+    "The sound is dark, minimal and percussive. It drops the lush jazzy chords of private school amapiano and uses vocal chants or ad-libs instead of full toplines.",
+    [
+     "bsr-amapiano"
+    ],
+    "It features vocal chants or ad-libs rather than full melodic toplines"
+   ],
    [
     "Short knocking log drum, whistles, chant hooks, thin pads, few chords.",
     []
@@ -77864,6 +79725,20 @@
     [
      "wp-tarraxinha"
     ]
+   ],
+   [
+    "At its start, tarraxinha draws criticism for being too sensual.",
+    [
+     "wp-tarraxinha"
+    ],
+    "During its inception tarraxinha was criticized for being too sensual."
+   ],
+   [
+    "Alongside kizomba, tarraxinha is an influence on Urban Kiz.",
+    [
+     "wp-tarraxinha"
+    ],
+    "tarraxinha has been the influence of Urban Kiz"
    ]
   ],
   "from": [],
@@ -78206,6 +80081,13 @@
     [
      "ishkur-mcprog"
     ]
+   ],
+   [
+    "The guide's author says they somewhat invented, or inspired, the name McProg for Vocal Prog, though not the music.",
+    [
+     "ishkur-mcprog"
+    ],
+    "something that I somewhat invented or inspired to invent"
    ]
   ],
   "from": [
@@ -79681,6 +81563,13 @@
     [
      "wp-es-classic-trance"
     ]
+   ],
+   [
+    "It is more atmospheric than acid trance, with gentler synth lines and elements taken from ambient.",
+    [
+     "wp-es-classic-trance"
+    ],
+    "tiene pistas más atmosféricas, utilizan líneas synth más suaves y otros elementos del Ambient"
    ]
   ],
   "structureNote": "The bar counts are a common template written for this page. They are not from a source.",
@@ -79929,6 +81818,13 @@
     [
      "bpt-rdh-trance"
     ]
+   ],
+   [
+    "In a Beatportal interview, deep trance is described as closer to the roots of progressive than today's progressive trance, with a modern sound.",
+    [
+     "bpt-rdh-trance"
+    ],
+    "Deep Trance is actually closer to the roots of Progressive"
    ]
   ],
   "from": [
@@ -80062,6 +81958,13 @@
      "s2-wknc"
     ],
     "only been released starting in 2020"
+   ],
+   [
+    "Within the Y2K trance revival, Nuphory and many others take hypertrance in a direction more directly inspired by Virtual Self.",
+    [
+     "s2-wknc"
+    ],
+    "more directly inspired by the previously discussed Virtual Self"
    ]
   ],
   "from": [
@@ -80585,6 +82488,13 @@
     [
      "wp-it-brega-funk"
     ]
+   ],
+   [
+    "Portuguese Wikipedia dates tranceira to early 2020, through productions by Pabllo Vittar and Luísa Sonza.",
+    [
+     "s2-wppt-batidao"
+    ],
+    "O gênero surgiu no início de 2020"
    ]
   ],
   "from": [
@@ -81362,6 +83272,13 @@
   ],
   "groove": [
    [
+    "NME's Kyann-Sian Williams describes glitchcore by its hard 808s and by shrill hi-hats that keep stopping and restarting.",
+    [
+     "wp-digicore"
+    ],
+    "impaling 808s and wailing hi-hats that stop and start all over the place"
+   ],
+   [
     "Stop-start trap drums with busy hi-hat rolls and hard 808s, broken by stutters and sudden gaps.",
     []
    ]
@@ -81656,6 +83573,13 @@
   ],
   "palette": [
    [
+    "The older style favours very poor sound quality, as a move against commercial production, along with humour and psychedelia.",
+    [
+     "frwp-speedbass"
+    ],
+    "le son de très mauvaise qualité pour aller à l'opposé de toute production commerciale"
+   ],
+   [
     "Wobbly bassline bass, sub, chopped breaks, whistling or soulful vocal hooks, rave stabs.",
     []
    ]
@@ -81911,6 +83835,13 @@
     [
      "wp-hard-house"
     ]
+   ],
+   [
+    "Scouse house, the hard house style built on the pipe or donk sound, first emerges around 1999.",
+    [
+     "wp-trouse"
+    ],
+    "A style of UK hard house which first emerged around 1999."
    ]
   ],
   "to": [],
@@ -81932,6 +83863,20 @@
    ]
   ],
   "palette": [
+   [
+    "The namesake donk is a very rubbery, rebounding thwack that dominates the tracks.",
+    [
+     "wp-hard-house"
+    ],
+    "particularly rubbery, rebounding thwack"
+   ],
+   [
+    "The critic Simon Reynolds notes anonymous rapping and humorously boastful or sexist lyrics in donk.",
+    [
+     "wp-hard-house"
+    ],
+    "anonymous rapping, humorously boastful or sexist lyrics"
+   ],
    [
     "Rubbery pipe or donk bass, rave stabs, pitched vocals, MC raps, piano and supersaw hooks.",
     []
@@ -82046,6 +83991,13 @@
     [
      "ishkur-hard-acid"
     ]
+   ],
+   [
+    "Hard Acid is at first simply called acid.",
+    [
+     "ishkur-hard-acid"
+    ],
+    "of course was still just called Acid at the time"
    ]
   ],
   "to": [],
@@ -82892,11 +84844,25 @@
   ],
   "groove": [
    [
+    "Tekk runs on heavy, monotonous kicks.",
+    [
+     "wp-free-tekno"
+    ],
+    "due to its heavy and monotone kicks with repeating vocals"
+   ],
+   [
     "Heavy every-beat kick that doubles as the bass, snare on the backbeat and short repeating loops.",
     []
    ]
   ],
   "palette": [
+   [
+    "Tekk's sound is often described as \"dumb\" or \"asozial\" (antisocial), with repetitive vocals, and can be compared to schranz.",
+    [
+     "wp-freetekno-movement"
+    ],
+    "often described as \"dumb\" or \"asozial/assi,\" characterized by heavy, monotone kicks"
+   ],
    [
     "Distorted pitched kick, repeated vocal hooks, pop song fragments, simple bright synth stabs.",
     []
@@ -83023,6 +84989,13 @@
   ],
   "palette": [
    [
+    "The sound is Detroit techno at its most machine-like and stripped to raw efficiency.",
+    [
+     "ishkur-bangin"
+    ],
+    "Detroit Techno at its most machinelike essence"
+   ],
+   [
     "Punchy 909 drums, looped percussion, short stabs, rumbling bass, no vocals.",
     []
    ]
@@ -83141,6 +85114,13 @@
    [
     "No source opened gives a tempo for Berlin techno as a whole.",
     []
+   ],
+   [
+    "Berghain residents such as Marcel Dettmann and Ben Klock keep the energy of hard techno but slow it down; Klock likes 1990s records played six or eight percent slower.",
+    [
+     "wp-german-techno"
+    ],
+    "kept the volume and energy of hard techno but slowed it down"
    ]
   ],
   "groove": [
@@ -83150,6 +85130,13 @@
    ]
   ],
   "palette": [
+   [
+    "One writer hears Berlin techno as city grit and a sense of history, lightened only by the wish to party.",
+    [
+     "s2-reidht-rominimal"
+    ],
+    "expresses these observations of gritty urbanism and the weight of history"
+   ],
    [
     "Deep kick, reverb rumble, metallic percussion, dub chords, sparse stabs.",
     []
@@ -83534,6 +85521,20 @@
     [
      "ishkur-euro-techno"
     ]
+   ],
+   [
+    "Techno reaches Europe in 1988 and, with acid house, helps to produce New beat and the first early Euro Techno.",
+    [
+     "wp-es-classic-trance"
+    ],
+    "El estilo Techno llegó a Europa en 1988"
+   ],
+   [
+    "Ishkur sees it as the middle step from Detroit and UK techno to anthemic, singalong rave music.",
+    [
+     "ishkur-euro-techno"
+    ],
+    "Euro Techno is that intermediary step"
    ]
   ],
   "from": [
@@ -84716,6 +86717,13 @@
     [
      "ishkur-euro-deep-house"
     ]
+   ],
+   [
+    "Where US deep house draws on soul, blues and jazz, the European kind takes its cue from the easy mood of Balearic music.",
+    [
+     "ishkur-euro-deep-house"
+    ],
+    "similar-but-different model of inspiration: The easy-going vibes of Balearic music"
    ]
   ],
   "from": [
@@ -84736,11 +86744,25 @@
   ],
   "groove": [
    [
+    "Its tribal percussion is busier than that of US deep house.",
+    [
+     "ishkur-euro-deep-house"
+    ],
+    "little things like more busy tribal percussion, spanish guitar"
+   ],
+   [
     "Soft four-on-the-floor, busy tribal percussion and a light swing.",
     []
    ]
   ],
   "palette": [
+   [
+    "It uses more Korg pads and organ and fewer organic basslines, plus Spanish guitar, panpipes, glockenspiel, waves, seagulls and sea mammal calls.",
+    [
+     "ishkur-euro-deep-house"
+    ],
+    "greater usage of Korg pads (and organ), less reliance on organic basslines"
+   ],
    [
     "Korg-style pads and organ, fewer organic basslines, marimba or glockenspiel, Spanish guitar, pan flute, waves and seagulls.",
     []
@@ -84857,6 +86879,13 @@
    ]
   ],
   "groove": [
+   [
+    "Ishkur describes the style as electroclash carried by a house kick.",
+    [
+     "ishkur-filthy-electrohouse"
+    ],
+    "really just Electroclash with a House kick"
+   ],
    [
     "Hard four-on-the-floor with heavy sidechain pumping and clipped, stuttered edits.",
     []
@@ -85115,11 +87144,25 @@
   ],
   "groove": [
    [
+    "Newer productions usually keep the deep house 4/4 meter and four-on-the-floor rhythm.",
+    [
+     "plwiki-modern-deep-house"
+    ],
+    "metrum 4/4, rytm four-on-the-floor, harmoniczną miękkość"
+   ],
+   [
     "Relaxed four-on-the-floor with swung hats and a soft, round low end.",
     []
    ]
   ],
   "palette": [
+   [
+    "The sound keeps soft harmony, jazz, funk and soul influence and a focus on mood. Commentators note a rounded sound and sparing vocals.",
+    [
+     "plwiki-modern-deep-house"
+    ],
+    "harmoniczną miękkość, wpływy jazzu, funku i soulu oraz nacisk na nastrój"
+   ],
    [
     "Extended chords on electric piano or pads, round bass, clean drums, sparse soulful vocal.",
     []
@@ -85377,11 +87420,25 @@
   ],
   "groove": [
    [
+    "By Ishkur's account, Euro Deep House is slightly slower and much less funky than the US side.",
+    [
+     "ishkur-euro-deep-house"
+    ],
+    "It's also slightly slower and considerably less funky"
+   ],
+   [
     "Relaxed four-on-the-floor with soft claps, swung hats and a warm bassline that moves under long chords.",
     []
    ]
   ],
   "palette": [
+   [
+    "It draws on American soul, blues and jazz, with an urban R&B feel like a jazz quartet and a sultry singer in a dingy nightclub.",
+    [
+     "ishkur-euro-deep-house"
+    ],
+    "US Deep House carries more of an urban R&B vibe"
+   ],
    [
     "Rhodes electric piano, jazz seventh chords, soulful vocal, upright or round synth bass, flute or sax lines, congas.",
     []
@@ -85498,11 +87555,25 @@
   ],
   "groove": [
    [
+    "World House has busy conga percussion that does not necessarily fit under reggaeton or moombahton.",
+    [
+     "ishkur-world-house"
+    ],
+    "busy percussion of the conga variety"
+   ],
+   [
     "Four-on-the-floor kick under busy conga patterns, often with a 3-2 or 2-3 clave accent.",
     []
    ]
   ],
   "palette": [
+   [
+    "If anything sets World House apart from other house, it is things like Spanish guitars and horns, especially anthemic or mariachi horns.",
+    [
+     "ishkur-world-house"
+    ],
+    "look toward things like Spanish guitars, horns (especially anthemic horns"
+   ],
    [
     "Congas, timbales, clave, Spanish guitar, brass stabs, group chants and call-and-response vocals.",
     []
@@ -85754,6 +87825,13 @@
     [
      "es-clownstep"
     ]
+   ],
+   [
+    "The name is usually applied to a part of the jump-up that appears in the late 1990s.",
+    [
+     "es-clownstep"
+    ],
+    "una parte del jump-up que surgió a finales de los años 90"
    ]
   ],
   "from": [
@@ -85778,6 +87856,20 @@
    ]
   ],
   "palette": [
+   [
+    "Tracks often use swingbeat samples.",
+    [
+     "es-clownstep"
+    ],
+    "frecuentemente samples de swingbeats"
+   ],
+   [
+    "It often uses \"funny\" sounds from television programmes, series or films, over bouncy basslines.",
+    [
+     "pl-clownstep"
+    ],
+    "często wykorzystuje „zabawne\" dźwięki z programów TV czy seriali"
+   ],
    [
     "Honking, wobbling bass riffs, comic samples from television and film, simple hooks.",
     []
@@ -86695,6 +88787,13 @@
   ],
   "palette": [
    [
+    "A fan guide says the raised pitch makes nightstep vocals sound anime-like, while the faster speed gives the wobble bass and drop a hard, quick hit.",
+    [
+     "ppy-nightstep-064"
+    ],
+    "the pitch makes the vocals anime-ish, and the speed makes the wobbles"
+   ],
+   [
     "High pitched female vocal, bright supersaw chords, wobble and growl bass.",
     []
    ]
@@ -87184,6 +89283,13 @@
     [
      "ishkur-freeland-064"
     ]
+   ],
+   [
+    "Freeland breaks arise as a reaction to Nu Skool breaks and drop its tearout side.",
+    [
+     "ishkur-freeland-064"
+    ],
+    "so too is Freeland a reaction to Nu Skool"
    ]
   ],
   "tempo": [
@@ -87563,6 +89669,13 @@
      "riotimes-tropicalbass",
      "cumbiafm-digital"
     ]
+   ],
+   [
+    "One school's genre list names roots for tropical bass that include kuduro and baile funk, along with grime, UK funky and electro house.",
+    [
+     "lsa"
+    ],
+    "Originating from Baile Funk, Kuduro, UK Funky, Grime, Electro Funk"
    ]
   ],
   "from": [
@@ -87582,6 +89695,13 @@
    ]
   ],
   "groove": [
+   [
+    "The style fuses rhythms and traditional percussion with an electro dance beat, a rave style and heavy bass.",
+    [
+     "lsa"
+    ],
+    "rhythms and traditional percussion combined with an Electro dance beat"
+   ],
    [
     "A mid-tempo syncopated pattern from cumbia or dembow, with a heavy kick and sub under hand percussion.",
     []
@@ -88921,11 +91041,25 @@
   ],
   "groove": [
    [
+    "Dubtronica plays its electronic beats in a very off-kilter way.",
+    [
+     "wpfr-dubtronica-065"
+    ],
+    "des beats électroniques joués de manière très désaxée"
+   ],
+   [
     "Relaxed electronic beat with a soft four-on-the-floor or broken pattern and offbeat chord stabs.",
     []
    ]
   ],
   "palette": [
+   [
+    "Dubtronica is generally warmer than dance-oriented electronica, and some tracks use reggae toasters or singers to be more accessible.",
+    [
+     "wpfr-dubtronica-065"
+    ],
+    "généralement plus chaud que l'electronica orienté dance"
+   ],
    [
     "Echoed chord stabs, warm sub bass, tape delay, spring reverb, filtered noise, occasional melodica or toasting voice.",
     []
@@ -89031,8 +91165,22 @@
   ],
   "origin": [
    [
-    "No source opened gives a place or date of origin.",
+    "No source opened gives a place of origin.",
     []
+   ],
+   [
+    "By the middle of the 2000s, drum and bass tracks with samples from reggae appear regularly, and dubwise comes out of this.",
+    [
+     "12edit-dubwise"
+    ],
+    "К середине первой декады двухтысячных в драм-н-бейсе начали регулярно появляться треки"
+   ],
+   [
+    "Dubwise stays in the shadows of drum and bass for a long time. Until the mid-2000s, few people guess that it exists.",
+    [
+     "12edit-dubwise"
+    ],
+    "dubwise в драм-н-бейсе очень часто и долго оставался в тени"
    ]
   ],
   "to": [],
@@ -89970,6 +92118,13 @@
      "s2-waste"
     ],
     "The feeling of weightlessness and distant faraway hope"
+   ],
+   [
+    "Spacewave sets a feeling of weightlessness and distant hope against heavy sounds. A blogger likens it to prog rock with far more atmosphere and no aimless noodling.",
+    [
+     "s2-waste"
+    ],
+    "feeling of weightlessness and distant faraway hope"
    ]
   ],
   "structureNote": "The bar counts are a common template written for this page. They are not from a source.",
@@ -90090,6 +92245,13 @@
    ]
   ],
   "groove": [
+   [
+    "A compilation review describes Anhalt EBM as slower and tougher than some of the other EBM and electro on the record.",
+    [
+     "tasse-anhalt"
+    ],
+    "slower more tough anhalt EBM"
+   ],
    [
     "Stiff four-to-the-floor or march beat with a repeating sequenced bass and shouted accents.",
     []
@@ -90318,6 +92480,20 @@
     [
      "wp-ebm"
     ]
+   ],
+   [
+    "Industrial dance is one of the post-industrial offshoots that appear in the 1980s, after Throbbing Gristle split up.",
+    [
+     "wp-industrial"
+    ],
+    "industrial music splintered into a range of offshoots collectively labelled"
+   ],
+   [
+    "In the early 1980s synth-punk merges with electronic styles into EBM, which goes on to influence a number of industrial dance acts.",
+    [
+     "wp-electronic-rock"
+    ],
+    "synth-punk fused with various electronic genres to create electronic body music"
    ]
   ],
   "lineageCite": [
@@ -90336,6 +92512,13 @@
    ]
   ],
   "palette": [
+   [
+    "The style generally pairs symphonic keyboard parts with hammering electronic rhythm, and voices that are sampled or full of anguish.",
+    [
+     "wp-ebm"
+    ],
+    "electronic beats, symphonic keyboard lines, pile-driver rhythms, angst-ridden or sampled vocals"
+   ],
    [
     "Sequenced synth bass, metallic drum machine, samples, shouted or processed vocals, synth string lines.",
     []
@@ -90585,6 +92768,13 @@
   ],
   "palette": [
    [
+    "Where early industrial is avant-garde and experimental, the post-industrial offshoots are more accessible, commercial and varied.",
+    [
+     "wp-industrial"
+    ],
+    "post-industrial offered more accessible, commercial and diverse offshoots"
+   ],
+   [
     "Synth bass, found metal percussion, noise, processed voice, dark pads.",
     []
    ]
@@ -90833,6 +93023,13 @@
     [
      "melo-vapornoise"
     ]
+   ],
+   [
+    "Users on 4chan and Reddit coin the name vapornoise while splitting vaporwave into subgenres, and it is one of the names made in jest.",
+    [
+     "wp-vaporwave"
+    ],
+    "Some were created in jest, such as \"vaportrap\", \"vapornoise\""
    ]
   ],
   "from": [
@@ -91118,6 +93315,13 @@
    ]
   ],
   "groove": [
+   [
+    "In Discofox, one basic step covers three beats, so dancers count single beats rather than whole bars.",
+    [
+     "wp-discofox-de"
+    ],
+    "umfasst ein Grundschritt drei Schläge"
+   ],
    [
     "Plain four-on-the-floor with a clap on two and four and an offbeat hi-hat, even and easy to step to.",
     []
@@ -92376,6 +94580,13 @@
      "s2-electroz"
     ],
     "lush, warmly commercial approach"
+   ],
+   [
+    "The focus is on emotive singing and sentimental lyrics.",
+    [
+     "s2-electroz"
+    ],
+    "The focus on emotive vocal performances, sentimental lyrics"
    ]
   ],
   "structureNote": "A common template written for this page. The bar counts are not from a source.",
@@ -92764,6 +94975,13 @@
    ]
   ],
   "palette": [
+   [
+    "The acts share an attitude more than one sound: melody comes first, then irony, with very open emotion.",
+    [
+     "cwnl-swedish"
+    ],
+    "melody first; irony close behind"
+   ],
    [
     "Monophonic analog-style synths, bright minor-key melodies, clear restrained vocal in Swedish or English.",
     []
@@ -93671,6 +95889,13 @@
     [
      "wp-fr-dreck-electro"
     ]
+   ],
+   [
+    "One view is that industrial music and its offshoots, such as EBM, New Beat, synthpop and techno, mixed with rock, punk, noise and electronica, give rise to dreck-electro.",
+    [
+     "wp-fr-dreck-electro"
+    ],
+    "ont donné naissance à l'electroclash, la dreck-electro"
    ]
   ],
   "from": [
@@ -94981,6 +97206,13 @@
    [
     "No source opened gives one place of origin.",
     []
+   ],
+   [
+    "Its bands start from what The Locust and Enemy Soil do, and from industrial metal.",
+    [
+     "wp-grindcore"
+    ],
+    "built on the sound of Enemy Soil and The Locust, as well as industrial metal"
    ]
   ],
   "from": [
@@ -97343,6 +99575,13 @@
   ],
   "groove": [
    [
+    "Toms, bongos and shakers carry a plain, repetitive rhythm, and tracks may leave out fills, hi-hats and claps that pull attention from the main beat.",
+    [
+     "wd-tribal-music"
+    ],
+    "may be devoid of build-ups, fills, hi-hats, claps"
+   ],
+   [
     "Four-on-the-floor kick under interlocking congas, toms and shakers.",
     []
    ]
@@ -98310,9 +100549,23 @@
     [
      "md-bolha"
     ]
+   ],
+   [
+    "Beat bolha is one of the funk beats that follow DJ Polyvox's 'coca-cola beat' at 150 BPM.",
+    [
+     "scielo-technical-turn"
+    ],
+    "paving the way for others such as Modinha, Atacabada, Macumbinha"
    ]
   ],
   "groove": [
+   [
+    "It belongs with Rio styles that have faster rhythms, more swing, afro-house influence and a warmer, tropical feel.",
+    [
+     "s2-diffr"
+    ],
+    "accelerated rhythms with a more pronounced swing, influenced by afro-house"
+   ],
    [
     "Sparse funk drum pattern around a repeating bubble loop, with quick sample chops.",
     []
@@ -98324,6 +100577,13 @@
     [
      "md-bolha"
     ]
+   ],
+   [
+    "The bubble sound, one of the more reliable sounds in Brazilian funk, defines this substyle.",
+    [
+     "splice-funk"
+    ],
+    "a bubble, a defining feature of the \"beat bolha\" subgenre"
    ]
   ],
   "structure": [
@@ -98703,11 +100963,25 @@
   ],
   "groove": [
    [
+    "The creator's page describes a hopping 4/4 groove with 32nd-note double hits and off-beat landings in place of a steady four-on-the-floor kick.",
+    [
+     "bhantu-site"
+    ],
+    "a syncopated 4/4 hopping groove with 32nd-note double strikes"
+   ],
+   [
     "Syncopated broken-beat kick that skips across the bar, with quick double hits and off-beat landings.",
     []
    ]
   ],
   "palette": [
+   [
+    "The creator's page calls for African traditional instruments, layered choral singing or militant unison chants, and vocal samples, next to aggressive digital bass.",
+    [
+     "bhantu-site"
+    ],
+    "tribal singing, chanting, and vocal samples from across the African tribal"
+   ],
    [
     "Talking drum melodies in the drop, heavy synth bass, big synths, tribal chants and African percussion.",
     []
@@ -99332,11 +101606,25 @@
   ],
   "groove": [
    [
+    "UK drill beats play hi-hats in a steady 3+3+2 pattern, not trap-style triplets, and every 2 bars the snare moves from the third beat to the fourth.",
+    [
+     "wp-ukdrill"
+    ],
+    "moved from on-beat and triplet subdivisions to a steady 3+3+2"
+   ],
+   [
     "Half-time feel with a 3+3+2 hi-hat pattern and a snare that lands on the fourth beat in every other bar.",
     []
    ]
   ],
   "palette": [
+   [
+    "UK drill instrumentals often have sliding bass, hard kicks and dark melodies.",
+    [
+     "wp-ukdrill"
+    ],
+    "sliding bass, hard hitting kicks, and dark melodies"
+   ],
    [
     "Sliding 808 bass, hard kicks, dark piano or string loops, skittering hats.",
     []
@@ -99829,6 +102117,13 @@
    ]
   ],
   "palette": [
+   [
+    "Future beats typically sounds literally futuristic.",
+    [
+     "edmprod-genres"
+    ],
+    "typically sounds quite literally 'futuristic'"
+   ],
    [
     "Heavy processed 808 bass, experimental leads, keys and pads, chopped samples and textural layers.",
     []
@@ -100913,6 +103208,13 @@
     [
      "wp-live-electronics"
     ]
+   ],
+   [
+    "Portable computers bring sound processes once limited to studios and academia to the stage, used largely by younger musicians interested in experimental popular music.",
+    [
+     "wp-live-electronics"
+    ],
+    "largely by younger musicians influenced by and interested in developing"
    ]
   ],
   "from": [
@@ -101561,6 +103863,13 @@
   ],
   "palette": [
    [
+    "Ishkur's Guide mocks the sound as \"plinky plonk\", and calls it wind-down music for older ravers in rooftops, lofts and yachts.",
+    [
+     "ishkur-minimal-tech"
+    ],
+    "look, feel and maturity of wind down music for ravers in their 40s"
+   ],
+   [
     "Dry drums, plucky bass, chopped vocal snippets, small blips and plenty of space.",
     []
    ]
@@ -101796,6 +104105,13 @@
     [
      "eswp-poky"
     ]
+   ],
+   [
+    "The origin of the name is unclear. It may imitate the sound of the music in syllables, or refer to dancers whose gestures resembled dealing poker cards.",
+    [
+     "eswp-poky"
+    ],
+    "No está claro si el término poky nació de una interjección"
    ]
   ],
   "from": [
@@ -101951,11 +104267,25 @@
   ],
   "groove": [
    [
+    "Rave funk and its neighbours (mega funk, funk automotivo) use a four-on-the-floor 808 kick and move the baile funk pattern into a synth line, as far as they flirt with rave.",
+    [
+     "s2-diffr"
+    ],
+    "starting with a four to-the-floor 808 kick drum"
+   ],
+   [
     "The syncopated funk drum pattern at a fast pace, with a short build and a festival drop, then the funk beat again under an MC.",
     []
    ]
   ],
   "palette": [
+   [
+    "Compared with funk bruxaria, these blends are generally lighter and more polished.",
+    [
+     "s2-diffr"
+    ],
+    "they are generally lighter, more polished"
+   ],
    [
     "Tamborzão drums, 808 sub bass, supersaw leads, noise risers, air-horn style stabs, Portuguese MC vocals.",
     []
@@ -102091,6 +104421,13 @@
    ]
   ],
   "groove": [
+   [
+    "Accounts differ on the kick: in a 2019 interview transcript, Citizen Boy describes sgubhu as having a kick pattern close to three-step, plus synthesizers.",
+    [
+     "wp-gqom"
+    ],
+    "Citizen Boy described sgubu as featuring a three-step esque kick pattern"
+   ],
    [
     "Four-on-the-floor kick with gqom percussion around it, sparse and hypnotic, lighter and more house-like than broken-kick gqom.",
     []
@@ -102773,11 +105110,25 @@
   ],
   "groove": [
    [
+    "The kick is sometimes a backdrop for repeated, at times complex, snare and cymbal patterns, a trait that comes directly from jungle.",
+    [
+     "frwp-tribe-musique"
+    ],
+    "dans un ordre répétitif et parfois complexe (qui découle directement d'influences jungle)"
+   ],
+   [
     "Steady kick with galloping snare and hat patterns that repeat in long loops.",
     []
    ]
   ],
   "palette": [
+   [
+    "The mood is festive but usually dark and mysterious, at times melancholic. Melody, often with film-score colours, is more discreet and diffuse than in gabber.",
+    [
+     "frwp-tribe-musique"
+    ],
+    "la tribe développe en général des ambiances sombres et mystérieuses, voire mélancoliques parfois"
+   ],
    [
     "Round low kick, TR-909 style drums, TB-303 style acid lines, sampled speech, dark melodies.",
     []
@@ -102905,6 +105256,13 @@
    ]
   ],
   "palette": [
+   [
+    "Trip bit's listed instruments are sampler, drum machine, electric guitar, electric bass, synthesizer, flute, brass and percussion.",
+    [
+     "itwp-trip-bit"
+    ],
+    "[[campionatore]], [[drum machine]], [[chitarra elettrica]], [[basso elettrico]]"
+   ],
    [
     "Drum machine, sampler, electric bass and guitar, flute, brass, percussion, soft Portuguese vocals.",
     []
@@ -103194,6 +105552,13 @@
   ],
   "palette": [
    [
+    "The sound is more techno and uninhibited, in the manner of the collisions of the Belgians 2 Many DJs or their techno project Soulwax.",
+    [
+     "rfi-frenchtouch"
+    ],
+    "Le son est plus techno, décomplexé"
+   ],
+   [
     "Distorted saw and square bass, filtered buzz riffs, crunchy claps, short vocal chops, very few chords.",
     []
    ]
@@ -103301,6 +105666,13 @@
     [
      "filo"
     ]
+   ],
+   [
+    "The DeTurreo festival says the name turreo comes from 'turro', which it reads as a positive attitude of daily effort against hard conditions.",
+    [
+     "filo"
+    ],
+    "Turreo deriva de 'turro', lo que para nosotros es una actitud"
    ]
   ],
   "from": [
@@ -103464,6 +105836,13 @@
    ]
   ],
   "palette": [
+   [
+    "uThayela is a wild, distorted variant of gqom with a rough, bass-heavy sound.",
+    [
+     "oroko-unticipated"
+    ],
+    "specializes in a wild and distorted variant of Gqom"
+   ],
    [
     "Distorted bass hits, metallic percussion, crowd chants, dark drones, sparse Zulu vocal phrases.",
     []

@@ -230,7 +230,11 @@ Added by the user at the review:
 
    As built:
    - 278 genres have events, people, labels, places or production facts from their own article. The other 479 have no article of
-     their own among the saved sources, and their Make and History fields stay short.
+     their own among the saved sources.
+   - The cited pages were searched for paragraphs that name one of those 479, and 298 had enough to read. 270 gained 957 facts,
+     and 232 of them now have history or production facts. Sourced grooves went from 62 to 128 genres and sourced palettes from
+     110 to 220. A second reader sampled 120 of the new facts: 115 held and 5 were corrected.
+   - 247 genres still have no history. The pages already cited say too little about them, so they need new sources.
    - Eight sounds joined, 19 in all. The player gained frequency modulation and a moving filter for chords.
    - A script checked that each quote stands in its source.
    - The second reader of section 5, step 6, read 90 random facts of the 3,418 with a quote, beside the source and not
