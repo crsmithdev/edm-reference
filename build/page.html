@@ -54,7 +54,7 @@ kbd{font:inherit;font-size:12px;color:var(--soft);background:var(--lift);border-
 .hd{position:sticky;top:var(--top,0);z-index:2;height:30px;background:var(--page);cursor:default;font-size:13px;color:var(--soft);content-visibility:visible}.hd:hover{background:var(--page)}.hd button:hover{color:var(--ink)}.hd button[aria-pressed=true]{color:var(--ink);font-weight:700}.hd>span{padding:0!important;font-size:13px!important}.hd .i{display:inline-block;width:11px;height:11px;margin-left:3px;vertical-align:-1px}.hd .dn{transform:rotate(180deg)}
 .group{padding:14px 14px 4px;font-weight:800;font-size:15px}.group small{font-weight:400;color:var(--soft);margin-left:6px}.empty{padding:26px 20px;color:var(--soft)}
 /* the filters of the genre list, above its headings */
-.filt{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:6px;height:38px;padding:4px 10px 0 14px;background:var(--page);font-size:14px}
+.filt{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:4px;height:38px;padding:4px 10px 0 14px;background:var(--page);font-size:14px}
 .filt .count{margin-right:auto;color:var(--soft);white-space:nowrap}
 .chip{display:flex;align-items:center;gap:5px;height:28px;padding:2px 10px 0;border-radius:14px;background:var(--lift);white-space:nowrap;color:var(--soft);cursor:pointer}.chip:focus-within{outline:2px solid var(--acc)}.chip.on{background:color-mix(in srgb,var(--acc) 24%,var(--page));color:var(--ink);font-weight:600}
 .chip select{field-sizing:content}.chip input:not([type=checkbox]){width:28px;border:0;background:none;outline:0;text-align:center;font-variant-numeric:tabular-nums;padding:0}.chip input[type=checkbox]{margin:-2px 0 0}
@@ -147,6 +147,10 @@ select{appearance:none;border:0;outline:0;cursor:pointer;background:url("data:im
 .vs{display:grid;grid-template-columns:32px 23px minmax(0,1fr) auto;gap:0 8px;align-items:center;height:40px;padding:0 10px 0 6px;font-weight:700;text-decoration:none;background:color-mix(in srgb,var(--acc) 14%,var(--page))}.vs:hover{background:color-mix(in srgb,var(--acc) 24%,var(--page));color:inherit}.vs .i{margin:auto}
 /* what the reader heard */
 .verdict{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.verdict+*{margin-top:8px}.verdict .btn[aria-pressed=true]{background:var(--acc);color:var(--onacc)}
+/* a guess: a part that no source backs or nobody has heard */
+.guess{background:color-mix(in srgb,var(--hot) 8%,var(--page));border:1px dashed var(--hot);border-radius:14px;padding:9px 12px 8px}.guess .ask{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin-top:8px}.guess .ask .tag,.tag.hot{background:none;padding:2px 0 0;color:var(--hot);font-weight:700}.hunch{border-bottom:2px dashed var(--hot)}.kv dd p+.guess{margin-top:6px}
+#better{margin:auto;width:min(480px,calc(100vw - 32px));border:0;border-radius:16px;padding:18px 20px;background:var(--page);color:var(--ink)}#better::backdrop{background:rgb(0 0 0/.45)}#better form{display:grid;gap:12px}#better h3{font-size:18px;font-weight:800}#better .note{max-height:6em;overflow:auto;overflow-wrap:anywhere}#better label{display:grid;gap:4px;font-size:14px;color:var(--soft)}
+#better :is(input,textarea,select){font:inherit;font-size:15px;color:var(--ink);background:var(--lift);border:0;border-radius:10px;padding:8px 11px 6px;resize:vertical}#better .acts{display:flex;gap:8px}
 /* how well the fields are sourced */
 #groups .about{color:var(--soft);font-size:13px;margin-top:8px;position:sticky;bottom:-12px;background:var(--land);border-radius:0;min-height:38px}#groups .about:hover{background:var(--land);color:var(--ink);text-decoration:underline}
 .cov{display:grid;grid-template-columns:max-content minmax(0,1fr) 40px;gap:6px 14px;align-items:center;max-width:74ch}.cov .num{text-align:right;font-variant-numeric:tabular-nums}.stack{display:flex;gap:2px;height:12px}.stack i{flex:var(--b) 1 0;border-radius:3px;min-width:2px}.k0{background:var(--acc)}.k1{background:var(--mute);opacity:.55}.k2{box-shadow:inset 0 0 0 1px var(--mute)}.legend i{display:inline-block;width:12px;height:9px;border-radius:3px;margin:0 6px 0 14px}.legend i:first-child{margin-left:0}.sec p.note.legend{margin-top:8px}
@@ -188,12 +192,13 @@ body{grid:auto auto auto minmax(0,1fr) auto/minmax(0,1fr);grid-template-areas:"d
 <section id="table" aria-label="Results"></section>
 <article id="entry" tabindex="-1"></article>
 <section id="blend" aria-label="Blend and workbench"></section>
-<div id="card" hidden></div><div id="tip" hidden></div><datalist id="names"></datalist>
+<dialog id="better"></dialog><div id="card" hidden></div><div id="tip" hidden></div><datalist id="names"></datalist>
 <script>try{document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark')}catch{document.documentElement.dataset.theme='dark'}</script>
 <script>
 const D=/*DATA*/;
 /*PLAYER*/
 /*SCREENS*/
+/*BETTER*/
 /*APP*/
 /*FIGURES*/
 drawBlend();list();route();

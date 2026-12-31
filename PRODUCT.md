@@ -35,7 +35,8 @@ A desktop browser beside a DAW, often in a short window (about 1280 by 613 CSS p
 - Two or three genres compare on one screen, and a map places the 757 full entries by year and tempo.
 - Section lengths, tempo, minor keys and loudness come from open datasets, for the styles that those cover.
 - The user can judge a clip or a prompt on the page and export the verdicts to `data/review.json`.
-- Every prompt shows if it is tested. Producer templates and unheard clips are labelled as such.
+- Every guess is marked: templates, silent fields, unheard clips and untested prompts. Each takes a better example, which the page
+  sends to the session that waits on the shelf.
 - The values of a recipe move with sliders, and twelve concepts each have a figure to try.
 - 577 genres have a sourced year range and 516 a place. 510 have history or production facts: 278 read from their
   own article, 232 from pages about a related genre or scene.

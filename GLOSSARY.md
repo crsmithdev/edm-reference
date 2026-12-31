@@ -24,6 +24,14 @@ The kind of support of a statement. _Sourced_: a source that was opened says it.
 _Derived_: computed from this reference by a named rule, such as the middle of the years in which a genre began. _Template_: written
 for this reference. _Silent_: the opened sources do not say.
 
+**Guess**:
+A part of a full entry that no source backs, or that nobody has checked by ear: a template, a silent field, an unheard clip or
+an untested prompt. The page marks it and asks for a better example.
+_Avoid_: inferred value, placeholder
+
+**Better example**:
+What the user sends to replace a guess: a link, a file or a text, with its rights. `docs/better-examples.md` says what happens to it.
+
 **Measured style**:
 A style that a dataset has numbers for. A genre shows them when it is that style, or when its entry names the style as a parent.
 

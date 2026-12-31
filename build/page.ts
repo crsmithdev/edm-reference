@@ -151,6 +151,9 @@ for (const id of Object.keys(review)) {
   const [kind, name] = [id.slice(0, id.indexOf(":")), id.slice(id.indexOf(":") + 1)];
   if (!(kind === "clip" ? clips.some((c: any) => c.id === name) : kind === "prompt" ? genre.has(name) : kind === "pattern" && byId.has(name.split("~")[0]))) throw new Error(`data/review.json: nothing is named ${id}`);
 }
+// what the user gave in place of a guess: "part:genre" to { link, rights, did }. No batch may write over such a part.
+const examples: Record<string, any> = await json("data/examples.json");
+for (const id of Object.keys(examples)) if (!/^(prompt|clip|tempo|groove|palette|origin|sketch|form):/.test(id) || !genre.has(id.slice(id.indexOf(":") + 1))) throw new Error(`data/examples.json: nothing is named ${id}`);
 const measured = await json("data/measured.json"), loudness = await json("data/loudness.json");
 for (const name of [...Object.keys(measured), ...Object.keys(loudness)]) if (!genre.has(name)) throw new Error(`measured: no genre ${name}`);
 const FIELDS = ["definition", "origin", "tempo", "groove", "palette"];
@@ -165,15 +168,16 @@ const status = { coverage, early: early.length, dated: links.filter(([e, p]) => 
 console.table(Object.fromEntries(Object.entries(coverage).map(([field, [sourced, template, silent]]) => [field, { sourced, template, silent }])));
 console.log(`${early.length} of ${status.dated} dated lineage links put the child before its parent. ${status.outside} of ${links.length} parents have no entry. ${quoted} facts hold their supporting words.`);
 
-const data = { concepts, scenes, kit: await json("data/kit-808.json"), measured, loudness, review, status, short, entries, clips, mock, soundNotes: await json("data/sound-notes.json"), techniques, sources, peaks: await json("data/peaks.json") };
+const data = { concepts, scenes, kit: await json("data/kit-808.json"), measured, loudness, review, examples, status, short, entries, clips, mock, soundNotes: await json("data/sound-notes.json"), techniques, sources, peaks: await json("data/peaks.json") };
 const parts: Record<string, string> = {
   "/*DATA*/": JSON.stringify(data).replaceAll("</", "<\\/"),
   "/*PLAYER*/": await text("build/player.js"),
   "/*SCREENS*/": await text("build/screens.js"),
+  "/*BETTER*/": await text("build/better.js"),
   "/*FIGURES*/": await text("build/figures.js"),
   "/*APP*/": await text("build/app.js"),
   "/*FONT*/": Buffer.from(await Bun.file("build/overpass.woff2").arrayBuffer()).toString("base64"),
 };
-const page = (await text("build/page.html")).replace(/\/\*(?:DATA|PLAYER|SCREENS|FIGURES|APP|FONT)\*\//g, (slot) => parts[slot]);
+const page = (await text("build/page.html")).replace(/\/\*(?:DATA|PLAYER|SCREENS|BETTER|FIGURES|APP|FONT)\*\//g, (slot) => parts[slot]);
 await Bun.write("site/index.html", page);
 console.log(`site/index.html: ${page.length} characters`);
