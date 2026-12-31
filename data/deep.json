@@ -1,0 +1,516 @@
+{
+ "sources": {
+  "x-phuture": {
+   "title": "Wikipedia: Phuture",
+   "url": "https://en.wikipedia.org/wiki/Phuture"
+  },
+  "x-acid-tracks": {
+   "title": "Wikipedia: Acid Tracks",
+   "url": "https://en.wikipedia.org/wiki/Acid_Tracks"
+  },
+  "x-trax": {
+   "title": "Wikipedia: Trax Records",
+   "url": "https://en.wikipedia.org/wiki/Trax_Records"
+  },
+  "x-sos-delay": {
+   "title": "Sound On Sound: Creating and using custom delay effects, 2012",
+   "url": "https://www.soundonsound.com/techniques/creating-using-custom-delay-effects"
+  },
+  "x-wp-tempa": {
+   "title": "Wikipedia: Tempa",
+   "url": "https://en.wikipedia.org/wiki/Tempa"
+  },
+  "x-wp-benga": {
+   "title": "Wikipedia: Benga (musician)",
+   "url": "https://en.wikipedia.org/wiki/Benga_(musician)"
+  },
+  "x-wp-skream": {
+   "title": "Wikipedia: Skream",
+   "url": "https://en.wikipedia.org/wiki/Skream"
+  },
+  "x-wp-loefah": {
+   "title": "Wikipedia: Loefah",
+   "url": "https://en.wikipedia.org/wiki/Loefah"
+  },
+  "x-wp-digital-mystikz": {
+   "title": "Wikipedia: Digital Mystikz",
+   "url": "https://en.wikipedia.org/wiki/Digital_Mystikz"
+  },
+  "x-wp-kode9": {
+   "title": "Wikipedia: Kode9",
+   "url": "https://en.wikipedia.org/wiki/Kode9"
+  },
+  "x-wp-mary-anne-hobbs": {
+   "title": "Wikipedia: Mary Anne Hobbs",
+   "url": "https://en.wikipedia.org/wiki/Mary_Anne_Hobbs"
+  },
+  "x-wp-hyperdub": {
+   "title": "Wikipedia: Hyperdub",
+   "url": "https://en.wikipedia.org/wiki/Hyperdub"
+  },
+  "x-wp-deep-medi": {
+   "title": "Wikipedia: Deep Medi Musik",
+   "url": "https://en.wikipedia.org/wiki/Deep_Medi_Musik"
+  },
+  "x-vice-dubstep": {
+   "title": "VICE: Lauren Martin, The VICE Oral History of Dubstep, 2015",
+   "url": "https://www.vice.com/en/article/an-oral-history-of-dubstep-vice-lauren-martin-610"
+  },
+  "x-mr-skream": {
+   "title": "MusicRadar: Skream on how he made Midnight Request Line, 2024",
+   "url": "https://www.musicradar.com/artists/thats-all-i-had-fl-studio-and-four-plugins-made-midnight-request-line-skream-on-how-he-made-his-biggest-track-why-he-doesnt-mix-his-own-music-and-dropping-his-13-year-old-sons-tune-in-a-boiler-room-set"
+  },
+  "x-rbma-benga": {
+   "title": "Red Bull Music Academy: Benga lecture, 2007",
+   "url": "https://www.redbullmusicacademy.com/lectures/benga-diary-of-an-afro-wobbler"
+  }
+ },
+ "genres": {
+  "Acid house": {
+   "events": [
+    [
+     1981,
+     "Roland releases the TB-303 as a bass machine. It fails and is discontinued in 1984.",
+     "wp-tb303",
+     "released by Roland Corporation in 1981"
+    ],
+    [
+     1982,
+     "Charanjit Singh uses a TB-303 on the album Synthesizing: Ten Ragas to a Disco Beat. The record was later recognised as a precursor of acid house.",
+     "wp-tb303",
+     "features an early use of a 303"
+    ],
+    [
+     1985,
+     "Phuture build a TB-303 track first called “In Your Mind”, and Ron Hardy plays the tape at the Music Box.",
+     "x-acid-tracks",
+     "initially known as"
+    ],
+    [
+     1986,
+     "Sleezy D’s “I’ve Lost Control” is the first acid house record released on vinyl.",
+     "wp-acid-house",
+     "was the first to be released on vinyl"
+    ],
+    [
+     1987,
+     "Trax Records releases “Acid Tracks”. Marshall Jefferson produces it and slows it down.",
+     "x-acid-tracks",
+     "slowing down the beats per minute"
+    ],
+    [
+     1987,
+     "Shoom opens in London in November. It is one of the first British clubs to play acid house.",
+     "wp-acid-house",
+     "Shoom opened in November 1987"
+    ],
+    [
+     1988,
+     "Trip opens at the Astoria in London in June, and the Haçienda in Manchester starts a weekly acid house night.",
+     "wp-acid-house",
+     "Trip was opened in June 1988"
+    ],
+    [
+     1988,
+     "Baby Ford’s “Oochy Koochy”, regarded as the first British acid house track, enters the UK chart in September.",
+     "wp-acid-house",
+     "regarded as the first British acid house track"
+    ],
+    [
+     1988,
+     "The Sun attacks the scene on 19 October under the headline “Evils of Ecstasy”. Radio and television then drop records that name acid.",
+     "wp-acid-house",
+     "ran with the headline"
+    ],
+    [
+     1988,
+     "In Chicago a police crackdown on parties cuts house record sales to under a tenth of their peak.",
+     "wp-acid-house",
+     "selling less than a tenth as many records"
+    ],
+    [
+     1992,
+     "Hardfloor’s “Acperience” overdrives the TB-303 for a harsher sound.",
+     "wp-tb303",
+     "the 303 was often overdriven"
+    ],
+    [
+     1995,
+     "Josh Wink’s “Higher State of Consciousness” distorts and processes the TB-303.",
+     "wp-tb303",
+     "the 303 was distorted and processed"
+    ]
+   ],
+   "people": [
+    [
+     "Phuture",
+     "DJ Pierre, Spanky and Herb J. They are credited as the first to use the TB-303 in house music.",
+     "wp-acid-house",
+     "the first to use the TB-303 in house music"
+    ],
+    [
+     "Ron Hardy",
+     "Resident DJ of the Music Box. He once played “Acid Tracks” four times in one night until the crowd took to it.",
+     "wp-acid-house",
+     "played it four times over the course of an evening"
+    ],
+    [
+     "Marshall Jefferson",
+     "Produced “Acid Tracks” for Trax Records.",
+     "x-acid-tracks",
+     "produced by Marshall Jefferson and released by Trax Records"
+    ],
+    [
+     "Danny Rampling",
+     "Opened Shoom in London with Jenny Rampling.",
+     "wp-acid-house",
+     "opened by Danny Rampling"
+    ]
+   ],
+   "labels": [
+    [
+     "Trax Records",
+     "Chicago. It began in 1983 around a pressing plant and released “Acid Tracks” in 1987.",
+     "x-trax",
+     "a pressing plant in"
+    ],
+    [
+     "Rhythm King Records",
+     "United Kingdom. It released Baby Ford’s “Oochy Koochy”.",
+     "wp-acid-house",
+     "Rhythm King Records"
+    ]
+   ],
+   "places": [
+    [
+     "Music Box, Chicago",
+     "The club where Ron Hardy first played Phuture’s tape.",
+     "x-acid-tracks",
+     "Hardy agreed to play it at the Muzic Box"
+    ],
+    [
+     "Shoom, London",
+     "Opened in November 1987.",
+     "wp-acid-house",
+     "Shoom opened in November 1987"
+    ],
+    [
+     "The Haçienda, Manchester",
+     "Its acid house night ran on Wednesdays from 1988 to 1991.",
+     "wp-acid-house",
+     "ran on Wednesdays between 1988 and 1991"
+    ],
+    [
+     "The Thunderdome, Manchester",
+     "The centre of the Manchester scene, where A Guy Called Gerald and 808 State came up.",
+     "wp-acid-house",
+     "was at the epicenter of the scene"
+    ]
+   ],
+   "craft": [
+    [
+     "The squelch comes from high filter resonance and a low cutoff on the TB-303, with its accent, slide and octave settings varying a simple pattern.",
+     "wp-acid-house",
+     "raising the filter resonance and lowering the cutoff frequency"
+    ],
+    [
+     "“Acid Tracks” also used Roland TR-707 and TR-727 drum machines.",
+     "x-phuture",
+     "Roland TR-707 and Roland TR-727 drum machines"
+    ],
+    [
+     "Phuture made the sound by turning the knobs of the TB-303 while the pattern played.",
+     "wp-tb303",
+     "By manipulating the synthesizer as it played"
+    ]
+   ]
+  },
+  "Dubstep": {
+   "events": [
+    [
+     1999,
+     "Oris Jay, El-B, Steve Gurley and Zed Bias make the early proto-dubstep records, through 2000.",
+     "wp-dubstep",
+     "productions during 1999–2000 by producers such as"
+    ],
+    [
+     2000,
+     "Neil Jolliffe founds Tempa, a garage label that becomes a home of dubstep.",
+     "x-wp-tempa",
+     "dubstep music label founded in 2000"
+    ],
+    [
+     2001,
+     "The club night Forward>> (FWD>>) starts at the Velvet Rooms in Soho. It is the first venue devoted to the sound.",
+     "wp-dubstep",
+     "providing the first venue devoted to the sound"
+    ],
+    [
+     2002,
+     "Benga’s first record, “Skank”, comes out on Big Apple’s own label.",
+     "x-wp-benga",
+     "released on Big Apple's own record label in 2002"
+    ],
+    [
+     2002,
+     "Labels and promoters take up the name “dubstep”. Neil Jolliffe of Tempa is reported to have coined it.",
+     "wp-dubstep",
+     "is reported to have coined the term"
+    ],
+    [
+     2003,
+     "Hatcha plays dubplates from new South London producers on Rinse FM and at Forward>>, and the sound turns dark and minimal.",
+     "wp-dubstep",
+     "pioneered a new direction for dubstep"
+    ],
+    [
+     2004,
+     "Rephlex puts dubstep tracks on its compilations Grime and Grime 2.",
+     "wp-dubstep",
+     "two compilations that included dubstep tracks"
+    ],
+    [
+     2005,
+     "Digital Mystikz and Loefah’s night DMZ starts in Brixton in March.",
+     "x-wp-digital-mystikz",
+     "Since starting in March 2005"
+    ],
+    [
+     2005,
+     "Skream’s “Midnight Request Line” comes out and pushes dubstep in a more melodic direction.",
+     "x-wp-skream",
+     "evolution of a more melodic sound"
+    ],
+    [
+     2006,
+     "Mary Anne Hobbs broadcasts “Dubstep Warz” on BBC Radio 1 in January, and the scene gets a world audience.",
+     "x-wp-mary-anne-hobbs",
+     "special on BBC Radio 1 in January 2006"
+    ],
+    [
+     2006,
+     "Hyperdub releases Burial’s first album. The Wire names it the album of the year.",
+     "x-wp-kode9",
+     "named their number one album of 2006"
+    ],
+    [
+     2007,
+     "Benga and Coki’s “Night” crosses over to DJs of many genres.",
+     "wp-dubstep",
+     "Benga and Coki scoring a crossover hit"
+    ],
+    [
+     2009,
+     "Skream’s remix of La Roux’s “In for the Kill” helps carry the sound further into pop.",
+     "wp-dubstep",
+     "in the remix hands of Skream"
+    ],
+    [
+     2011,
+     "Brostep, a harsher form with Skrillex as its best-known face, takes hold in the United States.",
+     "wp-dubstep",
+     "dubstep gained significant traction in the US market"
+    ]
+   ],
+   "people": [
+    [
+     "Hatcha",
+     "Buyer at the Big Apple shop and Forward>> resident. He was the first DJ to play Skream’s dubplates.",
+     "x-wp-skream",
+     "Hatcha was the first DJ to play"
+    ],
+    [
+     "Skream",
+     "Croydon producer who began at 15 with FruityLoops and made “Midnight Request Line”.",
+     "x-wp-skream",
+     "He began producing music at the age of 15"
+    ],
+    [
+     "Benga",
+     "Croydon producer who started on a PlayStation, then moved to FruityLoops.",
+     "x-wp-benga",
+     "produce tunes on a PlayStation"
+    ],
+    [
+     "Mala",
+     "Half of Digital Mystikz with Coki. He co-ran DMZ and later founded Deep Medi.",
+     "wp-dubstep",
+     "Later Mala would also found the influential label"
+    ],
+    [
+     "Loefah",
+     "DMZ producer known for a dark, minimal style with heavy bass.",
+     "x-wp-loefah",
+     "known for having a dark and minimal style"
+    ],
+    [
+     "Kode9",
+     "Founder of Hyperdub and one of the first members of the scene, often with the MC the Spaceape.",
+     "x-wp-kode9",
+     "founding members of the early dubstep scene"
+    ],
+    [
+     "Mary Anne Hobbs",
+     "BBC Radio 1 DJ who championed the genre early.",
+     "x-wp-mary-anne-hobbs",
+     "an early champion of the dubstep and grime genres"
+    ]
+   ],
+   "labels": [
+    [
+     "Tempa",
+     "London. Founded in 2000. It released “Midnight Request Line”.",
+     "x-wp-tempa",
+     "The label's biggest release is the"
+    ],
+    [
+     "Big Apple Records",
+     "Croydon. The record shop’s own label put out early records by Skream and Benga.",
+     "x-wp-skream",
+     "Big Apple Records published on two EPs"
+    ],
+    [
+     "DMZ",
+     "The label of Digital Mystikz, named like their club night.",
+     "wp-dubstep",
+     "they founded DMZ Records"
+    ],
+    [
+     "Deep Medi Musik",
+     "London. Mala founded it in 2006.",
+     "x-wp-deep-medi",
+     "British dubstep label founded in 2006"
+    ],
+    [
+     "Hyperdub",
+     "London. Kode9’s webzine became a label in 2004 and released Burial.",
+     "x-wp-hyperdub",
+     "grew out of the UK's early dubstep scene"
+    ],
+    [
+     "Swamp 81",
+     "Loefah’s label from 2009. It began with dubstep and then widened to other bass music.",
+     "x-wp-loefah",
+     "In 2009 he founded the record label Swamp 81"
+    ]
+   ],
+   "places": [
+    [
+     "Big Apple Records, Croydon",
+     "The record shop where the young producers and DJs met.",
+     "wp-dubstep",
+     "record shop in Croydon"
+    ],
+    [
+     "Forward>>, London",
+     "The night began at the Velvet Rooms in Soho and moved to Plastic People in Shoreditch.",
+     "wp-dubstep",
+     "later moved to Plastic People in Shoreditch"
+    ],
+    [
+     "DMZ at Mass, Brixton",
+     "On the first birthday, a queue of 600 moved the night to the main room of this former church.",
+     "wp-dubstep",
+     "leading to a queue of 600 people"
+    ],
+    [
+     "Transition Studios, Forest Hill",
+     "The South London cutting house where producers had their dubplates cut.",
+     "x-vice-dubstep",
+     "Transition is a cutting house based in Forest Hill"
+    ]
+   ],
+   "craft": [
+    [
+     "Loefah recalls that his circle began by writing bassline music at about 138 BPM.",
+     "x-vice-dubstep",
+     "writing bassline music at around 138BPM"
+    ],
+    [
+     "Loefah’s half-step puts kick and snare on the half-time, with busy percussion in the gaps as call and response.",
+     "x-vice-dubstep",
+     "a kick and a snare on the half-time"
+    ],
+    [
+     "Kicks could fall anywhere, but the snare stayed on the half-time of 140 BPM, so the track sounded slower.",
+     "x-vice-dubstep",
+     "the kicks could be where they wanted"
+    ],
+    [
+     "Skream and Benga made their basslines on FL Studio’s TS404. They drew the filter note by note in the step sequencer for wobbles.",
+     "x-mr-skream",
+     "we used to draw in our filters"
+    ],
+    [
+     "Skream sampled snares and kicks from vinyl in his early tracks.",
+     "x-mr-skream",
+     "I used to sample a lot from vinyl"
+    ],
+    [
+     "The lead sound of Benga and Coki’s “Night” is a plain sine wave with pitch bend.",
+     "x-rbma-benga",
+     "just a normal sine wave with pitch bend"
+    ],
+    [
+     "A common wobble method: a low-frequency oscillator moves the volume, distortion or filter cutoff of a long bass note.",
+     "wp-dubstep",
+     "using a low-frequency oscillator to manipulate certain parameters"
+    ],
+    [
+     "At the cutting house an engineer told Loefah to cut his panned bass in mono.",
+     "x-vice-dubstep",
+     "going to have to cut this mono"
+    ]
+   ]
+  },
+  "Substep": {
+   "events": [],
+   "people": [
+    [
+     "AK",
+     "Named by Melodigging, a genre guide of unknown authority, as an artist who works with this sound.",
+     "md-substep-064",
+     "Artists including AK, Synkro, Andy Leech, Throwing Snow"
+    ],
+    [
+     "Synkro",
+     "Named by Melodigging, a genre guide of unknown authority, as an artist who works with this sound.",
+     "md-substep-064",
+     "Artists including AK, Synkro, Andy Leech, Throwing Snow"
+    ],
+    [
+     "Andy Leech",
+     "Named by Melodigging, a genre guide of unknown authority, as an artist who works with this sound.",
+     "md-substep-064",
+     "Artists including AK, Synkro, Andy Leech, Throwing Snow"
+    ],
+    [
+     "Throwing Snow",
+     "Named by Melodigging, a genre guide of unknown authority, as an artist who works with this sound.",
+     "md-substep-064",
+     "Artists including AK, Synkro, Andy Leech, Throwing Snow"
+    ],
+    [
+     "Stumbleine",
+     "Named by Melodigging, a genre guide of unknown authority, as an artist who works with this sound.",
+     "md-substep-064",
+     "Throwing Snow and Stumbleine work with"
+    ]
+   ],
+   "labels": [],
+   "places": [],
+   "craft": [
+    [
+     "Melodigging, a genre guide of unknown authority, describes low sub-bass, long pads and small repeating melodies. No source opened says how particular records were made.",
+     "md-substep-064",
+     "Low sub-bass, sustained pads and small, repeating"
+    ],
+    [
+     "The same guide describes reverb and stereo delay for space, at times with rain-like noise, vinyl crackle or tape hiss.",
+     "md-substep-064",
+     "Reverb and stereo delay leave plenty of space"
+    ]
+   ]
+  }
+ }
+}

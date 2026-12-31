@@ -1,6 +1,9 @@
 // Short ways to write notes, for data/toolkit/. A note is [start, length, MIDI pitch, velocity], in sixteenth notes.
 export type Note = [number, number, number, number];
 
+/** The same idea with other notes, steps or accents. `parts` holds only the parts that change; an empty part drops out. `bars` is given when the length changes. */
+export type Variation = { name: string; sum: string; bars?: number; parts: Record<string, Note[]> };
+
 const DRUM: Record<string, number> = { kick: 36, rim: 37, snare: 38, clap: 39, hat: 42, ohat: 46, crash: 49, ride: 51, shaker: 70, tom: 45, conga: 63, bell: 56 };
 
 /** A drum lane from a step string: X is an accent, x a hit, o a ghost note, and any other character a rest. Spaces do not count. */

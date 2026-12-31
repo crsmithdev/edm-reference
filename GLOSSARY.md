@@ -1,14 +1,8 @@
 # EDM reference
 
-A private, static page for writing Suno prompts and rebuilding electronic sounds. It grew from Suno's genre wheel.
+A private, static page for making electronic music: what each genre is, how to build it, and where it came from.
 
 ## Genres
-
-**Wheel genre**:
-One of the 939 names scraped from Suno's genre wheel, with Suno's own prompt.
-
-**Added genre**:
-An electronic genre that is not on the wheel and has a prompt written for this reference.
 
 **Full entry**:
 The complete treatment of an electronic genre. A field that the sources do not cover says so.
@@ -17,8 +11,18 @@ The complete treatment of an electronic genre. A field that the sources do not c
 An electronic genre that only one source names. It still gets a full entry, with more fields that say the sources are silent.
 _Avoid_: unverified genre, thin entry
 
-**Blend genre**:
-A non-electronic wheel genre. It keeps its name, prompt and samples, and exists to be blended.
+**Short entry**:
+A genre with only a name, a prompt and sample songs, from a scraped list of 939. It exists to be found and blended. A
+name of that list that matches a full entry or its synonym gives the full entry a second prompt instead.
+_Avoid_: wheel genre, blend genre
+
+**Lens**:
+One of the four views of a full entry: Sound, Make, History, Relations.
+
+**Evidence**:
+The kind of support of a statement. _Sourced_: a source that was opened says it. _Measured_: counted from a named dataset.
+_Derived_: computed from this reference by a named rule, such as the year read from the origin text. _Template_: written
+for this reference. _Silent_: the opened sources do not say.
 
 ## Techniques
 
@@ -30,6 +34,16 @@ The DAW instructions for a technique, in general synth terms with real values.
 
 **Pattern**:
 The MIDI notes of a technique, playable on the page.
+
+**Variation**:
+The same pattern with other notes, steps, accents or lengths. It plays, exports and joins a sketch like the pattern.
+
+**Sketch**:
+One drum pattern, bassline and chord progression of a genre, or of the blend, played together in one tempo and key. It is
+a template.
+
+**Groove print**:
+The first bar of a beat drawn as three lanes of 16 steps: hats, snare or clap, kick.
 
 **Chord progression**:
 A technique written in Roman numerals. The page names its chords in the chosen key and plays them there.
@@ -52,4 +66,4 @@ A saved recording under a Creative Commons or public domain license, with its ar
 A fully copyrighted track that defines a genre or technique. The page links to it and holds no copy.
 
 **Tested prompt**:
-A prompt with at least one Suno take that was compared with the genre. Every other prompt is untested.
+A prompt with at least one generated take that was compared with the genre. Every other prompt is untested.

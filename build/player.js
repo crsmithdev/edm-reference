@@ -191,14 +191,15 @@ function play(tech, fromBar, loop, onEnd) {
     const voice = (mono[name] ??= monoVoice(name, v));
     if (v.duck) duck(name, v, at, start, dur * step);
     const accent = v.sound === "acid" && vel >= ACCENT;
-    const level = (v.sound === "reese" ? 0.3 : 0.28) * (accent ? 1.35 : 1);
+    const force = accent ? 1.35 : vel / 100; // most notes are written at 100
+    const level = (v.sound === "reese" ? 0.3 : 0.28) * force;
     for (const o of voice.oscillators.slice(0, v.sound === "reese" ? 2 : 1))
       slideIn ? o.frequency.setTargetAtTime(hz(pitch), at, (v.glide ?? 0.04) / 3) : o.frequency.setValueAtTime(hz(pitch), at);
     if (!slideIn) {
       voice.gate.gain.setTargetAtTime(level, at, 0.003);
       for (const f of voice.filters) {
         if (!v.envmod) continue;
-        f.frequency.setValueAtTime(v.cutoff + v.envmod * (accent ? 2 : 1), at);
+        f.frequency.setValueAtTime(v.cutoff + v.envmod * (accent ? 2 : force), at);
         f.frequency.setTargetAtTime(v.cutoff, at, v.decay / 3);
       }
     }
@@ -241,6 +242,7 @@ function play(tech, fromBar, loop, onEnd) {
       }
       const e = events[i], at = t0 + (e.note[0] - base) * step;
       if (at > soon) return;
+      if (tech.muted?.has(e.name)) { i++; continue; } // a layer of a sketch can be switched off while it plays
       const v = tech.voices[e.name];
       const hit = drum[v.sound ?? e.name];
       if (hit) hit(at, (e.note[3] / 127) ** 1.5, bus(e.name, v).input, e.note[2], e.note[1] * step);

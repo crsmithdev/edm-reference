@@ -8,27 +8,29 @@ web
 
 ## Users
 
-One person, who makes electronic tracks in Suno and rebuilds electronic sounds in a DAW. The page is private.
-They do three jobs with equal weight: browse and listen across genres, build a Suno prompt, and read one genre in depth.
+One person, who makes electronic tracks in a DAW and with text prompts. The page is private; its repository is public.
+They do three jobs with equal weight: browse and listen across genres, build a prompt, and learn one genre in depth
+well enough to make it.
 
 ## Product Purpose
 
-A reference of 760 electronic genres with full entries, 939 genres from Suno's wheel, 154 playable techniques and 57 instruments. Success is a
-prompt to paste into Suno, or a sound understood well enough to rebuild.
+A reference of 760 electronic genres with full entries, 924 short entries, 215 playable patterns with 611 variations, and 57
+instruments. Success is a pattern or a sketch taken into a DAW, a sound understood well enough to rebuild, or a prompt.
 
 ## Positioning
 
-The page interleaves the prompts of several genres and techniques, one item from each in turn, and shows which genre
+What the page says about a genre, it also plays, draws and gives away as MIDI. It interleaves the prompts of several genres and techniques, one item from each in turn, and shows which genre
 each word came from. Each fact links to its source, and thin sources are stated.
 
 ## Operating Context
 
-A desktop browser beside Suno or a DAW, often in a short window (about 1280 by 613 CSS pixels). Phones are second.
+A desktop browser beside a DAW, often in a short window (about 1280 by 613 CSS pixels). Phones are second.
 
 ## Capabilities and Constraints
 
 - Static page with no server: one `index.html` with its data, plus local clips. `bun build/page.ts` builds it.
-- 568 local clips, Web Audio playback of 154 patterns, MIDI download, one search over all things, light and dark modes.
+- 568 local clips, Web Audio playback of patterns and sketches, MIDI download, one search over all things, light and dark
+  modes.
 - The blend rule stays: one item from each in turn, repeats skipped, only the first tempo and key kept, 1,000 characters.
 - Every prompt shows if it is tested. Producer templates and unheard clips are labelled as such.
 - Words are defined in `GLOSSARY.md`.
