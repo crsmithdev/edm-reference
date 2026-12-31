@@ -28,11 +28,11 @@ const NOTE=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'],FLAT
 const spell=(at,mode)=>((mode=='minor'?[0,2,3,5,7,10]:[1,3,5,6,8,10]).includes(at)?FLAT:NOTE);
 const pcOf=k=>{const i=NOTE.indexOf(k.replace('m','')),j=FLAT.indexOf(k.replace('m',''));return i<0?j:i};
 
+// a verdict is 'fits' or 'off'; the reader's own stands above the one that the build read from data/review.json
+const kept=(()=>{try{return JSON.parse(localStorage.verdicts||'{}')}catch{return {}}})(),verdict=id=>kept[id]??D.review[id];
+const tested=e=>e.tested||verdict('prompt:'+e.name)=='fits';
+
 /* ---------- facts that the page derives from the data it has ---------- */
-// the first year or decade that the origin text names; a script reads it and nobody has checked it
-const yearOf=s=>{const m=s.match(/\b(early|mid|middle|late)?[- ]?(?:to[- ](?:early|mid|late)[- ])?(1[89]\d\d|20[0-2]\d)(s)?\b/i);return m?+m[2]+(m[3]?{early:1,mid:5,middle:5,late:8}[(m[1]||'').toLowerCase()]??3:0):0};
-// a tempo range, only from a fact that names its source
-const rangeOf=e=>{for(const [t,s] of e.tempo){const m=s.length&&!/^no source/i.test(t)&&t.match(/(\d{2,3})\s*(?:to|-|–|and)\s*(\d{2,3})\s*BPM/i);if(m)return [+m[1],+m[2]]}return null};
 const isBeat=t=>t.tab=='drums'&&!['Fills','Rolls and builds'].includes(t.kind);
 /** The feel of a beat, read from its first bar. */
 function feelOf(t){
@@ -65,7 +65,7 @@ const byName=new Map(all.map(x=>[x.n,x])),byKey=new Map([...D.short.map(w=>[key(
 const genres=all.filter(x=>x.full),kidsOf=new Map();
 for(const x of genres){
  const e=x.full,beat=offers(x,'drums')[0];
- Object.assign(x,{range:rangeOf(e),year:yearOf(e.origin.map(f=>f[0]).join(' ')),beat:beat?.[0],lent:beat&&!beat[1],feel:beat?feelOf(beat[0]):'',
+ Object.assign(x,{range:e.range,year:e.year,beat:beat?.[0],lent:beat&&!beat[1],feel:beat?feelOf(beat[0]):'',
   parents:[...new Set(e.from.map(n=>byKey.get(key(n))||n))].filter(n=>n!=x.n)});
  for(const p of x.parents)if(byName.has(p))(kidsOf.get(p)||kidsOf.set(p,new Set).get(p)).add(x.n)}
 // what a genre led to: the genres its own source lists, and each genre that names it as a parent
@@ -80,7 +80,7 @@ const colour=n=>S.hue[n]??=HUES.find(h=>!S.blend.some(b=>S.hue[b]==h))||HUES[S.b
 const I=d=>`<svg class="i" viewBox="0 0 20 20" aria-hidden="true">${d}</svg>`;
 const ICON={play:I('<path d="M6 4.2v11.6L15.6 10z" fill="currentColor"/>'),pause:I('<path d="M6 4.5h2.8v11H6zM11.2 4.5H14v11h-2.8z" fill="currentColor" stroke="none"/>'),add:I('<path d="M10 4v12M4 10h12"/>'),x:I('<path d="M5 5l10 10M15 5L5 15"/>'),check:I('<path d="M4 10.5l4 4 8-9"/>'),left:I('<path d="M12 4l-6 6 6 6"/>'),right:I('<path d="M8 4l6 6-6 6"/>'),
  sun:I('<circle cx="10" cy="10" r="3.4"/><path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4"/>'),wide:I('<path d="M3 4h14v12H3zM8 4v12"/>'),down:I('<path d="M10 3v10M6 9.5l4 4 4-4M4 17h12"/>'),up:I('<path d="M4 12.5L10 7l6 5.5"/>'),
- flow:I('<path d="M10 4v12M5.5 11.5L10 16l4.5-4.5"/>')};
+ pair:I('<path d="M3 4h5.5v12H3zM11.5 4H17v12h-5.5z"/>'),map:I('<circle cx="5" cy="14" r="1.6"/><circle cx="10" cy="6" r="1.6"/><circle cx="15.5" cy="11" r="1.6"/><path d="M6 12.6l3-5.2M11.4 7l2.9 2.9"/>'),list:I('<path d="M4 5h12M4 10h12M4 15h12"/>'),flow:I('<path d="M10 4v12M5.5 11.5L10 16l4.5-4.5"/>')};
 
 /* ---------- small drawings ---------- */
 const B64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_',long=id=>D.peaks[id]?.[0]||0;
@@ -122,6 +122,8 @@ const playBtn=x=>{const id=x.clip?'':x.tech?.demo||x.tech?.parts&&x.tech.id;retu
 const addBtn=(x,label)=>{const on=S.blend.includes(x.n);return `<button class="add ${label?'btn':''} ${on?'in':''}" data-toggle="${esc(x.n)}" aria-label="${on?'Remove':'Add'} ${esc(x.n)}" ${label?'data-label':''} ${on?`style="--c:${colour(x.n)}"`:''}>${on?ICON.check:ICON.add}${label?`<span>${on?'In the blend':'Add to blend'}</span>`:''}</button>`};
 const about=t=>t.harmony?t.harmony.list.map(c=>c[0]).join(' '):t.tab=='instruments'?t.year:t.bpm+' BPM';
 const kitRow=(x,text)=>`<div class="kit">${playBtn(x)}<span>${link(x.n)}${text?`<small>${esc(text)}</small>`:''}</span><span class="pre" style="--l:${mark(x)[1]}">${x.tab=='instruments'?'':thumb(x)}</span>${addBtn(x)}</div>`;
+/** Two buttons for what the reader heard. A second click takes the verdict back. */
+const judge=(id,yes,no)=>`<div class="verdict" data-of="${esc(id)}">${[['fits',yes],['off',no]].map(([v,l])=>`<button class="btn sm" data-verdict="${v}" aria-pressed="${verdict(id)==v}">${l}</button>`).join('')}</div>`;
 /** The one-line facts of a genre. A value that no source gives says so. */
 function vitals(x){
  const cell=(l,v,under)=>`<div><dt>${l}</dt><dd>${v}<small>${under}</small></dd></div>`;
@@ -181,10 +183,11 @@ const numbers=(bpm,pc)=>`<dl class="nums">${[['1/4',1],['1/8 dotted',.75],['1/8'
 let bench=null;
 function drawBlend(){
  const w=weave(),size=w.map(o=>o.t).join(', ').length,over=size>MAX,words=w.map(o=>`<u style="--c:${colour(o.n)}">${esc(o.t)}</u>`).join(', ');
+ const two=S.blend.filter(n=>byName.get(n).full);
  bench=benchSketch();if(bench)sketches[bench.id]=bench;
  $('#blend').innerHTML=`<div class="stops">${S.blend.map((n,i)=>`<span class="stop" style="--c:${colour(n)}"><button class="link" data-open="${esc(n)}">${esc(n)}</button><button data-move="${i},-1" aria-label="Move ${esc(n)} earlier" ${i?'':'disabled'}>${ICON.left}</button><button data-move="${i},1" aria-label="Move ${esc(n)} later" ${i<S.blend.length-1?'':'disabled'}>${ICON.right}</button><button data-toggle="${esc(n)}" aria-label="Remove ${esc(n)}">${ICON.x}</button></span>`).join('')}</div>
  <p class="words" tabindex="0">${words||'Add genres, chords, drums or instruments. Their words interleave here as one prompt.'}</p>
- <div class="acts"><span class="size ${over?'over':''}">${size} of 1,000${over?'. Remove one to fit the limit.':''}</span>${S.blend.length?'<button class="link" data-clear>Clear</button>':''}${bench?`<button class="ib" data-sketch="${bench.id}" aria-label="Play the blend as a sketch" title="Play the blend as a sketch">${ICON.play}</button>`:''}<button class="ib" data-tall aria-label="Open the workbench" title="Open the workbench: prompt, sketch and numbers">${ICON.up}</button><button class="btn main" data-copy ${w.length?'':'disabled'}>Copy prompt</button></div>
+ <div class="acts"><span class="size ${over?'over':''}">${size} of 1,000${over?'. Remove one to fit the limit.':''}</span>${S.blend.length?'<button class="link" data-clear>Clear</button>':''}${two.length>1?`<a class="ib" href="${compareAt(two.slice(0,3))}" aria-label="Compare the genres of the blend" title="Compare the genres of the blend">${ICON.pair}</a>`:''}${bench?`<button class="ib" data-sketch="${bench.id}" aria-label="Play the blend as a sketch" title="Play the blend as a sketch">${ICON.play}</button>`:''}<button class="ib" data-tall aria-label="Open the workbench" title="Open the workbench: prompt, sketch and numbers">${ICON.up}</button><button class="btn main" data-copy ${w.length?'':'disabled'}>Copy prompt</button></div>
  <div class="bench"><section><h3>Prompt, coloured by where each word came from</h3><p class="full">${words}</p></section>
  <section><h3>Sketch: the patterns of the blend in one tempo and key</h3>${bench?sketchView(bench,Object.fromEntries(LAYERS.map(([tab])=>[tab,bench.picks[tab]?[[techs.get(bench.picks[tab].base),true]]:[]])),keyName(bench.pc,bench.minor)):note('Add a genre or a pattern to hear the blend.')}</section>
  <section><h3>Numbers at this tempo and key</h3>${bench?numbers(bench.bpm,bench.pc):''}</section></div>`}
@@ -250,7 +253,9 @@ function seek(s,f){
  const go=()=>{audio.currentTime=f*(audio.duration||long(id));cursor()};audio.readyState?go():audio.addEventListener('loadedmetadata',go,{once:true})}
 audio.ontimeupdate=cursor;audio.onplay=audio.onpause=audio.onended=drawPlayer;audio.onerror=()=>{P.fail=P.n;drawPlayer()};
 function download(t,name=t.id){
- const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([midiFile(t)],{type:'audio/midi'}));a.download=name.replace(/[^\w-]+/g,'-').toLowerCase()+'.mid';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+ save(new Blob([midiFile(t)],{type:'audio/midi'}),name.replace(/[^\w-]+/g,'-').toLowerCase()+'.mid')}
+function save(blob,name){
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 
 /* ---------- the list ---------- */
 function results(group=S.group){
@@ -276,18 +281,23 @@ const SHORT=['play','bul','name','prompt','add']; // a short entry has its promp
 const SMALL={play:'38px',bul:'23px',name:'minmax(0,1fr)',bpm:'36px',tempo:'36px',add:'38px'};
 const FEELS=['Four-on-the-floor','Broken beat','Half-time'],ERAS=['1970s','1980s','1990s','2000s','2010s','2020s'];
 const tabNow=()=>key(S.q)?S.scope:S.tab,grouped=()=>!key(S.q)&&!S.sort&&S.tab!='genres';
+/** A search of the form "a vs b" offers the comparison of the two genres that it names best. */
+function versus(){
+ const m=S.q.match(/^(.+?)\s+vs\.?\s+(.+)$/i),best=s=>byName.get(byKey.get(key(s)))||genres.filter(x=>key(x.n).includes(key(s))).sort((a,b)=>a.n.length-b.n.length)[0],pair=m&&[best(m[1]),best(m[2])];
+ return pair?.every(x=>x?.full)&&pair[0]!=pair[1]?`<a class="vs" href="${compareAt(pair.map(x=>x.n))}">${ICON.pair}${bullet(pair[0])}<span>Compare ${esc(pair[0].n)} and ${esc(pair[1].n)}</span><span class="note">Enter</span></a>`:''}
 function drawRows(){
  const tab=tabNow(),names=VIEW[tab][0].split(' '),on=S.lo||S.hi||S.heard||S.full||S.feel||S.era;
  S.rows=results();
  const row=x=>`<div class="tr ${x.n==S.cur?'at':''}" data-row="${esc(x.n)}">${(tab=='genres'&&x.u?SHORT:names).map(c=>COL[c][3](x)).join('')}</div>`;
- $('#rows').innerHTML=((grouped()?[...Map.groupBy(S.rows,x=>x.g)].map(([g,xs])=>`<h3 class="group">${esc(g)}<small>${xs.length}</small></h3>${xs.map(row).join('')}`):S.rows.map(row)).join('')||'<div class="empty">Nothing matches. <button class="link" data-reset>Clear the search and filters</button></div>');
+ const pair=versus();
+ $('#rows').innerHTML=pair+((grouped()?[...Map.groupBy(S.rows,x=>x.g)].map(([g,xs])=>`<h3 class="group">${esc(g)}<small>${xs.length}</small></h3>${xs.map(row).join('')}`):S.rows.map(row)).join('')||pair&&' '||'<div class="empty">Nothing matches. <button class="link" data-reset>Clear the search and filters</button></div>');
  const count=$('.count');if(count)count.innerHTML=on?'<button class="link" data-reset>Clear filters</button>':'Filter';
  const head=$('.hd [data-sort=name]');if(head)head.firstChild.textContent=`Name (${S.rows.length})`;
  for(const c of $$('.filt .chip'))c.classList.toggle('on',!!(c.dataset.f=='bpm'?S.lo||S.hi:S[c.dataset.f]))}
 function drawGroups(){
  const q=key(S.q),tab=tabNow(),every=results(''),sets=[...Map.groupBy(every,x=>x.g)],deep=a=>a[1].some(x=>x.full);if(q||tab=='genres')sets.sort((a,b)=>deep(b)-deep(a)||b[1].length-a[1].length);
  $('#tabs').innerHTML=TABS.map(([id,label,,,gap])=>`<button data-tab="${id}" class="${gap?'gap':''}" aria-pressed="${id==tab}">${label}${q?`<small>${S.found.filter(x=>x.tab==id).length}</small>`:''}</button>`).join('');
- $('#groups').innerHTML=`<button class="plain" data-group="" aria-pressed="${!S.group}"><span>All</span><small>${every.length}</small></button>`+sets.map(([g,xs])=>{const fam=!xs[0].tech||q;return `<button data-group="${esc(g)}" aria-pressed="${S.group==g}">${fam?bullet(xs[0]):''}<span ${fam?'':'style="padding-left:8px"'}>${esc(g)}</span><small>${xs.length}</small></button>`}).join('')}
+ $('#groups').innerHTML=`<button class="plain" data-group="" aria-pressed="${!S.group}"><span>All</span><small>${every.length}</small></button>`+sets.map(([g,xs])=>{const fam=!xs[0].tech||q;return `<button data-group="${esc(g)}" aria-pressed="${S.group==g}">${fam?bullet(xs[0]):''}<span ${fam?'':'style="padding-left:8px"'}>${esc(g)}</span><small>${xs.length}</small></button>`}).join('')+`<button class="plain about" data-about><span>${Math.round(100*Object.values(D.status.coverage).reduce((n,c)=>n+c[0],0)/genres.length/FIELDS.length)}% of fields sourced</span></button>`}
 function list(){
  const q=key(S.q),tab=tabNow(),[cols,widths]=VIEW[tab],names=cols.split(' '),filt=tab=='genres'&&!q;
  const opt=(a,v)=>`<option value="">Any</option>${a.map(o=>`<option ${o==v?'selected':''}>${o}</option>`).join('')}`;
@@ -304,9 +314,9 @@ function list(){
 /** A source gets its number at its first use. A use can open the page at the words that support the fact. */
 function citer(){
  const ids=[];
- return [ids,(s,words)=>{const ss=[].concat(s||[]);return ss.length?`<cite>${ss.map(s=>{if(!ids.includes(s))ids.push(s);return `<a href="${esc(D.sources[s].url+(words?'#:~:text='+encodeURIComponent(words).replace(/-/g,'%2D'):''))}" target="_blank" rel="noopener" title="${esc(D.sources[s].title)}">${ids.indexOf(s)+1}</a>`}).join('')}</cite>`:''}]}
+ return [ids,(s,words)=>{const ss=[].concat(s||[]);return ss.length?`<cite>${ss.map(s=>{if(!ids.includes(s))ids.push(s);return `<a href="${esc(D.sources[s].url+(words&&s==ss[0]?'#:~:text='+encodeURIComponent(words).replace(/-/g,'%2D'):''))}" target="_blank" rel="noopener" title="${esc(D.sources[s].title)}">${ids.indexOf(s)+1}</a>`}).join('')}</cite>`:''}]}
 const sourced=(ids,r)=>ids.length?[...r,['Sources',`<ol>${ids.map(s=>`<li>${out(D.sources[s].url,D.sources[s].title)}</li>`).join('')}</ol>`]]:r;
-const facts=(a,cite,bare='')=>a.map(([t,s])=>`<p>${esc(t)}${s.length?cite(s):bare}</p>`).join(''),TEMPLATE=' <span class="tag">Template</span>';
+const facts=(a,cite,bare='')=>a.map(([t,s,w])=>`<p>${esc(t)}${s.length?cite(s,w):bare}</p>`).join(''),TEMPLATE=' <span class="tag">Template</span>';
 const said=(a,cite)=>bullets(a.map(([t,s,w])=>esc(t)+cite(s,w))),who=(a,cite)=>`<dl class="who2">${a.map(([n,t,s,w])=>`<dt>${byName.has(n)?link(n):esc(n)}</dt><dd>${esc(t)}${cite(s,w)}</dd>`).join('')}</dl>`;
 const events=(a,cite)=>`<ol class="tl">${a.map(([y,t,s,w,own])=>`<li class="${own?'own':''}"><time>${y}</time><span>${own?t:esc(t)+cite(s,w)}</span></li>`).join('')}</ol>`;
 
@@ -316,20 +326,29 @@ const naming=e=>D.short.filter(w=>items(w.p).some(t=>byKey.get(key(t))==e.name))
 function soundLens(x,cite){
  const e=x.full,c=clips.get(e.clip),named=naming(e);
  return [['What it is',facts(e.definition,cite)],
-  ['Prompt',`<p class="prompt">${esc(e.prompt)} <span class="tag">${e.tested?'Tested':'Untested'} prompt</span></p>${(e.prompts||[]).map(o=>`<h4>Shorter prompt${o.n==e.name?'':`, as ${esc(o.n)}`}</h4><p>${esc(o.p)}. ${samples(o.u)}</p>`).join('')}${named.length?note(`Named in the prompts of ${named.map(w=>link(w.n)).join(', ')}`):''}`],
+  ['Prompt',`<p class="prompt">${esc(e.prompt)} <span class="tag">${tested(e)?'Tested':'Untested'} prompt</span></p>${judge('prompt:'+e.name,'I heard a take: it fits','A take does not fit')}${(e.prompts||[]).map(o=>`<h4>Shorter prompt${o.n==e.name?'':`, as ${esc(o.n)}`}</h4><p>${esc(o.p)}. ${samples(o.u)}</p>`).join('')}${named.length?note(`Named in the prompts of ${named.map(w=>link(w.n)).join(', ')}`):''}`],
   ['Character',kv([['Tempo',facts(e.tempo,cite)],['Groove',facts(e.groove,cite,TEMPLATE)],['Palette',facts(e.palette,cite,TEMPLATE)]])],
-  ['Listen',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}. ${c.licenseNote?esc(c.licenseNote)+' ':''}${esc(c.evidence)} ${c.tempoEstimate?`A script estimated ${c.tempoEstimate} BPM. `:''}Nobody has checked this clip by ear.${e.clipNote?` ${esc(e.clipNote)}`:''}`)}`:note(esc(e.clipNote||'No clip is saved for this genre.'))],
+  ['Listen',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}. ${c.licenseNote?esc(c.licenseNote)+' ':''}${esc(c.evidence)} ${c.tempoEstimate?`A script estimated ${c.tempoEstimate} BPM. `:''}${verdict('clip:'+c.id)?'':'Nobody has checked this clip by ear.'}${e.clipNote?` ${esc(e.clipNote)}`:''}`)}${judge('clip:'+c.id,'The clip fits the genre','It does not fit')}`:note(esc(e.clipNote||'No clip is saved for this genre.'))],
   ['Reference tracks',bullets(e.references.map(t=>`<b>${out(t.url,`${t.artist}: ${t.title}`)}</b>${t.year?`, ${t.year}`:''}${t.origin?' <span class="tag">Landmark</span>':''}<br>${esc(t.why)}${cite(t.cite)}`))+note(`Copyrighted records, linked and not copied. Each link opens at the start. ${esc(e.refNote||'')}`)]]}
-// a genre with no measured row of its own takes the row of its family's main style, and says so
+/** The measured numbers of a genre, else those of a style that its entry names as a parent: [numbers, that parent]. */
+const measured=(table,x)=>{const n=[x.n,...x.parents].find(n=>table[n]);return n?[table[n],n==x.n?'':n]:null};
+const middle=([mid,lo,hi],unit='')=>`${mid}${unit}<small>${lo} to ${hi}</small>`;
+/** Tempo and keys counted on records of the genre itself. */
+function counted(x,cite){
+ const m=D.measured[x.n];if(!m)return '';
+ return `<h4>Measured on released tracks</h4>${m.tempo?`<p>Median ${m.tempo.bpm[0]} BPM, the middle half ${m.tempo.bpm[1]} to ${m.tempo.bpm[2]}, on ${m.tempo.n} tracks${m.tempo.set=='raveform'?` from DJ mixes.${cite('x-raveform')}`:`.${cite('x-gs-tempo')} Listeners had reported a wrong tempo in the shop for these tracks, so they are no fair sample.`}</p>`:''}${m.mode?`<p>${m.mode.minor}% of ${m.mode.n} tracks with a hand-labelled key are in minor.${cite('x-gs-key')}</p>`:''}`}
 function makeLens(x,cite){
- const e=x.full,sk=sketchOf(x),craft=e.deep?.craft;
+ const e=x.full,sk=sketchOf(x),craft=e.deep?.craft,form=measured(Object.fromEntries(Object.entries(D.measured).filter(m=>m[1].form).map(([n,m])=>[n,m.form])),x),loud=measured(D.loudness,x),of=n=>n?` <span class="tag">${esc(n)}, a parent</span>`:'';
  const rows=tab=>{const own=e.techniques.map(i=>techs.get(i)).filter(t=>t.tab==tab),more=own.length>1?[]:staples(e.family,tab).filter(t=>!own.includes(t)&&fits(t,x.bpm)).slice(0,3-own.length),draw=a=>a.map(t=>kitRow(byName.get(t.name),about(t))).join('');
   return draw(own)+(more.length?note(`Common in ${esc(e.family)}`)+draw(more):'')};
  const kit=(...tabs)=>tabs.map(rows).join('')||note('No pattern is linked to this genre yet.');
  return [['',`${sketchView(sk,Object.fromEntries(LAYERS.map(([tab])=>[tab,offers(x,tab)])),'Sketch')}${note('A template: one pattern per layer, played in the tempo and key of the prompt. No source says that these parts belong to one record.')}`],
-  ['1. Tempo and key',`<p>${x.bpm} BPM${x.k?`, ${keyName(sk.pc,x.k.endsWith('m'))}`:''}. <span class="tag">From the prompt</span></p>${numbers(x.bpm,sk.pc)}${note(`A quarter note lasts 60,000 / BPM ms.${cite('x-sos-delay','ms = 60,000')} The pitches are equal temperament with A4 at 440 Hz.`)}`],
+  ['1. Tempo and key',`<p>${x.bpm} BPM${x.k?`, ${keyName(sk.pc,x.k.endsWith('m'))}`:''}. <span class="tag">From the prompt</span></p>${numbers(x.bpm,sk.pc)}${note(`A quarter note lasts 60,000 / BPM ms.${cite('x-sos-delay','ms = 60,000')} The pitches are equal temperament with A4 at 440 Hz.`)}${counted(x,cite)}`],
   ['2. Drums',kit('drums')],['3. Bass',kit('basslines')],['4. Chords',kit('chords')],['5. Sounds and instruments',`${craft?`${said(craft,cite)}<h4>In the toolkit</h4>`:''}${kit('sounds','instruments')}`],
-  ['6. Arrangement',`<ol class="form">${e.structure.map(([n,b,w])=>`<li style="--b:${b}"><i></i><b>${esc(n)}</b><span>${b} bars</span><p>${esc(w)}</p></li>`).join('')}</ol>${note(`<span class="tag">Template</span> ${esc(e.structureNote)}`)}`]]}
+  ['6. Arrangement',`<ol class="form">${e.structure.map(([n,b,w])=>`<li style="--b:${b}"><i></i><b>${esc(n)}</b><span>${b} bars</span><p>${esc(w)}</p></li>`).join('')}</ol>${note(`<span class="tag">Template</span> ${esc(e.structureNote)}`)}
+   ${form?`<h4>Measured on released tracks${of(form[1])}</h4><dl class="nums">${[['Intro','intro'],['Build-up','build'],['First drop at bar','dropAt'],['First drop','drop'],['Breakdown','breakdown'],['Outro','outro'],['Whole track','track']].map(([l,k])=>`<div><dt>${l}</dt><dd>${middle(form[0][k],k=='dropAt'?'':' bars')}</dd></div>`).join('')}</dl>
+   ${note(`Median and middle half of ${form[0].n} tracks from DJ mixes.${cite('x-raveform')} “Drop” there means the main section of a track.`)}`:''}`],
+  ...(loud?[['7. Loudness',`<dl class="nums"><div><dt>Median</dt><dd>${loud[0][0].toFixed(1)} LUFS<small>${loud[0][1].toFixed(1)} to ${loud[0][2].toFixed(1)}</small></dd></div></dl>${of(loud[1])}${note(`Integrated loudness of ${loud[0][3]} shop previews tagged ${esc(loud[0][4])}.${cite('x-mixgraph')} A preview is the loud part of a track. Read the number as the level of releases, not as a target.`)}`]]:[])]}
 function historyLens(x,cite){
  const e=x.full,g=e.deep,by=n=>byName.get(n);
  // dated facts that the data already holds about this genre and the genres next to it
@@ -350,8 +369,8 @@ function relationsLens(x,cite){
  const names=[x.n,...e.synonyms].filter(s=>s.length>4).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')),re=new RegExp(`\\b(${names.join('|')})\\b`,'i');
  const named=names.length?genres.filter(o=>o!=x&&!x.parents.includes(o.n)&&!x.kids.includes(o.n)&&re.test(FIELDS.flatMap(k=>o.full[k].map(f=>f[0])).join(' '))):[];
  const byPrompt=naming(e),lists=e.lists;
- return [['Lineage',`<div class="lin">${col('Came from',x.parents)}<div class="me">${ICON.flow}<b>${esc(x.n)}</b>${ICON.flow}</div>${col('Led to, or includes',x.kids)}</div>${note(`Source${cite(e.lineageCite)}. “Led to” also lists each genre whose own entry names this one as a parent. A name without a bullet has no entry here.`)}`],
-  ['Close to',`<div class="near">${nearby(x).map(([,o,tie])=>`${node(o.n,true)}<span class="pre ${o.lent?'borrowed':''}" style="--l:${mark(o)[1]}">${o.beat?fingerprint(o.beat):''}</span><span class="num">${tie}, ${o.bpm==x.bpm?'same tempo':`${o.bpm>x.bpm?'+':'−'}${Math.abs(o.bpm-x.bpm)} BPM`}</span>`).join('')}</div>${note('Chosen by a rule: lineage first, then the same family at a tempo within 6 BPM.')}`],
+ return [['Lineage',`<div class="lin">${col('Came from',x.parents)}<div class="me">${ICON.flow}<b>${esc(x.n)}</b>${ICON.flow}</div>${col('Led to, or includes',x.kids)}</div>${note(`Source${cite(e.lineageCite)}. “Led to” also lists each genre whose own entry names this one as a parent. A name without a bullet has no entry here. <a class="link" href="#map=${encodeURIComponent(x.n)}">Show it on the map</a>`)}`],
+  ['Close to',`<div class="near">${nearby(x).map(([,o,tie])=>`${node(o.n,true)}<span class="pre ${o.lent?'borrowed':''}" style="--l:${mark(o)[1]}">${o.beat?fingerprint(o.beat):''}</span><span class="num">${tie}, ${o.bpm==x.bpm?'same tempo':`${o.bpm>x.bpm?'+':'−'}${Math.abs(o.bpm-x.bpm)} BPM`}</span><a class="btn sm" href="${compareAt([x.n,o.n])}">Compare</a>`).join('')}</div>${note('Chosen by a rule: lineage first, then the same family at a tempo within 6 BPM.')}`],
   ...(named.length?[['Named in other entries',`${flow(named.slice(0,14).map(o=>link(o.n)))}${note(`${named.length} ${named.length==1?'entry names':'entries name'} this genre in ${named.length==1?'its':'their'} text without a lineage link.`)}`]]:[]),
   ['Names',`<p>${e.synonyms.length?`Also written ${e.synonyms.map(esc).join(', ')}.`:'No other name is recorded.'}</p>${lists.length?note(`${lists.length} of the source lists name it: ${lists.map(s=>NAMED[s]||s).join(', ')}.`):''}${byPrompt.length?note(`${byPrompt.length} short ${byPrompt.length==1?'entry names':'entries name'} it in the prompt: ${byPrompt.map(w=>link(w.n)).join(', ')}`):''}`]]}
 const GENRE={sound:soundLens,make:makeLens,history:historyLens,relations:relationsLens};
@@ -407,6 +426,7 @@ function techParts(t,cite){
   if(t.sections)r.push(['Arrangement',formView(t)+note('Click a section to play from it.')+kv(t.sections.map(([n,len,on])=>{const from=at;at+=len;return [n,`<button class="link" data-from="${from}">Bars ${from+1} to ${at}</button> ${esc(on.join(', '))}`]}))]);
   r.push([t.sections?'Loops':'Pattern',names.map(n=>rollView(n,v.parts[n],t.sections?loop(n):v.bars*16)).join('')]);
   if(t.variations)r.push(['Variations',`<div class="vars">${family(t).map((o,i)=>variationRow(o,i?t.variations[i-1]:{name:'The basic pattern',sum:t.summary},o==current(t))).join('')}</div>${note('Each is a template written for this reference. Pick one to draw it above, or play it.')}`])}
+ if(t.parts&&!t.sections)r.push(['Your ear',judge('pattern:'+current(t).id,'It sounds right','It sounds wrong')+note(`About ${esc(current(t).name)}. Nobody else has judged the sound of these patterns.`)]);
  if(demo)r.push(['Hear the sound',kitRow(byName.get(demo.name),demo.summary)]);
  const told=['Background',bullets(t.facts.map(([f,s])=>esc(f)+cite(s)))],how=[t.parts?'Recipe':'Get the sound',kv(t.recipe.map(([l,v])=>[l,esc(fill(t,v))]))];
  r.push(...(t.parts?[how,told]:[told,how]));
@@ -432,7 +452,7 @@ function drawGenre(x){
  sketchOf(x);
  $('#entry').innerHTML=`${back}<h2>${esc(x.n)}</h2><p class="sub">${esc(x.g)}${e.synonyms.length?`. Also written ${e.synonyms.map(esc).join(', ')}`:''}</p>${vitals(x)}
  <div class="acts">${x.clip?`<button class="btn main" data-clip="${esc(x.n)}" data-label>${ICON.play}<span>Play clip</span></button>`:''}<button class="btn ${x.clip?'':'main'}" data-sketch="sketch:${esc(x.n)}" data-label>${ICON.play}<span>Play sketch</span></button>${addBtn(x,1)}</div>
- <p class="note" style="margin-top:10px">${meter(e)}${n('sourced')} of 5 sound fields sourced${n('template')?`, ${n('template')} written as ${n('template')==1?'a template':'templates'}`:''}${n('silent')?`, ${n('silent')} with no source`:''}. ${x.clip?'Clip unheard. ':''}Prompt ${e.tested?'tested':'untested'}.</p>
+ <p class="note" style="margin-top:10px">${meter(e)}${n('sourced')} of 5 sound fields sourced${n('template')?`, ${n('template')} written as ${n('template')==1?'a template':'templates'}`:''}${n('silent')?`, ${n('silent')} with no source`:''}. ${x.clip?`Clip ${{fits:'fits',off:'does not fit'}[verdict('clip:'+x.clip)]||'unheard'}. `:''}Prompt ${tested(e)?'tested':'untested'}.</p>
  <nav class="lens" role="tablist" aria-label="Ways to read this genre">${LENS.map(([id,label],i)=>`<button role="tab" data-lens="${id}">${label}<kbd>${i+1}</kbd></button>`).join('')}</nav><div id="lens"></div>`;
  drawLens()}
 function drawEntry(x){
@@ -453,17 +473,25 @@ function drawTag(t){
 const refresh=()=>{list();drawPlayer()},home=()=>$('#table .at')?.scrollIntoView({block:'nearest'});
 // the address holds what is open: #entry=Name&lens=make or #tag=word
 function route(){
- const h=Object.fromEntries(location.hash.slice(1).split('&').filter(Boolean).map(s=>s.split('=')).map(([k,v])=>[k,decodeURIComponent(v)])),x=byName.get(h.entry);
- document.body.classList.toggle('reading',!!(h.entry||h.tag));
+ const h=Object.fromEntries(location.hash.slice(1).split('&').filter(Boolean).map(s=>s.split('=')).map(([k,v])=>[k,decodeURIComponent(v||'')])),x=byName.get(h.entry);
+ const names=(h.compare||'').split('|').filter(n=>byName.get(n)?.full).slice(0,3),was=S.screen;
+ S.screen=names.length>1?'compare':'map' in h?'map':'';
+ document.body.classList.toggle('reading',!!(h.entry||h.tag||'about' in h));document.body.classList.toggle('full',!!S.screen);
+ if(S.screen=='compare')S.cur=names[0];else if(S.screen&&byName.get(h.map)?.full)S.cur=h.map;
+ $('#mapbtn').innerHTML=S.screen?`${ICON.list}List`:`${ICON.map}Map`;$('#mapbtn').href=S.screen?address(S.cur||'Acid house'):'#map';
+ if(S.screen!=was)$('#screen').innerHTML='';
+ if(S.screen=='compare'){S.pair=names;drawCompare(names);$('#screen').scrollTop=0;return drawPlayer()}
+ if(S.screen=='map'){drawMap(h.map);return drawPlayer()}
  if(LENS.some(l=>l[0]==h.lens))S.lens=h.lens;
  if(h.tag){S.cur='';drawTag(h.tag)}
+ else if('about' in h){S.cur='';drawAbout()}
  else{
   if(x)S.cur=x.n;const item=byName.get(S.cur)||byName.get('Acid house');S.cur=item.n;drawEntry(item);
-  if(!S.rows.includes(item)){S.q=$('#q').value='';S.scope=S.group=S.sort='';S.tab=item.tab;S.rows=results();if(!S.rows.includes(item))reset();list()}}
+  if(h.entry&&!S.rows.includes(item)){S.q=$('#q').value='';S.scope=S.group=S.sort='';S.tab=item.tab;S.rows=results();if(!S.rows.includes(item))reset();list()}}
  for(const r of $$('#table [data-row]'))r.classList.toggle('at',r.dataset.row==S.cur);
  $('#entry').scrollTop=0;home();drawPlayer()}
 const address=n=>`#entry=${encodeURIComponent(n)}${byName.get(n)?.full&&S.lens!='sound'?'&lens='+S.lens:''}`;
-function open(n,replace){const h=address(n);if(location.hash==h)return route();if(replace){history.replaceState(null,'',h);route()}else location.hash=h}
+function open(n,replace){const h=S.screen=='map'&&byName.get(n)?.full?'#map='+encodeURIComponent(n):address(n);if(location.hash==h)return route();if(replace){history.replaceState(null,'',h);route()}else location.hash=h}
 function reset(){S.q=S.scope=S.group=S.sort=S.feel=S.era='';S.lo=S.hi=0;S.heard=S.full=false;$('#q').value=''}
 /** Draws a part of the open entry again and keeps its place. */
 function keep(draw){const y=$('#entry').scrollTop;draw();$('#entry').scrollTop=y}
@@ -477,6 +505,8 @@ const again=id=>{if(P.tech?.id==id)playTech(techOf(id),Math.floor(P.tech.positio
 
 document.addEventListener('click',e=>{
  const s=e.target.closest('.seek');if(s){const r=s.getBoundingClientRect();return seek(s,(e.clientX-r.left)/r.width)}
+ if($('#card'))$('#card').hidden=true;
+ if(e.target.dataset?.g)return location.hash='map='+(e.target.dataset.g==M.at?'':encodeURIComponent(e.target.dataset.g));
  const b=e.target.closest('button,[data-row],.hitbox');if(!b)return;const d=b.dataset,sk=sketches[b.closest('.sk')?.dataset.sk];
  if(d.clip)playClip(d.clip);else if(d.tech){show(d.tech);playTech(techOf(d.tech))}else if(d.show){show(d.show);if(P.tech&&techs.get(P.tech.id)?.base==techs.get(d.show).base&&P.tech.id!=d.show)playTech(techOf(d.show),Math.floor(P.tech.position()/16)%techs.get(d.show).bars)}
  else if(d.sketch)playTech(sketches[d.sketch]);else if(d.toggle)toggle(d.toggle);else if(d.open)open(d.open);else if(d.row)open(d.row);
@@ -494,16 +524,22 @@ document.addEventListener('click',e=>{
  else if(d.sort){S.desc=S.sort==d.sort&&!S.desc;S.sort=d.sort;refresh()}
  else if('theme' in d){const t=document.documentElement.dataset.theme=='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.theme=t}catch{}}
  // in a search a section narrows the matches, and a second click shows all of them again
- else if(d.tab){S.group=S.sort='';if(S.q)S.scope=S.scope==d.tab?'':d.tab;else S.tab=d.tab;refresh();$('#table').scrollTop=0;if(document.body.classList.contains('reading')&&innerWidth<=900)location.hash=''}
+ else if(d.tab){if(S.screen)location.hash='';S.group=S.sort='';if(S.q)S.scope=S.scope==d.tab?'':d.tab;else S.tab=d.tab;refresh();$('#table').scrollTop=0;if(document.body.classList.contains('reading')&&innerWidth<=900)location.hash=''}
  else if('tall' in d)document.body.classList.toggle('tall');else if('clear' in d){S.blend=[];S.hue={};blendChanged()}else if('copy' in d)copy(b);
  else if('wide' in d)document.body.classList.toggle('wide');
  else if('back' in d)location.hash='';
+ else if('about' in d)location.hash='about';else if('none' in d)location.hash='map';
+ else if(d.drop)location.hash=compareAt(S.pair.filter((n,i)=>i!=d.drop));
+ else if(d.verdict){const id=b.closest('[data-of]').dataset.of;kept[id]=verdict(id)==d.verdict?'':d.verdict;try{localStorage.verdicts=JSON.stringify(kept)}catch{}keep(()=>drawEntry(byName.get(S.cur)))}
+ else if('export' in d)save(new Blob([JSON.stringify(Object.fromEntries(Object.entries({...D.review,...kept}).filter(v=>v[1])),null,1)+'\n'],{type:'application/json'}),'review.json');
  else if('reset' in d){reset();refresh()}});
 document.addEventListener('input',e=>{const el=e.target;
- if(el.id=='q'){S.q=el.value;S.scope=S.group='';refresh();$('#table').scrollTop=0}
+ if(el.id=='q'){if(S.screen)location.hash='';S.q=el.value;S.scope=S.group='';refresh();$('#table').scrollTop=0}
  else if(el.id=='lo'||el.id=='hi'){S[el.id]=+el.value||0;drawGroups();drawRows()}});
 document.addEventListener('change',e=>{const el=e.target;
- if(el.id=='feel'||el.id=='era'){S[el.id]=el.value;drawGroups();drawRows()}
+ if(el.id=='mapfam'||el.id=='maphue'){M[el.id=='mapfam'?'family':'hue']=el.value;drawPlot()}
+ else if((el.id=='find'||el.id=='addg')&&byName.get(el.value)?.full){if(el.id=='find'){location.hash='map='+encodeURIComponent(el.value);el.value=''}else if(!S.pair.includes(el.value))location.hash=compareAt([...S.pair,el.value])}
+ else if(el.id=='feel'||el.id=='era'){S[el.id]=el.value;drawGroups();drawRows()}
  else if(el.id=='heard'||el.id=='full'){S[el.id]=el.checked;drawGroups();drawRows()}
  else if(el.dataset.pick){ // another pattern for a layer of the sketch
   const old=sketches[el.closest('.sk').dataset.sk],sk=sketches[old.id]=stack(old.of,old.bpm,old.pc,{...old.picks,[el.dataset.pick]:techs.get(el.value)});
@@ -511,15 +547,32 @@ document.addEventListener('change',e=>{const el=e.target;
   sk.minor=old.minor;if(old==bench){S.picked[el.dataset.pick]=el.value;drawBlend()}else keep(drawLens);again(sk.id)}});
 addEventListener('keydown',e=>{
  if(e.ctrlKey||e.metaKey||e.altKey)return;
- if(e.target.matches('input,select')){if(e.key=='Escape')e.target.blur();if(e.key=='Enter'&&e.target.id=='q'){$('#rows .tr')?.click()}return}
+ if(e.target.matches('input,select')){if(e.key=='Escape')e.target.blur();if(e.key=='Enter'&&e.target.id=='q')($('.vs')||$('#rows .tr'))?.click();return}
  const seekable=e.target.closest?.('.seek'),by={ArrowLeft:-.05,ArrowRight:.05}[e.key];
  if(seekable&&by){e.preventDefault();return seek(seekable,+seekable.getAttribute('aria-valuenow')/100+by)}
  const row=S.rows.findIndex(x=>x.n==S.cur),step=n=>{const x=S.rows[Math.max(0,Math.min(S.rows.length-1,row+n))];if(x){e.preventDefault();open(x.n,true)}},x=byName.get(S.cur);
- if(e.key=='/'){e.preventDefault();$('#q').focus()}else if(e.key=='ArrowDown')step(1);else if(e.key=='ArrowUp')step(-1);
+ if(e.key=='/'){e.preventDefault();$('#q').focus()}
+ else if(S.screen){const y=S.screen=='compare'&&byName.get(S.pair[e.key-1]);if(y?.clip)playClip(y.n);else if(e.key==' '&&!e.target.matches('button,a')){e.preventDefault();$('#deck .pl').click()}}
+ else if(e.key=='ArrowDown')step(1);else if(e.key=='ArrowUp')step(-1);
  else if(e.key=='a'&&x)toggle(S.cur);
  else if(e.key==' '&&!e.target.matches('button,a')){e.preventDefault();$('#deck .pl').click()}
  else if(x?.full&&'1234'.includes(e.key))look(LENS[e.key-1][0]);
  else if(x?.full&&e.key=='s')$('#entry [data-sketch]').click()});
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',e=>{try{if(localStorage.theme)return}catch{}document.documentElement.dataset.theme=e.matches?'dark':'light'});
 addEventListener('hashchange',route);
+// the facts of a genre under the pointer
+let hover=0;
+function card(b){
+ const x=byName.get(b.dataset.open),box=b.getBoundingClientRect(),c=$('#card');
+ if(!x?.full||!b.isConnected||b.closest('#deck,#blend'))return;
+ c.innerHTML=`<b>${esc(x.n)}</b> <span class="note">${esc(x.g)}</span>${vitals(x)}<p>${esc(x.full.definition[0][0])}</p>`;c.hidden=false;
+ c.style.left=Math.max(8,Math.min(innerWidth-276,box.left))+'px';c.style.top=(box.bottom+c.offsetHeight+10>innerHeight?box.top-c.offsetHeight-6:box.bottom+6)+'px'}
+if(matchMedia('(hover:hover)').matches){
+ document.addEventListener('mouseover',e=>{const b=e.target.closest?.('[data-open]');clearTimeout(hover);if(b)hover=setTimeout(()=>card(b),350);else $('#card').hidden=true});
+ document.addEventListener('scroll',()=>{clearTimeout(hover);$('#card').hidden=true},true)}
+document.addEventListener('pointermove',e=>{
+ const x=byName.get(e.target.dataset?.g),tip=$('#tip');tip.hidden=!x;if(!x)return;
+ tip.innerHTML=`<b>${esc(x.n)}</b> <span>${esc(x.g)}, ${x.bpm} BPM${x.year?`, ${x.year}`:''}</span>`;tip.style.left=Math.min(innerWidth-tip.offsetWidth-8,e.clientX+12)+'px';tip.style.top=e.clientY-34+'px'});
+addEventListener('resize',()=>{if(S.screen=='map')drawPlot()});
+$('#names').innerHTML=genres.map(x=>`<option value="${esc(x.n)}">`).join('');
 drawBlend();list();route();

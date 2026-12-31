@@ -8,6 +8,7 @@ import bassVariations from "../data/toolkit/bass-variations.ts";
 import drumVariations from "../data/toolkit/drum-variations.ts";
 import structures from "../data/toolkit/structures.ts";
 import instruments from "../data/toolkit/instruments.ts";
+import { agrees, rangeOf, tempos, yearOf } from "./derive.ts";
 
 const json = (name: string) => Bun.file(name).json();
 const text = (name: string) => Bun.file(name).text();
@@ -23,9 +24,13 @@ const wheel: any[] = (await json("genres.json")).map((x: any) => ({
 }));
 const inventory = (await json("data/inventory.json")).genres;
 const deep = await json("data/deep.json"); // events, people, labels, places and craft of the genres done to full depth
+// the tempo facts of these name one song, a neighbour or a later strain, and not the genre itself
+const OTHER_TEMPO = ["Sophisti-pop", "Batidão romântico", "Hypnotic trance"];
 const entries: any[] = (await json("data/entries.json")).map((e: any) => {
   const { synonyms, sources: lists } = inventory.find((g: any) => g.name === e.name);
-  return { ...e, synonyms, lists, prompts: [], deep: deep.genres[e.name] };
+  const given = tempos(e.tempo), bpm = +(e.prompt.match(/(\d+)\s*bpm/i)?.[1] ?? 0);
+  if (bpm && !agrees(bpm, given) && !OTHER_TEMPO.includes(e.name)) throw new Error(`${e.name}: the prompt says ${bpm} BPM, the sources ${given.map((r) => r.join(" to ")).join(", ")}`);
+  return { ...e, synonyms, lists, prompts: [], deep: deep.genres[e.name], range: rangeOf(bpm, given), year: yearOf(e.origin.map((f: any) => f[0]).join(" ")) };
 });
 const clips = await json("data/clips.json");
 const mock = await json("data/mock.json");
@@ -117,13 +122,34 @@ for (const t of techniques) {
 }
 for (const e of entries) if (e.clip && !clips.some((c: any) => c.id === e.clip)) throw new Error(`${e.name}: no clip ${e.clip}`);
 
-const data = { short, entries, clips, mock, soundNotes: await json("data/sound-notes.json"), techniques, sources, peaks: await json("data/peaks.json") };
+// the numbers of the status line. A verdict comes from data/review.json, which the page exports.
+const review: Record<string, string> = await json("data/review.json");
+for (const id of Object.keys(review)) {
+  const [kind, name] = [id.slice(0, id.indexOf(":")), id.slice(id.indexOf(":") + 1)];
+  if (!(kind === "clip" ? clips.some((c: any) => c.id === name) : kind === "prompt" ? genre.has(name) : kind === "pattern" && byId.has(name.split("~")[0]))) throw new Error(`data/review.json: nothing is named ${id}`);
+}
+const measured = await json("data/measured.json"), loudness = await json("data/loudness.json");
+for (const name of [...Object.keys(measured), ...Object.keys(loudness)]) if (!genre.has(name)) throw new Error(`measured: no genre ${name}`);
+const FIELDS = ["definition", "origin", "tempo", "groove", "palette"];
+const coverage = Object.fromEntries(FIELDS.map((field) => {
+  const kinds = entries.map((e) => (e[field].some(([text, ids]: any) => ids.length && !/^no source/i.test(text)) ? "sourced" : e[field].some(([text]: any) => /no source/i.test(text)) ? "silent" : "template"));
+  return [field, ["sourced", "template", "silent"].map((kind) => kinds.filter((k) => k === kind).length)];
+}));
+const known = (name: string) => byName.get(name.toLowerCase());
+const links = entries.flatMap((e) => e.from.map((name: string) => [e, known(name)])), early = links.filter(([e, p]) => p && e.year && p.year > e.year);
+const quoted = [...entries.flatMap((e) => FIELDS.flatMap((f) => e[f])), ...Object.values<any>(deep.genres).flatMap((g) => Object.values<any>(g).flat())].filter((f: any) => typeof f.at(-1) === "string" && f.length > 2).length;
+const status = { coverage, early: early.length, dated: links.filter(([e, p]) => p?.year && e.year).length, outside: links.filter(([, p]) => !p).length, links: links.length, sources: Object.keys(sources).length };
+console.table(Object.fromEntries(Object.entries(coverage).map(([field, [sourced, template, silent]]) => [field, { sourced, template, silent }])));
+console.log(`${early.length} of ${status.dated} dated lineage links put the child before its parent. ${status.outside} of ${links.length} parents have no entry. ${quoted} facts hold their supporting words.`);
+
+const data = { measured, loudness, review, status, short, entries, clips, mock, soundNotes: await json("data/sound-notes.json"), techniques, sources, peaks: await json("data/peaks.json") };
 const parts: Record<string, string> = {
   "/*DATA*/": JSON.stringify(data).replaceAll("</", "<\\/"),
   "/*PLAYER*/": await text("build/player.js"),
+  "/*SCREENS*/": await text("build/screens.js"),
   "/*APP*/": await text("build/app.js"),
   "/*FONT*/": Buffer.from(await Bun.file("build/overpass.woff2").arrayBuffer()).toString("base64"),
 };
-const page = (await text("build/page.html")).replace(/\/\*(?:DATA|PLAYER|APP|FONT)\*\//g, (slot) => parts[slot]);
+const page = (await text("build/page.html")).replace(/\/\*(?:DATA|PLAYER|SCREENS|APP|FONT)\*\//g, (slot) => parts[slot]);
 await Bun.write("site/index.html", page);
 console.log(`site/index.html: ${page.length} characters`);

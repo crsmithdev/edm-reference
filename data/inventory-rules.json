@@ -858,7 +858,9 @@
   "Reductionism": "acoustic, band or composed style rather than electronic",
   "Scorecore": "listening, use or product label rather than a style",
   "Synth prog": "rock, metal or punk style",
-  "Trance dance": "technique, instrument, medium or band, not a genre"
+  "Trance dance": "technique, instrument, medium or band, not a genre",
+  "Jumptek": "only Every Noise and one genre guide name it, and no source that was opened treats it as a genre",
+  "Dark clubbing": "only Every Noise and one genre guide name it, and no source that was opened treats it as a genre"
  },
  "synonyms": {
   "Intelligent dance music": [
@@ -1086,6 +1088,9 @@
   ],
   "Trip hop": [
    "Trip rock"
+  ],
+  "Artcore": [
+   "Japanese artcore"
   ]
  },
  "include": [
@@ -1132,7 +1137,6 @@
   "j-ambient",
   "proto-techno",
   "latincore",
-  "jumptek",
   "ambeat",
   "psychokore",
   "funk 150 bpm",
@@ -1148,7 +1152,6 @@
   "beat italiano",
   "bossbeat",
   "covertrance",
-  "dark clubbing",
   "deep hardtechno",
   "deep neo-synthpop",
   "downtempo bass",

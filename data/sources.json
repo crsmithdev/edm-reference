@@ -12155,10 +12155,6 @@
   "title": "Melodigging: jtek",
   "url": "https://www.melodigging.com/genre/jtek"
  },
- "md060-jumptek": {
-  "title": "Melodigging: jumptek",
-  "url": "https://www.melodigging.com/genre/jumptek"
- },
  "md060-modern-hardtek": {
   "title": "Melodigging: modern-hardtek",
   "url": "https://www.melodigging.com/genre/modern-hardtek"
@@ -12198,18 +12194,6 @@
  "yt060--DJzP3EoOwM": {
   "title": "Ken Ishii - Extra (YouTube)",
   "url": "https://www.youtube.com/watch?v=-DJzP3EoOwM"
- },
- "yt060-ib14-tPaW8o": {
-  "title": "Pat B - 1998 (YouTube)",
-  "url": "https://www.youtube.com/watch?v=ib14-tPaW8o"
- },
- "yt060-wJvDECLOlXc": {
-  "title": "Lethal MG - Going Wilder (YouTube)",
-  "url": "https://www.youtube.com/watch?v=wJvDECLOlXc"
- },
- "yt060-Y6eO1sNiuCo": {
-  "title": "Trancescape - Producelast (YouTube)",
-  "url": "https://www.youtube.com/watch?v=Y6eO1sNiuCo"
  },
  "yt060-6G3psFpkloQ": {
   "title": "Matt Scratch - FDEG (YouTube)",
@@ -13234,10 +13218,6 @@
  "md-broadband": {
   "title": "Melodigging: Broadband noise",
   "url": "https://www.melodigging.com/genre/broadband-noise"
- },
- "md-darkclub": {
-  "title": "Melodigging: Dark clubbing",
-  "url": "https://www.melodigging.com/genre/dark-clubbing"
  },
  "golem-bc": {
   "title": "Bandcamp: Golem Dance Cult, Shamanic Faultlines",
@@ -15094,5 +15074,281 @@
  "yt-HHDeDXat52w": {
   "title": "Klubbheads: Turn Up The Bass (YouTube)",
   "url": "https://www.youtube.com/watch?v=HHDeDXat52w"
+ },
+ "x-raveform": {
+  "title": "Kim, Kim, Kim and Nam: Raveform, a dataset of structure annotations for EDM tracks in DJ mixes. TISMIR, 2026. CC BY 4.0",
+  "url": "https://transactions.ismir.net/articles/10.5334/tismir.288"
+ },
+ "x-gs-tempo": {
+  "title": "GiantSteps tempo dataset: Knees and others, ISMIR 2015, with the tempos of Schreiber and Müller, ISMIR 2018. CC BY-SA 4.0",
+  "url": "https://github.com/GiantSteps/giantsteps-tempo-dataset"
+ },
+ "x-gs-key": {
+  "title": "GiantSteps MTG key dataset. CC BY-SA 4.0",
+  "url": "https://github.com/GiantSteps/giantsteps-mtg-key-dataset"
+ },
+ "x-mixgraph": {
+  "title": "Mixgraph: loudness of 900 store previews, measured 2026-08-11",
+  "url": "https://www.mixgraph.io/tools/lufs-meter"
+ },
+ "s2-djmag-balearic": {
+  "title": "DJ Mag: In search of sunrise, a history of Balearic trance",
+  "url": "https://djmag.com/features/search-sunrise-history-balearic-trance"
+ },
+ "s2-edmid-speed": {
+  "title": "EDM Identity: Haus of Panda ignites the fire of speed house",
+  "url": "https://edmidentity.com/2023/09/03/haus-of-panda-speed-house-interview/"
+ },
+ "s2-freitag-hardtekk": {
+  "title": "der Freitag: Generation Oststolz (Schillah and Hardtekk)",
+  "url": "https://www.freitag.de/autoren/der-freitag/generation-oststolz-warum-rapper-schillah-die-gen-z-im-osten-elektrisiert"
+ },
+ "s2-wpnl-rawstyle": {
+  "title": "Wikipedia (Dutch): Rawstyle",
+  "url": "https://nl.wikipedia.org/wiki/Rawstyle"
+ },
+ "s2-wpnl-hardstyle": {
+  "title": "Wikipedia (Dutch): Hardstyle",
+  "url": "https://nl.wikipedia.org/wiki/Hardstyle"
+ },
+ "s2-microgenre-deeptechno": {
+  "title": "Micro Genre Music: What is deep techno?",
+  "url": "https://microgenremusic.com/articles/what-is-deep-techno/"
+ },
+ "s2-bandcamp-hifitechno": {
+  "title": "Bandcamp Daily: Seven artists at the cutting edge of hi-fi techno",
+  "url": "https://daily.bandcamp.com/lists/hi-fi-techno-list"
+ },
+ "s2-urbiks-exptechno": {
+  "title": "Urbiks, Vogt and Brech: Analysing experimental techno (EMS 2018)",
+  "url": "https://www.musik-for.uni-oldenburg.de/elektronischemusik/11EDM-EM/ExperimentalTechno/Urbiks2018-AnalysingExperimentalTechno.pdf"
+ },
+ "s2-wpde-vocalhouse": {
+  "title": "Wikipedia (German): Vocal House",
+  "url": "https://de.wikipedia.org/wiki/Vocal_House"
+ },
+ "s2-wpfr-vocalhouse": {
+  "title": "Wikipedia (French): Vocal house",
+  "url": "https://fr.wikipedia.org/wiki/Vocal_house"
+ },
+ "s2-splice-dnb": {
+  "title": "Splice: What is drum and bass music?",
+  "url": "https://splice.com/blog/?p=38712"
+ },
+ "s2-samplefocus-dnb": {
+  "title": "Sample Focus: Guide to DnB subgenres",
+  "url": "https://samplefocus.com/blog/ultimate-guide-to-dnb-subgenres.md"
+ },
+ "s2-wpfr-dubstep": {
+  "title": "Wikipedia (French): Dubstep",
+  "url": "https://fr.wikipedia.org/wiki/Dubstep"
+ },
+ "s2-musicbrainz-deathstep": {
+  "title": "MusicBrainz genre: deathstep",
+  "url": "https://musicbrainz.org/genre/bd728f00-d740-463c-a420-4f05917beb79"
+ },
+ "s2-recordingarts-deathstep": {
+  "title": "Recording Arts: Introduction of deathstep",
+  "url": "https://recordingarts.com/record/introduction-of-deathstep/"
+ },
+ "s2-newretrowave-chillsynth": {
+  "title": "NewRetroWave: Meet the latest synth micro genre, ChillSynth",
+  "url": "https://newretrowave.com/2020/11/12/meet-the-latest-synth-micro-genre-chillsynth/"
+ },
+ "s2-beatportal-darkdisco": {
+  "title": "Beatportal: A guide to dance music's devious new genre, dark disco",
+  "url": "https://www.beatportal.com/beatport-news/a-guide-to-dance-musics-devious-new-genre-dark-disco/"
+ },
+ "s2-wppt-batidao": {
+  "title": "Wikipedia (Portuguese): Batidão romântico",
+  "url": "https://pt.wikipedia.org/wiki/Batid%C3%A3o_rom%C3%A2ntico"
+ },
+ "s2-kondzilla-batidao": {
+  "title": "KondZilla: Batidão romântico é a nova maneira de falar de amor (archived)",
+  "url": "http://web.archive.org/web/20220707114602/https://kondzilla.com/m/batidao-romantico-e-a-nova-maneira-de-falar-de-amor/"
+ },
+ "s2-marquez-zizek": {
+  "title": "Márquez: Bailando con Zizek, the digital cumbia in Buenos Aires (América Latina Hoy 78, 2018)",
+  "url": "https://revistas.usal.es/index.php/1130-2887/article/download/alh20187887104/18755"
+ },
+ "s2-vice-cumbiaperu": {
+  "title": "VICE en Español: La cumbia digital peruana está viviendo su momento",
+  "url": "https://www.vice.com/es/article/cumbia-digital-peruana/"
+ },
+ "s2-eb-rominimal": {
+  "title": "Electronic Beats: A 10-track beginner's guide to Rominimal",
+  "url": "https://www.electronicbeats.net/guide-to-rominimal-underground-tech-house"
+ },
+ "s2-mixmag-cezar": {
+  "title": "Mixmag: Cezar on Romanian minimal",
+  "url": "https://mixmag.net/feature/cezar-dj-romania-minimal-techno-rominimal-untold-festival-interview"
+ },
+ "s2-gac-bucharest": {
+  "title": "Google Arts & Culture: Sunrise in Bucharest",
+  "url": "https://artsandculture.google.com/story/awUhhI-kfZOMZQ"
+ },
+ "s2-reidht-rominimal": {
+  "title": "Every Genre Project (Reid HT): Rominimal",
+  "url": "https://reidht.substack.com/p/every-genre-project-september-28"
+ },
+ "s2-loopmasters-psystyle": {
+  "title": "Loopmasters: Psystyle sample pack",
+  "url": "https://www.loopmasters.com/genres/58-Psy-Trance/products/7625-Psystyle"
+ },
+ "s2-billboard-buchiage": {
+  "title": "Billboard Japan: Center Guy presents Buchiage Trance",
+  "url": "https://www.billboard-japan.com/goods/detail/168243"
+ },
+ "s2-jawiki-gyaru": {
+  "title": "Japanese Wikipedia: Gyaru",
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%A3%E3%83%AB"
+ },
+ "s2-classictrance-electro": {
+  "title": "ClassicTrance.com: What is electro trance music?",
+  "url": "https://www.classictrance.com/what-is-electro-trance"
+ },
+ "s2-jawiki-artcore": {
+  "title": "Japanese Wikipedia: Artcore",
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%83%88%E3%82%B3%E3%82%A2"
+ },
+ "s2-roland-moodymann": {
+  "title": "Roland Articles: A history of Moodymann and KDJ Records",
+  "url": "https://articles.roland.com/cant-kick-this-feeling-a-history-of-moodymann-and-kdj-records/"
+ },
+ "s2-carnegie-house": {
+  "title": "Carnegie Hall Timeline of African American Music: House",
+  "url": "https://timeline.carnegiehall.org/genres/house"
+ },
+ "s2-bc-moodymann": {
+  "title": "Bandcamp Daily: A guide to Moodymann's sample-based house",
+  "url": "https://daily.bandcamp.com/lists/moodymann-list"
+ },
+ "s2-toolroom-gospel": {
+  "title": "Toolroom Records: The Gospel of House Music",
+  "url": "https://toolroomrecords.com/news/the-gospel-of-house/"
+ },
+ "s2-mb-jungle-dutch": {
+  "title": "MusicBrainz genre: jungle dutch",
+  "url": "https://musicbrainz.org/genre/02585ef0-2034-4905-aa47-9fb4ee090c89"
+ },
+ "s2-loopmasters-skullstep": {
+  "title": "Loopmasters: Skullstep, The Panacea & Limewax Vol. 2",
+  "url": "https://www.loopmasters.com/genres/87-Sound-Archives/products/3528-Skullstep-The-Panacea-Limewax-Vol-2"
+ },
+ "s2-frwiki-dub": {
+  "title": "French Wikipedia: Dub",
+  "url": "https://fr.wikipedia.org/wiki/Dub"
+ },
+ "s2-jfx-bandcamp": {
+  "title": "Jarring Effects: FX 100, A Hundred Effects (Bandcamp)",
+  "url": "https://jarringeffects.bandcamp.com/album/fx-100-a-hundred-effects"
+ },
+ "s2-bc-onu": {
+  "title": "Bandcamp Daily: On-U Sound label guide",
+  "url": "https://daily.bandcamp.com/label-profile/on-u-sound-records-guide"
+ },
+ "s2-insomniac-illenium": {
+  "title": "Insomniac: ILLENIUM, Nocturnal Wonderland 2018 mix",
+  "url": "https://www.insomniac.com/?p=81676"
+ },
+ "s2-apple-melodic-bass": {
+  "title": "Apple Music: Melodic Bass playlist",
+  "url": "https://music.apple.com/us/playlist/melodic-bass/pl.ae284909b4cd46528cf553d9437192e4"
+ },
+ "s2-loopmasters-french": {
+  "title": "Loopmasters: French Electro sample pack",
+  "url": "https://www.loopmasters.com/products/781"
+ },
+ "s2-voice-edbanger": {
+  "title": "Village Voice: As Ed Banger turns 10",
+  "url": "https://www.villagevoice.com/as-ed-banger-turns-10-has-electronic-music-left-the-label-behind/"
+ },
+ "s2-dazed-edbanger": {
+  "title": "Dazed: The French label that defined your 2007",
+  "url": "https://www.dazeddigital.com/music/article/32055/1/celebrating-the-french-label-that-defined-your-2007"
+ },
+ "s2-wp-justice": {
+  "title": "Wikipedia: Justice (band)",
+  "url": "https://en.wikipedia.org/wiki/Justice_(band)"
+ },
+ "s2-dmnw": {
+  "title": "Dance Music NW: Getting to Know a Genre: Ghetto Funk (2016)",
+  "url": "https://www.dancemusicnw.com/?p=61025"
+ },
+ "s2-stereofox": {
+  "title": "Stereofox: Electronic Funk, the top contemporary genres",
+  "url": "https://www.stereofox.com/articles/electronic-funk-top-contemporary-genres-in-the-age-of-funk-revival/"
+ },
+ "s2-dol": {
+  "title": "DOL (Pará): MC Dourado e DJ Méury juntos na mistura do tecnofunk (2017)",
+  "url": "https://dol.com.br/entretenimento/musica/noticia-434917-mc-dourado-e-dj-meury-juntos-na-mistura-do-tecnofunk.html"
+ },
+ "s2-oliberal": {
+  "title": "O Liberal: No Pará, funk ganha nova cara e se mistura com tecnobrega",
+  "url": "https://www.oliberal.com/cultura/no-para-funk-ganha-nova-cara-e-se-mistura-com-tecnobrega-gerando-diversao-entre-artistas-1.704127"
+ },
+ "s2-ubc": {
+  "title": "Revista UBC: Pelo País, rock doido",
+  "url": "https://65.revista.ubc.org.br/PeloPais-RockDoido"
+ },
+ "s2-diffr": {
+  "title": "Diffractions Collective: The Underworld of Funk Bruxaria, David Šír (2026)",
+  "url": "https://diffractionscollective.com/2026/01/08/the-underworld-of-funk-bruxaria-david-sir/"
+ },
+ "s2-tportal": {
+  "title": "tportal.hr: Jackin', novi trend s Otoka (2012)",
+  "url": "https://www.tportal.hr/vijesti/clanak/jackin-novi-trend-s-otoka-20121102"
+ },
+ "s2-g1": {
+  "title": "G1: Bruxaria e ritmado, funk varia de acordo com região da cidade de SP (2024)",
+  "url": "https://g1.globo.com/sp/sao-paulo/noticia/2024/05/23/bruxaria-e-ritmado-funk-varia-de-acordo-com-regiao-da-cidade-de-sp-entenda-as-diferencas.ghtml"
+ },
+ "s2-thatdrop": {
+  "title": "That Drop: 4 Hypnotic Psy-bass Artists You Must Know",
+  "url": "https://thatdrop.com/4-hypnotic-psy-bass-artists-you-must-know/"
+ },
+ "s2-bassgorilla": {
+  "title": "BassGorilla: Psy-Bass Composition in Ableton with Encanti (course page)",
+  "url": "https://bassgorilla.com/course/psy-bass-composition-in-ableton-with-encanti/"
+ },
+ "s2-volumo": {
+  "title": "Volumo: Leftfield releases (store genre page)",
+  "url": "https://volumo.com/releases/leftfield"
+ },
+ "s2-wknc": {
+  "title": "WKNC: A brief guide to the Y2K trance revival (2023)",
+  "url": "https://wknc.org/2023/09/01/a-brief-guide-to-the-y2k-trance-revival/"
+ },
+ "s2-aaedm": {
+  "title": "All About EDM: Nuphory and Luna Lenta, Leave The World Behind (2024)",
+  "url": "https://allaboutedm.com/?p=99699"
+ },
+ "s2-lantora": {
+  "title": "note.com: Lantora, explanation of a HyperTrance project (2024, Japanese)",
+  "url": "https://note.com/lantora/n/nd0b77ec40e04"
+ },
+ "s2-waste": {
+  "title": "Wasteland and Sky: Future to Fantasy, ruminations on synthwave (2018 blog)",
+  "url": "https://wastelandandsky.blogspot.com/2018/05/future-to-fantasy-ruminations-on.html"
+ },
+ "s2-electroz": {
+  "title": "Electrozombies: What Is Synthwave?, Preston Cram (2021)",
+  "url": "https://electrozombies.com/magazine/article/what-is-synthwave/"
+ },
+ "s2-notife": {
+  "title": "Notife AfterNews: ¿De qué se trata el fenómeno del Techengue? (2023)",
+  "url": "https://www.notife.com/de-que-se-trata-el-fenomeno-del-techengue"
+ },
+ "s2-qmusica": {
+  "title": "Quiero Música: DJ Taurus, el creador del Techengue (2026)",
+  "url": "https://www.qmusica.tv/Noticia/dj-taurus-el-creador-del-techengue-que-domina-la-escena-electr%C3%B3nica-argentina/7690"
+ },
+ "s2-infobae-cande": {
+  "title": "Infobae: la DJ argentina elegida por Bizarrap (2026)",
+  "url": "https://www.infobae.com/tendencias/2026/05/08/quien-es-la-dj-argentina-elegida-por-bizarrap-que-conquista-el-mundo/"
+ },
+ "wd-artcore-hardcore": {
+  "title": "Wikidata: artcore (hardcore techno)",
+  "url": "https://www.wikidata.org/wiki/Q113510667"
  }
 }

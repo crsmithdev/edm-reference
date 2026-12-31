@@ -14,7 +14,7 @@ well enough to make it.
 
 ## Product Purpose
 
-A reference of 760 electronic genres with full entries, 924 short entries, 215 playable patterns with 611 variations, and 57
+A reference of 757 electronic genres with full entries, 924 short entries, 215 playable patterns with 611 variations, and 57
 instruments. Success is a pattern or a sketch taken into a DAW, a sound understood well enough to rebuild, or a prompt.
 
 ## Positioning
@@ -32,6 +32,9 @@ A desktop browser beside a DAW, often in a short window (about 1280 by 613 CSS p
 - 568 local clips, Web Audio playback of patterns and sketches, MIDI download, one search over all things, light and dark
   modes.
 - The blend rule stays: one item from each in turn, repeats skipped, only the first tempo and key kept, 1,000 characters.
+- Two or three genres compare on one screen, and a map places the 757 full entries by year and tempo.
+- Section lengths, tempo, minor keys and loudness come from open datasets, for the styles that those cover.
+- The user can judge a clip or a prompt on the page and export the verdicts to `data/review.json`.
 - Every prompt shows if it is tested. Producer templates and unheard clips are labelled as such.
 - Words are defined in `GLOSSARY.md`.
 

@@ -110,7 +110,7 @@ export default [
     sum: "The bittersweet loop of Japanese pop. It passes home without stopping there.", words: "bittersweet anime chords, royal road progression, sparkling supersaws, emotional",
     facts: [["Wikipedia calls it a common progression in contemporary Japanese pop. In C major it is Fmaj7, G7, Em7, Am.", wp("Royal road progression")], ["It is often played with a seventh on the last chord too.", wp("Royal road progression")]],
     tip: "Follow it with ii7, V7, I to close a section.",
-    genres: "Kawaii future bass, J-core, Artcore, Japanese artcore, Future funk, Hyperpop, Denpa, J-euro, Future bass, Artcore drum and bass, Techno kayō, Bemani, Future core, Kawaii edm", like: [["circle-major", "seventh chords that do reach home"], ["language-lift", "another loop that avoids home"]] }),
+    genres: "Kawaii future bass, J-core, Artcore, Future funk, Hyperpop, Denpa, J-euro, Future bass, Artcore drum and bass, Techno kayō, Bemani, Future core, Kawaii edm", like: [["circle-major", "seventh chords that do reach home"], ["language-lift", "another loop that avoids home"]] }),
   progression({ id: "fifties", name: "I, vi, IV, V", kind: MAJOR, key: 0, mode: "major", roman: "I vi IV V", bpm: 140, groove: "four", voice: "square", rhythm: "x..x..x.x..x..x.",
     sum: "The doo-wop loop, sweet and simple. The fifth chord pushes back to the start.", words: "sweet bubblegum chord loop, innocent major key, bouncy synth chords",
     facts: [["It was common in the 1950s and early 1960s and is linked above all with doo-wop. It is also called the \"Stand by Me\" changes.", wp("'50s progression")]],

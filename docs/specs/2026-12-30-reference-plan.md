@@ -191,6 +191,18 @@ Added by the user at the review:
    tables and the parent style per genre; the verdict buttons and `data/review.json`; the 25 tempo conflicts and the
    Melodigging entries resolved (question 5).
 3. **Compare and map.** The two screens of the mock.
+
+   Milestones 2 and 3 were built in one pass:
+   - The 42 genres that rested on Melodigging alone were read against other sources, and 38 got a new definition. A field
+     with no second source keeps the old text and its label. Jumptek, Modern hardtek, Broadband noise and Dark clubbing
+     got nothing.
+   - With the user's approval, Jumptek and Dark clubbing left the reference, because only Every Noise and Melodigging name
+     them. Japanese artcore joined Artcore, because MusicBrainz and Wikidata link the two names. 757 entries remain.
+   - The facts were compared with 270 cited Melodigging pages by shared runs of words, and 61 close wordings were
+     rewritten. The longest runs that remain are names, dates and lists.
+   - `bun build/links.ts` checks the links and the quotes. It runs by hand, not on every build, because it loads other
+     people's servers.
+   - Not done from section 5: the ids of step 1 and the second reader of step 6.
 4. **Recipes with live values, and Concepts.** Dials on recipe lines, the filter curve, and the first concepts:
    about twelve, chosen from the struggles that the research ranks first (arrangement, kick and bass, loudness,
    swing, filters, delay, sidechain).

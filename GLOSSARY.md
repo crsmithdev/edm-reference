@@ -24,6 +24,15 @@ The kind of support of a statement. _Sourced_: a source that was opened says it.
 _Derived_: computed from this reference by a named rule, such as the year read from the origin text. _Template_: written
 for this reference. _Silent_: the opened sources do not say.
 
+**Measured style**:
+A style that a dataset has numbers for. A genre shows them when it is that style, or when its entry names the style as a parent.
+
+**Compare screen**:
+Two or three genres side by side: what they share is said once, and what differs is drawn on one scale.
+
+**Map**:
+Every full entry as a dot, by year and prompt tempo. A click draws the lineage of one genre.
+
 ## Techniques
 
 **Technique**:
@@ -67,3 +76,6 @@ A fully copyrighted track that defines a genre or technique. The page links to i
 
 **Tested prompt**:
 A prompt with at least one generated take that was compared with the genre. Every other prompt is untested.
+
+**Verdict**:
+The user's judgment, by ear, that a clip or a prompt fits its genre or does not. The page exports verdicts as `data/review.json`.

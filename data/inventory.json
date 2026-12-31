@@ -735,7 +735,9 @@
   },
   {
    "name": "Artcore",
-   "synonyms": [],
+   "synonyms": [
+    "Japanese artcore"
+   ],
    "sources": [
     "musicbrainz",
     "wikidata"
@@ -2436,17 +2438,6 @@
    "status": "full",
    "wheel": null,
    "inPrompts": 14
-  },
-  {
-   "name": "Dark clubbing",
-   "synonyms": [],
-   "sources": [
-    "everynoise"
-   ],
-   "variants": [],
-   "status": "thin",
-   "wheel": null,
-   "inPrompts": 0
   },
   {
    "name": "Dark disco",
@@ -7226,17 +7217,6 @@
    "inPrompts": 0
   },
   {
-   "name": "Japanese artcore",
-   "synonyms": [],
-   "sources": [
-    "wikidata"
-   ],
-   "variants": [],
-   "status": "thin",
-   "wheel": null,
-   "inPrompts": 0
-  },
-  {
    "name": "Japanoise",
    "synonyms": [],
    "sources": [
@@ -7383,17 +7363,6 @@
    ],
    "variants": [],
    "status": "full",
-   "wheel": null,
-   "inPrompts": 0
-  },
-  {
-   "name": "Jumptek",
-   "synonyms": [],
-   "sources": [
-    "everynoise"
-   ],
-   "variants": [],
-   "status": "thin",
    "wheel": null,
    "inPrompts": 0
   },
@@ -13487,6 +13456,8 @@
   "Reductionism": "acoustic, band or composed style rather than electronic",
   "Scorecore": "listening, use or product label rather than a style",
   "Synth prog": "rock, metal or punk style",
-  "Trance dance": "technique, instrument, medium or band, not a genre"
+  "Trance dance": "technique, instrument, medium or band, not a genre",
+  "Jumptek": "only Every Noise and one genre guide name it, and no source that was opened treats it as a genre",
+  "Dark clubbing": "only Every Noise and one genre guide name it, and no source that was opened treats it as a genre"
  }
 }

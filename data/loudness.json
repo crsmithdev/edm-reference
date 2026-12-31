@@ -1,0 +1,17 @@
+{
+ "Dubstep": [-6.0, -6.5, -4.0, 29, "Dubstep"],
+ "Drum and bass": [-6.5, -7.9, -5.2, 55, "Drum & Bass"],
+ "Hard techno": [-7.3, -8.2, -6.2, 20, "Hard Techno"],
+ "Trance": [-7.5, -8.1, -6.7, 42, "Trance (Main Floor)"],
+ "Psychedelic trance": [-7.9, -8.6, -7.2, 26, "Psy-Trance"],
+ "Techno": [-8.6, -9.9, -7.6, 75, "Techno (Peak Time / Driving)"],
+ "Peak time techno": [-8.6, -9.9, -7.6, 75, "Techno (Peak Time / Driving)"],
+ "Tech house": [-8.9, -10.0, -7.9, 52, "Tech House"],
+ "House": [-9.2, -10.4, -8.3, 33, "House"],
+ "Indie dance": [-9.9, -10.8, -8.5, 40, "Indie Dance"],
+ "Progressive house": [-10.1, -10.5, -9.2, 45, "Progressive House"],
+ "Organic house": [-10.1, -10.9, -9.4, 24, "Organic House"],
+ "Deep house": [-10.3, -10.9, -9.3, 41, "Deep House"],
+ "Melodic house": [-10.5, -11.5, -9.2, 39, "Melodic House & Techno"],
+ "Melodic techno": [-10.5, -11.5, -9.2, 39, "Melodic House & Techno"]
+}
