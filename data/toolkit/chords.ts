@@ -25,7 +25,7 @@ function progression(s: Spec) {
   return {
     id: s.id, tab: "chords", kind: s.kind, name: s.name, summary: s.sum, words: s.words, bpm: s.bpm, bars: c.bars, harmony: c.harmony,
     facts: [...s.facts, own("The voicing, bass and drums here are a template written for this reference.")],
-    recipe: [["Tempo", `${s.bpm} BPM.`], ["Voicing", "Move each voice to the nearest note of the next chord. The page plays that inversion."], ["Try", s.tip]],
+    recipe: [["Tempo", "{bpm} BPM."], ["Voicing", "Move each voice to the nearest note of the next chord. The page plays that inversion."], ["Try", s.tip]],
     heard: s.heard ?? [], genres: s.genres.split(", "), like: s.like,
     voices: { chord: VOICE[s.voice], bass: VOICE[s.low ?? "round"], kick: {}, clap: {}, snare: {}, hat: s.groove === "soft" ? { sound: "shaker" } : {}, ohat: {} },
     parts: { chord: c.chord, bass: s.bass ?? c.bass, ...GROOVE[s.groove](c.bars) }, tested: false,

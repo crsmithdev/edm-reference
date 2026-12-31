@@ -1,0 +1,6470 @@
+{
+ "Acid house": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "wp-acid-house"
+  ]
+ },
+ "Jungle": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-jungle"
+  ],
+  "words": "Early 1990s, United Kingdom"
+ },
+ "Trance": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Frankfurt, Germany"
+  ],
+  "cite": [
+   "wp-trance"
+  ],
+  "words": "techno and EBM scene in Frankfurt, Germany, in the late 1980s"
+ },
+ "House": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "wp-house"
+  ],
+  "words": "Early 1980s, Chicago, Illinois, U.S."
+ },
+ "Deep house": {
+  "from": 1985,
+  "to": 1985,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "wp-deep-house"
+  ],
+  "words": "1985, Chicago, United States"
+ },
+ "Tech house": {
+  "from": 1994,
+  "to": 1999,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-tech-house"
+  ],
+  "words": "In the mid to late 1990s, a tech house scene developed in England"
+ },
+ "Progressive house": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-progressive-house"
+  ],
+  "words": "Early 1990s, United Kingdom"
+ },
+ "Afro house": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "South Africa"
+  ],
+  "cite": [
+   "wp-afro-house"
+  ],
+  "words": "The genre emerged in the 1990s"
+ },
+ "Amapiano": {
+  "from": 2014,
+  "to": 2016,
+  "where": [
+   "South Africa"
+  ],
+  "cite": [
+   "wp-amapiano"
+  ],
+  "words": "Mid 2010s (disputed in Gauteng)"
+ },
+ "Techno": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "Detroit, United States"
+  ],
+  "cite": [
+   "wp-techno"
+  ],
+  "words": "Mid-1980s, Detroit, Michigan, U.S."
+ },
+ "Minimal techno": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Detroit, United States",
+   "Osaka, Japan"
+  ],
+  "cite": [
+   "wp-minimal-techno"
+  ],
+  "words": "Early 1990s, Detroit (US) and Osaka (Japan)"
+ },
+ "Dub techno": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Berlin, Germany",
+   "Osaka, Japan"
+  ],
+  "cite": [
+   "wp-dub-techno"
+  ],
+  "words": "Early 1990s; possibly Berlin (Germany) and Osaka (Japan)"
+ },
+ "Hard techno": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Germany",
+   "Belgium"
+  ],
+  "cite": [
+   "edmprod-hard-techno",
+   "fpms-hard-techno"
+  ]
+ },
+ "Drum and bass": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-dnb"
+  ],
+  "words": "Early 1990s, United Kingdom"
+ },
+ "Liquid funk": {
+  "from": 1999,
+  "to": 1999,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-liquid"
+  ],
+  "words": "1999, United Kingdom"
+ },
+ "Breakbeat hardcore": {
+  "from": 1987,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-bbhc"
+  ],
+  "words": "Late 1980s – early 1990s, United Kingdom"
+ },
+ "Dubstep": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-dubstep"
+  ]
+ },
+ "UK garage": {
+  "from": 1990,
+  "to": 1995,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-ukg"
+  ],
+  "words": "Early to mid-1990s, London, England"
+ },
+ "Footwork": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "wp-footwork"
+  ],
+  "words": "Late 1990s – early 2000s, Chicago, United States"
+ },
+ "Jersey club": {
+  "from": 1997,
+  "to": 2003,
+  "where": [
+   "Newark, United States"
+  ],
+  "cite": [
+   "wp-jersey"
+  ],
+  "words": "Late 1990s–Early 2000s, Newark, New Jersey, United States"
+ },
+ "Future bass": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Australia",
+   "United Kingdom",
+   "United States"
+  ],
+  "cite": [
+   "wp-futurebass"
+  ],
+  "words": "Early 2010s, Australia, United Kingdom, United States"
+ },
+ "Trap (EDM)": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-edmtrap"
+  ]
+ },
+ "Gqom": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Durban, South Africa"
+  ],
+  "cite": [
+   "wp-gqom"
+  ],
+  "words": "Early 2010s, Durban, KwaZulu-Natal, South Africa"
+ },
+ "Psychedelic trance": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Goa, India"
+  ],
+  "cite": [
+   "wp-psytrance"
+  ],
+  "words": "Late 1990s, Goa (India) and Europe"
+ },
+ "Uplifting trance": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Netherlands",
+   "Germany",
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-uplifting"
+  ],
+  "words": "1990s, Netherlands, Germany, UK"
+ },
+ "Hardstyle": {
+  "from": 1997,
+  "to": 2003,
+  "where": [
+   "Netherlands",
+   "Italy",
+   "Belgium"
+  ],
+  "cite": [
+   "wp-hardstyle"
+  ],
+  "words": "Late 1990s–early 2000s, Netherlands, Italy, Belgium"
+ },
+ "Gabber": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Rotterdam, Netherlands"
+  ],
+  "cite": [
+   "wp-gabber"
+  ],
+  "words": "Early 1990s, Netherlands (Rotterdam)"
+ },
+ "Happy hardcore": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United Kingdom",
+   "Belgium",
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-happy-hardcore"
+  ],
+  "words": "Early 1990s, UK, Belgium, Netherlands, Germany"
+ },
+ "Electro": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "Tokyo, Japan",
+   "New York City, United States",
+   "Detroit, United States"
+  ],
+  "cite": [
+   "wp-electro"
+  ],
+  "words": "Early 1980s, Japan (Tokyo), U.S. (New York City, Detroit)"
+ },
+ "Italo disco": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "Italy"
+  ],
+  "cite": [
+   "wp-italo"
+  ],
+  "words": "originated in Italy in the early 1980s"
+ },
+ "Synthwave": {
+  "from": 2004,
+  "to": 2009,
+  "where": [
+   "France"
+  ],
+  "cite": [
+   "wp-synthwave"
+  ],
+  "words": "Mid-to late 2000s; France, Western Europe"
+ },
+ "Ambient": {
+  "from": 1960,
+  "to": 1969,
+  "where": [
+   "Japan",
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-ambient"
+  ],
+  "words": "1960s–70s, Japan and United Kingdom"
+ },
+ "Intelligent dance music (IDM)": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-idm"
+  ],
+  "words": "Early 1990s, United Kingdom"
+ },
+ "Brazilian phonk": {
+  "from": 2023,
+  "to": 2023,
+  "where": [],
+  "cite": [
+   "wp-funk-carioca"
+  ]
+ },
+ "Drift phonk": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "Russia"
+  ],
+  "cite": [
+   "wp-phonk"
+  ]
+ },
+ "Funk carioca": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "Rio de Janeiro, Brazil"
+  ],
+  "cite": [
+   "wp-funk-carioca"
+  ],
+  "words": "Mid-1980s, Rio de Janeiro, Brazil"
+ },
+ "Funk ostentação": {
+  "from": 2008,
+  "to": 2008,
+  "where": [
+   "São Paulo, Brazil"
+  ],
+  "cite": [
+   "wp-funk-ostentacao"
+  ],
+  "words": "Brazilian music style created in São Paulo in 2008"
+ },
+ "Mandelão": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "São Paulo, Brazil"
+  ],
+  "cite": [
+   "wp-funk-carioca"
+  ]
+ },
+ "Coupé-décalé": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Côte d'Ivoire",
+   "Paris, France"
+  ],
+  "cite": [
+   "wp-coupe-decale"
+  ],
+  "words": "developed among the Ivorian diaspora in Paris"
+ },
+ "Kuduro": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Luanda, Angola"
+  ],
+  "cite": [
+   "wp-kuduro"
+  ],
+  "words": "Kuduro was developed in Luanda, Angola, in the late 1980s"
+ },
+ "Kwaito": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Soweto, South Africa"
+  ],
+  "cite": [
+   "wp-kwaito"
+  ],
+  "words": "emerged in Soweto, Johannesburg, South Africa, between the late 1980s"
+ },
+ "Dark psytrance": {
+  "where": [
+   "Germany",
+   "Russia"
+  ],
+  "cite": [
+   "wp-psytrance"
+  ]
+ },
+ "Goa trance": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Goa, India"
+  ],
+  "cite": [
+   "wp-goa-trance"
+  ],
+  "words": "Early 1990s, Goa, India"
+ },
+ "Nitzhonot": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "Israel"
+  ],
+  "cite": [
+   "wp-nitzhonot"
+  ],
+  "words": "Mid-1990s, Israel"
+ },
+ "Psydub": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-psydub"
+  ],
+  "words": "Early 1990s, London, United Kingdom"
+ },
+ "Suomisaundi": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "Finland"
+  ],
+  "cite": [
+   "wp-suomisaundi"
+  ],
+  "words": "originated in Finland around the mid-1990s"
+ },
+ "Acid trance": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "wp-acid-trance"
+  ],
+  "words": "genre of trance music that emerged in the late 1980s"
+ },
+ "Balearic trance": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Spain"
+  ],
+  "cite": [
+   "wp-balearic-trance"
+  ],
+  "words": "1990s, Balearic Islands, Spain"
+ },
+ "Dream trance": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Italy"
+  ],
+  "cite": [
+   "wp-dream-trance"
+  ],
+  "words": "Early 1990s, Italy"
+ },
+ "Hard trance": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Belgium",
+   "Germany",
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-hard-trance"
+  ],
+  "words": "originated in Belgium, Germany and the Netherlands in the early 1990s"
+ },
+ "Tech trance": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "wp-tech-trance"
+  ],
+  "words": "Late 1990s, Europe"
+ },
+ "Breakcore": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "Australia",
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-breakcore"
+  ],
+  "words": "Mid-1990s, Australia, Europe, UK"
+ },
+ "Darkcore": {
+  "from": 1992,
+  "to": 1992,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-darkcore"
+  ],
+  "words": "UK rave scene, that emerged from late 1992"
+ },
+ "Digital hardcore": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-digital-hardcore"
+  ],
+  "words": "Early 1990s, Germany"
+ },
+ "Frenchcore": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "France",
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-frenchcore"
+  ],
+  "words": "Mid-1990s, France, the Netherlands"
+ },
+ "Hardcore": {
+  "from": 1987,
+  "to": 1993,
+  "where": [
+   "Netherlands",
+   "Belgium",
+   "Germany"
+  ],
+  "cite": [
+   "wp-hardcore-edm"
+  ],
+  "words": "Late 1980s – early 1990s, Netherlands (Rotterdam), Belgium"
+ },
+ "Industrial hardcore": {
+  "from": 1993,
+  "to": 1993,
+  "where": [
+   "France"
+  ],
+  "cite": [
+   "nlwp-industrial-hardcore"
+  ]
+ },
+ "J-core": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "wp-j-core"
+  ],
+  "words": "J-core's emergence dates back to the late 1990s"
+ },
+ "Speed garage": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-speedgarage"
+  ],
+  "words": "It emerged in London in the mid-1990s"
+ },
+ "Speedcore": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Netherlands",
+   "Belgium",
+   "Germany"
+  ],
+  "cite": [
+   "wp-speedcore"
+  ],
+  "words": "Early 1990s, Benelux, Germany"
+ },
+ "Hard house": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-hard-house"
+  ]
+ },
+ "Jump-up": {
+  "from": 1994,
+  "to": 1996,
+  "where": [],
+  "cite": [
+   "wp-dnb"
+  ]
+ },
+ "Jumpstyle": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Belgium",
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-jumpstyle"
+  ],
+  "words": "late 1990s, particularly in Belgium and the Netherlands"
+ },
+ "Acid techno": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "United Kingdom",
+   "United States"
+  ],
+  "cite": [
+   "wp-acid-techno"
+  ],
+  "words": "Late 1980s, UK and US"
+ },
+ "Ambient techno": {
+  "from": 1987,
+  "to": 1993,
+  "where": [
+   "United Kingdom",
+   "United States"
+  ],
+  "cite": [
+   "wp-ambient-techno"
+  ],
+  "words": "Late 1980s — early 1990s, UK and US"
+ },
+ "Bleep techno": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-bleep-techno"
+  ],
+  "words": "developed in the late 1980s in Northern England, particularly Yorkshire"
+ },
+ "Detroit techno": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "Detroit, United States"
+  ],
+  "cite": [
+   "wp-detroit-techno"
+  ],
+  "words": "Mid-1980s, Detroit, Michigan, United States"
+ },
+ "Industrial techno": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "United Kingdom",
+   "United States",
+   "Japan"
+  ],
+  "cite": [
+   "wp-industrial-techno"
+  ],
+  "words": "Late 1980s to early 1990s"
+ },
+ "Melodic techno": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-melodic-techno"
+  ],
+  "words": "Late 2000s and early 2010s, Europe (primarily in Germany)"
+ },
+ "Ambient house": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "United Kingdom",
+   "Japan"
+  ],
+  "cite": [
+   "wp-ambient-house"
+  ],
+  "words": "Late 1980s, United Kingdom and Japan"
+ },
+ "Bass house": {
+  "from": 2010,
+  "to": 2016,
+  "where": [],
+  "cite": [
+   "wp-house-styles"
+  ]
+ },
+ "Big room house": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "Sweden",
+   "Norway",
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-bigroom"
+  ],
+  "words": "Late 2000s (decade), Europe, particularly in Sweden, Norway"
+ },
+ "Chicago house": {
+  "from": 1983,
+  "to": 1983,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "wp-chicago-house"
+  ],
+  "words": "1983, Chicago, U.S."
+ },
+ "Diva house": {
+  "from": 1990,
+  "to": 1993,
+  "where": [],
+  "cite": [
+   "wp-diva-house"
+  ],
+  "words": "subgenre of house music that emerged in the early 1990s"
+ },
+ "Dutch house": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-electro-house"
+  ]
+ },
+ "Electro house": {
+  "from": 1994,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-electro-house"
+  ],
+  "words": "Mid-Late 1990s"
+ },
+ "French house": {
+  "from": 1990,
+  "to": 1996,
+  "where": [
+   "France"
+  ],
+  "cite": [
+   "wp-french-house"
+  ],
+  "words": "Early- to mid-1990s, France"
+ },
+ "Funky house": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-funky-house"
+  ],
+  "words": "Late 1980s, United States"
+ },
+ "Future house": {
+  "from": 2013,
+  "to": 2013,
+  "where": [
+   "France",
+   "Netherlands",
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-future-house"
+  ],
+  "words": "Early 2010s (c. 2013), Western Europe (primarily France, the Netherlands"
+ },
+ "Garage house": {
+  "from": 1985,
+  "to": 1985,
+  "where": [
+   "New York City, United States",
+   "Newark, United States"
+  ],
+  "cite": [
+   "wp-garage-house"
+  ],
+  "words": "1985, New York City and Newark, New Jersey"
+ },
+ "Ghetto house": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "wp-ghetto-house"
+  ],
+  "words": "Late 1980s, Chicago, Illinois, United States"
+ },
+ "Hip house": {
+  "from": 1984,
+  "to": 1989,
+  "where": [
+   "London, United Kingdom",
+   "Chicago, United States"
+  ],
+  "cite": [
+   "wp-hip-house"
+  ],
+  "words": "Mid-to-late 1980s, London, UK, and Chicago, U.S."
+ },
+ "Italo house": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Italy"
+  ],
+  "cite": [
+   "wp-italo-house"
+  ],
+  "words": "Late 1980s, Italy, UK and US"
+ },
+ "Latin house": {
+  "from": 1984,
+  "to": 1989,
+  "where": [
+   "New York City, United States",
+   "Chicago, United States"
+  ],
+  "cite": [
+   "wp-latin-house"
+  ],
+  "words": "Mid-to-late 1980s, New York City, Chicago, US"
+ },
+ "Microhouse": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "wp-microhouse"
+  ],
+  "words": "Late 1990s, Europe"
+ },
+ "Outsider house": {
+  "from": 2010,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "wp-outsider-house"
+  ],
+  "words": "Early 2010s"
+ },
+ "Slap house": {
+  "from": 2017,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "wp-styles-house"
+  ]
+ },
+ "Tribal house": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-tribal-house"
+  ],
+  "words": "Late 1980s, United States"
+ },
+ "Tropical house": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "wp-tropical-house"
+  ],
+  "words": "2010s, Northwestern Europe"
+ },
+ "Vinahouse": {
+  "where": [
+   "Vietnam"
+  ],
+  "cite": [
+   "wp-vinahouse",
+   "pioneer-sea-scenes"
+  ]
+ },
+ "Witch house": {
+  "from": 2006,
+  "to": 2007,
+  "where": [
+   "New Orleans, United States",
+   "New York City, United States"
+  ],
+  "cite": [
+   "wp-witch-house"
+  ],
+  "words": "c. 2006–2007, New Orleans and New York City"
+ },
+ "2-step garage": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "London, England"
+  ],
+  "cite": [
+   "wp-2step"
+  ],
+  "words": "Mid-1990s, London, England"
+ },
+ "Brostep": {
+  "from": 2007,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "wp-dubstep"
+  ]
+ },
+ "Darkstep": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Europe",
+   "United States"
+  ],
+  "cite": [
+   "melodigging-darkstep",
+   "soundbridge-darkstep"
+  ]
+ },
+ "Neurofunk": {
+  "from": 1994,
+  "to": 1999,
+  "where": [
+   "England"
+  ],
+  "cite": [
+   "wp-neurofunk"
+  ],
+  "words": "emerged from England in the mid-to-late 1990s"
+ },
+ "Ragga jungle": {
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-jungle",
+   "beatportal-dnb-history"
+  ]
+ },
+ "Techstep": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-techstep"
+  ],
+  "words": "Mid-1990s, Great Britain"
+ },
+ "Breakbeat": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "United States",
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-breakbeat"
+  ],
+  "words": "Late 1980s, US and UK (electronic genre)"
+ },
+ "Florida breaks": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Orlando, United States"
+  ],
+  "cite": [
+   "wp-florida-breaks"
+  ],
+  "words": "during the late '80s at the Beacham Theatre in Orlando"
+ },
+ "Nu skool breaks": {
+  "from": 1998,
+  "to": 2002,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-nu-skool-breaks"
+  ],
+  "words": "originating during the period between 1998 and 2002"
+ },
+ "Sambass": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "wp-sambass"
+  ]
+ },
+ "Chill-out": {
+  "from": 1989,
+  "to": 1989,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-chill-out"
+  ],
+  "words": "at the Heaven nightclub in London in 1989"
+ },
+ "Chillwave": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-chillwave"
+  ],
+  "words": "Late 2000s, United States"
+ },
+ "Dark ambient": {
+  "from": 1984,
+  "to": 1986,
+  "where": [],
+  "cite": [
+   "wp-dark-ambient"
+  ],
+  "words": "Mid-1980s, Europe"
+ },
+ "Downtempo": {
+  "from": 1984,
+  "to": 1989,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-downtempo"
+  ],
+  "words": "Mid-to-late 1980s, United Kingdom"
+ },
+ "Drone": {
+  "from": 1960,
+  "to": 1969,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-drone"
+  ],
+  "words": "1960s, United States"
+ },
+ "New-age": {
+  "from": 1960,
+  "to": 1969,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-new-age"
+  ],
+  "words": "1960s and early 1970s, Europe and United States"
+ },
+ "Spacesynth": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "wp-italo-disco",
+   "wp-laserdance"
+  ]
+ },
+ "Dark wave": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "United Kingdom",
+   "West Germany",
+   "France"
+  ],
+  "cite": [
+   "wp-dark-wave"
+  ],
+  "words": "Late 1970s – early 1980s, Europe"
+ },
+ "Electro-industrial": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "Belgium",
+   "Canada",
+   "United States"
+  ],
+  "cite": [
+   "wp-electro-industrial"
+  ],
+  "words": "Early 1980s; Belgium, Canada, United States, France, and Germany"
+ },
+ "Electronic body music (EBM)": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "Germany",
+   "Belgium",
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-ebm"
+  ],
+  "words": "Early 1980s, Western Europe (West Germany, Belgium, Netherlands)"
+ },
+ "Industrial": {
+  "from": 1970,
+  "to": 1976,
+  "where": [
+   "United States",
+   "United Kingdom",
+   "Germany"
+  ],
+  "cite": [
+   "wp-industrial"
+  ],
+  "words": "Early-to-mid-1970s, United States, United Kingdom, and Germany"
+ },
+ "Industrial rock": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "United States",
+   "United Kingdom",
+   "Germany"
+  ],
+  "cite": [
+   "wp-indrock"
+  ],
+  "words": "Late 1970s to early 1980s; United States, United Kingdom, Germany"
+ },
+ "Noise": {
+  "from": 1910,
+  "to": 1919,
+  "where": [
+   "Italy"
+  ],
+  "cite": [
+   "wp-noise"
+  ],
+  "words": "originated as an avant-garde music style in the 1910s"
+ },
+ "Bitpop": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "United States",
+   "Australia",
+   "Japan"
+  ],
+  "cite": [
+   "wp-bitpop"
+  ],
+  "words": "United States, Australia, Japan, and Europe"
+ },
+ "Disco": {
+  "from": 1967,
+  "to": 1973,
+  "where": [
+   "Philadelphia, United States",
+   "Baltimore, United States",
+   "New York City, United States"
+  ],
+  "cite": [
+   "wp-disco"
+  ],
+  "words": "Late 1960s – early 1970s, Philadelphia, Baltimore, and New York City"
+ },
+ "Dungeon synth": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Norway"
+  ],
+  "cite": [
+   "wp-dungeon"
+  ],
+  "words": "Early 1990s, Norway"
+ },
+ "Electropop": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "United Kingdom",
+   "Japan"
+  ],
+  "cite": [
+   "wp-electropop"
+  ],
+  "words": "Early 1980s"
+ },
+ "Futurepop": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "wp-futurepop"
+  ],
+  "words": "it began to emerge in the late 1990s"
+ },
+ "Hyperpop": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-hyperpop"
+  ],
+  "words": "Early 2010s, United Kingdom"
+ },
+ "Bassline": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Sheffield, United Kingdom"
+  ],
+  "cite": [
+   "wp-bassline"
+  ],
+  "words": "Early 2000s, Sheffield, UK"
+ },
+ "Brazilian bass": {
+  "from": 2014,
+  "to": 2016,
+  "where": [
+   "Brasília, Brazil"
+  ],
+  "cite": [
+   "wp-music-brazil"
+  ]
+ },
+ "Drill and bass": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-drill-n-bass"
+  ],
+  "words": "Mid-1990s, United Kingdom"
+ },
+ "Dub": {
+  "from": 1967,
+  "to": 1969,
+  "where": [
+   "Jamaica"
+  ],
+  "cite": [
+   "wp-dub-music"
+  ],
+  "words": "Late 1960s, Jamaica"
+ },
+ "Future garage": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-future-garage"
+  ],
+  "words": "Mid-2000s in the United Kingdom"
+ },
+ "Grime": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-grime"
+  ],
+  "words": "emerged in London in the early 2000s"
+ },
+ "Hardbass": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Saint Petersburg, Russia"
+  ],
+  "cite": [
+   "wp-hardbass"
+  ],
+  "words": "originated in Saint Petersburg, Russia during the late 1990s"
+ },
+ "Miami bass": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "Miami, United States"
+  ],
+  "cite": [
+   "wp-miami-bass"
+  ],
+  "words": "Mid-1980s, Miami, Florida"
+ },
+ "Riddim": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Croydon, United Kingdom"
+  ],
+  "cite": [
+   "wp-riddim"
+  ],
+  "words": "United Kingdom, specifically Croydon, in the early 2010s"
+ },
+ "Minimal wave": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "Europe",
+   "United States"
+  ],
+  "cite": [
+   "wp-minimal-wave"
+  ]
+ },
+ "Nu-disco": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-nu-disco"
+  ],
+  "words": "Mid-1990s, United Kingdom"
+ },
+ "Sovietwave": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Russia",
+   "Belarus",
+   "Ukraine"
+  ],
+  "cite": [
+   "wp-sovietwave"
+  ],
+  "words": "Early 2010s, post-Soviet states (particularly Russia, Belarus and Ukraine)"
+ },
+ "Synth-pop": {
+  "from": 1977,
+  "to": 1980,
+  "where": [
+   "Germany",
+   "Japan",
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-synth-pop"
+  ],
+  "words": "1977–1980 in Germany, Japan, and the United Kingdom"
+ },
+ "Vaporwave": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-vaporwave"
+  ],
+  "words": "Early 2010s, Internet"
+ },
+ "Wave": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-wave-music"
+  ],
+  "words": "emerged in the early 2010s in online communities"
+ },
+ "Electro swing": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-electro-swing"
+  ],
+  "words": "Early 1990s, Europe and the United States"
+ },
+ "Electroacoustic": {
+  "from": 1944,
+  "to": 1955,
+  "where": [
+   "Paris, France",
+   "Cologne, Germany"
+  ],
+  "cite": [
+   "wp-electroacoustic"
+  ]
+ },
+ "Electroclash": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Munich, Germany",
+   "New York, United States",
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-electroclash"
+  ],
+  "words": "Late 1990s, Netherlands, France, Austria, Germany"
+ },
+ "Electronic rock": {
+  "from": 1967,
+  "to": 1969,
+  "where": [],
+  "cite": [
+   "wp-electronic-rock"
+  ],
+  "words": "originates from the late 1960s when rock bands began incorporating"
+ },
+ "Experimental electronic": {
+  "from": 1945,
+  "to": 1955,
+  "where": [
+   "Europe",
+   "North America"
+  ],
+  "cite": [
+   "wp-experimental-music"
+  ]
+ },
+ "Glitch": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Germany",
+   "Japan",
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-glitch"
+  ],
+  "words": "1990s, United Kingdom, Germany, Japan"
+ },
+ "Glitch hop": {
+  "from": 1997,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-glitch"
+  ]
+ },
+ "Aggrotech": {
+  "from": 1994,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-electro-industrial"
+  ]
+ },
+ "Algorave": {
+  "from": 2011,
+  "to": 2011,
+  "where": [
+   "London, England"
+  ],
+  "cite": [
+   "wp-algorave"
+  ],
+  "words": "coined the word \"algorave\" in 2011"
+ },
+ "Balearic beat": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Ibiza, Spain"
+  ],
+  "cite": [
+   "wp-balearic-beat"
+  ],
+  "words": "Late 1980s, Ibiza (Spain)"
+ },
+ "Baltimore club": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Baltimore, United States"
+  ],
+  "cite": [
+   "wp-baltimore-club"
+  ],
+  "words": "created in Baltimore in the early 1990s"
+ },
+ "Big beat": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "London, England"
+  ],
+  "cite": [
+   "wp-big-beat"
+  ],
+  "words": "Early 1990s, London, England"
+ },
+ "Broken beat": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-broken-beat"
+  ],
+  "words": "Late 1990s, London, UK"
+ },
+ "Budots": {
+  "from": 2008,
+  "to": 2008,
+  "where": [
+   "Davao City, Philippines"
+  ],
+  "cite": [
+   "wp-budots"
+  ],
+  "words": "2008, Davao City, Philippines"
+ },
+ "Chiptune": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "wp-chiptune"
+  ],
+  "words": "Late 1970s to early 1980s, Japan"
+ },
+ "Deconstructed club": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "New York, United States"
+  ],
+  "cite": [
+   "wp-deconstructed-club"
+  ],
+  "words": "Late 2000s, New York, United States"
+ },
+ "Eurobeat": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-eurobeat"
+  ],
+  "words": "Mid 1980s, United Kingdom"
+ },
+ "Eurodance": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-eurodance"
+  ],
+  "words": "originated in the late 1980s in central Europe, especially in Germany"
+ },
+ "Folktronica": {
+  "from": 1990,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-folktronica"
+  ],
+  "words": "1990s–2000s"
+ },
+ "Freestyle": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "New York City, United States",
+   "Miami, United States"
+  ],
+  "cite": [
+   "wp-freestyle"
+  ],
+  "words": "Early 1980s, United States: New York City and Miami"
+ },
+ "Funkot": {
+  "from": 1990,
+  "to": 1990,
+  "where": [
+   "Indonesia"
+  ],
+  "cite": [
+   "wp-funkot"
+  ],
+  "words": "Funkot was born in 1990 by a music group from Indonesia"
+ },
+ "Future funk": {
+  "from": 2012,
+  "to": 2013,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-future-funk"
+  ],
+  "words": "Following the wider exposure of vaporwave in 2012, a wealth of subgenres"
+ },
+ "Ghettotech": {
+  "from": 1990,
+  "to": 1996,
+  "where": [
+   "Detroit, United States",
+   "Chicago, United States"
+  ],
+  "cite": [
+   "wp-ghettotech"
+  ],
+  "words": "Early–mid-1990s, Detroit and Chicago, United States"
+ },
+ "Guaracha (EDM)": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "Medellín, Colombia"
+  ],
+  "cite": [
+   "wp-guaracha-col"
+  ]
+ },
+ "Hands up": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-handsup"
+  ],
+  "words": "emerged in Germany during the early 2000s"
+ },
+ "Hardvapour": {
+  "from": 2015,
+  "to": 2015,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-hardvapour"
+  ],
+  "words": "2015, cyberculture"
+ },
+ "HexD": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-hexd"
+  ],
+  "words": "Late 2010s; United States"
+ },
+ "Hi-NRG": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "United Kingdom",
+   "United States"
+  ],
+  "cite": [
+   "wp-hinrg"
+  ],
+  "words": "The late 1970s and the early 1980s in the United Kingdom"
+ },
+ "Illbient": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "New York City, United States"
+  ],
+  "cite": [
+   "wp-illbient"
+  ],
+  "words": "experimental musicians from New York City in the early 1990s"
+ },
+ "Indietronica": {
+  "from": 1990,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-electronic-indie"
+  ]
+ },
+ "Italo dance": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "Italy"
+  ],
+  "cite": [
+   "wp-italodance"
+  ],
+  "words": "originated in the mid-1990s in Italy"
+ },
+ "Krautrock": {
+  "from": 1967,
+  "to": 1973,
+  "where": [
+   "West Germany"
+  ],
+  "cite": [
+   "wp-krautrock"
+  ],
+  "words": "developed in West Germany in the late 1960s and early 1970s"
+ },
+ "Krushclub": {
+  "from": 2020,
+  "to": 2023,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-krushclub"
+  ],
+  "words": "originating in the early 2020s"
+ },
+ "Lofi hip-hop": {
+  "from": 2000,
+  "to": 2009,
+  "where": [],
+  "cite": [
+   "wp-lofi-hiphop"
+  ],
+  "words": "underground beatmaking hip-hop scene of the 2000s"
+ },
+ "Melbourne bounce": {
+  "from": 2012,
+  "to": 2012,
+  "where": [
+   "Melbourne, Australia"
+  ],
+  "cite": [
+   "wp-electro-house"
+  ]
+ },
+ "Moombahton": {
+  "from": 2009,
+  "to": 2009,
+  "where": [
+   "Washington, D.C., United States"
+  ],
+  "cite": [
+   "wp-moombahton"
+  ],
+  "words": "2009, Washington, D.C., United States"
+ },
+ "Musique concrète": {
+  "from": 1940,
+  "to": 1943,
+  "where": [
+   "Paris, France"
+  ],
+  "cite": [
+   "wp-musique-concrete"
+  ],
+  "words": "developed by French composer Pierre Schaeffer, beginning in the early 1940s"
+ },
+ "Mákina": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Valencia, Spain"
+  ],
+  "cite": [
+   "wp-makina"
+  ],
+  "words": "has its origins in the early 1990s in Valencia, Spain"
+ },
+ "New beat": {
+  "from": 1984,
+  "to": 1989,
+  "where": [
+   "Antwerp, Belgium"
+  ],
+  "cite": [
+   "wp-new-beat"
+  ],
+  "words": "Mid-to-late 1980s, Belgium"
+ },
+ "New rave": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-new-rave"
+  ],
+  "words": "Mid-2000s, United Kingdom"
+ },
+ "Nu jazz": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United States",
+   "United Kingdom",
+   "Japan"
+  ],
+  "cite": [
+   "wp-nu-jazz"
+  ],
+  "words": "Early 1990s, United States, United Kingdom, Japan"
+ },
+ "Rave": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-rave-music"
+  ],
+  "words": "UK \"acid\" movement during the late 1980s at warehouse parties"
+ },
+ "Schranz": {
+  "from": 1997,
+  "to": 1997,
+  "where": [
+   "Frankfurt, Germany"
+  ],
+  "cite": [
+   "wp-german-techno",
+   "sc-schranz"
+  ]
+ },
+ "Sigilkore": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-sigilkore"
+  ],
+  "words": "SoundCloud, Late 2010s, United States"
+ },
+ "Skweee": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "Sweden",
+   "Finland"
+  ],
+  "cite": [
+   "wp-skweee"
+  ],
+  "words": "Late 2000s, Sweden and Finland"
+ },
+ "Tribal guarachero": {
+  "from": 2000,
+  "to": 2001,
+  "where": [
+   "Mexico City, Mexico"
+  ],
+  "cite": [
+   "wp-tribal-guarachero"
+  ],
+  "words": "neighborhoods of Mexico City in 2000 and 2001"
+ },
+ "Trip hop": {
+  "from": 1987,
+  "to": 1993,
+  "where": [
+   "Bristol, England"
+  ],
+  "cite": [
+   "wp-trip-hop"
+  ],
+  "words": "c. late 1980s – early 1990s, Bristol, England"
+ },
+ "UK funky": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-uk-funky"
+  ],
+  "words": "Mid-2000s, London, United Kingdom"
+ },
+ "Wonky": {
+  "from": 2006,
+  "to": 2006,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-wonky"
+  ],
+  "words": "Wonky initially emerged in 2006"
+ },
+ "Phonk": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Memphis, United States",
+   "Houston, United States",
+   "Miami, United States"
+  ],
+  "cite": [
+   "wp-phonk"
+  ],
+  "words": "Early 2010s, United States, Memphis, Houston and Miami"
+ },
+ "Brega funk": {
+  "from": 2008,
+  "to": 2012,
+  "where": [
+   "Recife, Brazil"
+  ],
+  "cite": [
+   "vice-bregafunk",
+   "billboard-br-bregafunk"
+  ]
+ },
+ "Bruxaria": {
+  "from": 2020,
+  "to": 2022,
+  "where": [
+   "São Paulo, Brazil"
+  ],
+  "cite": [
+   "wp-funk-carioca",
+   "billboard-br-djk"
+  ]
+ },
+ "Funk melody": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Rio de Janeiro, Brazil"
+  ],
+  "cite": [
+   "wp-funk-melody"
+  ],
+  "words": "1990s, Rio de Janeiro, Brazil"
+ },
+ "Proibidão": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Rio de Janeiro, Brazil"
+  ],
+  "cite": [
+   "wp-proibidao"
+  ],
+  "words": "where it began in the early 1990s"
+ },
+ "Rasteirinha": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Rio de Janeiro, Brazil"
+  ],
+  "cite": [
+   "wp-rasteirinha",
+   "wp-pt-rasteirinha"
+  ]
+ },
+ "Tecno brega": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Belém, Brazil"
+  ],
+  "cite": [
+   "wp-tecno-brega"
+  ],
+  "words": "Early 2000s, North Brazil (particularly Belém, Pará)"
+ },
+ "3-step": {
+  "from": 2020,
+  "to": 2023,
+  "where": [
+   "South Africa"
+  ],
+  "cite": [
+   "clash-3step",
+   "native-3step-rise"
+  ]
+ },
+ "Bacardi": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "Pretoria, South Africa"
+  ],
+  "cite": [
+   "okayafrica-bacardi"
+  ]
+ },
+ "Singeli": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "Dar es Salaam, Tanzania"
+  ],
+  "cite": [
+   "wp-singeli"
+  ],
+  "words": "Dar es Salaam Region around the mid-2000s"
+ },
+ "Forest psytrance": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "melodigging-forest"
+  ]
+ },
+ "Hi-tech psytrance": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "Russia"
+  ],
+  "cite": [
+   "melodigging-hitech"
+  ]
+ },
+ "Psybreaks": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-psybreaks"
+  ]
+ },
+ "Zenonesque": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "Australia"
+  ],
+  "cite": [
+   "tc-sensient",
+   "md-zenonesque"
+  ]
+ },
+ "Neo trance": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Germany",
+   "Sweden",
+   "Denmark"
+  ],
+  "cite": [
+   "wp-trance-list",
+   "md-neo-trance"
+  ]
+ },
+ "Acidcore": {
+  "where": [
+   "United Kingdom",
+   "Belgium",
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-hardcore-techno",
+   "md-acidcore"
+  ]
+ },
+ "Dariacore": {
+  "from": 2020,
+  "to": 2023,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-dariacore"
+  ],
+  "words": "Early 2020s, United States"
+ },
+ "Digicore": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-digicore"
+  ],
+  "words": "Late 2010s – early 2020s, United States"
+ },
+ "Doomcore": {
+  "from": 1990,
+  "to": 1993,
+  "where": [],
+  "cite": [
+   "blog-overdogs-doom"
+  ]
+ },
+ "Early hardcore": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-gabber"
+  ]
+ },
+ "Electronicore": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Europe",
+   "North America",
+   "East Asia"
+  ],
+  "cite": [
+   "wp-electronicore"
+  ],
+  "words": "Electronicore emerged in the early 2000s"
+ },
+ "Flashcore": {
+  "from": 1997,
+  "to": 2003,
+  "where": [
+   "France"
+  ],
+  "cite": [
+   "wp-speedcore",
+   "md-flashcore"
+  ]
+ },
+ "Freeform hardcore": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom",
+   "Netherlands",
+   "Germany"
+  ],
+  "cite": [
+   "md-freeform",
+   "wp-dj-sharkey"
+  ]
+ },
+ "Hardcore breaks": {
+  "from": 2000,
+  "to": 2009,
+  "where": [],
+  "cite": [
+   "wp-hardcore-breaks"
+  ],
+  "words": "In the 2000s, the style experienced a revival"
+ },
+ "Mainstream hardcore": {
+  "from": 2002,
+  "to": 2002,
+  "where": [
+   "Rotterdam, Netherlands"
+  ],
+  "cite": [
+   "wp-mainstream-hardcore"
+  ]
+ },
+ "Mashcore": {
+  "from": 2004,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "wp-breakcore",
+   "md-mashcore"
+  ]
+ },
+ "Nightcore": {
+  "from": 2001,
+  "to": 2001,
+  "where": [
+   "Norway"
+  ],
+  "cite": [
+   "wp-nightcore"
+  ],
+  "words": "2001, Norway"
+ },
+ "Nintendocore": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-nintendocore"
+  ],
+  "words": "Early 2000s, United States"
+ },
+ "Raggacore": {
+  "from": 1997,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-breakcore",
+   "md-raggacore"
+  ]
+ },
+ "Speed house": {
+  "from": 2017,
+  "to": 2020,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "s2-edmid-speed",
+   "md-speed-house"
+  ]
+ },
+ "Terrorcore": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "md-terrorcore",
+   "wp-hardcore-edm"
+  ]
+ },
+ "Uptempo hardcore": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "md-uptempo-hardcore",
+   "eguide-uptempo"
+  ]
+ },
+ "Euphoric hardstyle": {
+  "from": 2004,
+  "to": 2010,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-hardstyle",
+   "md-euphoric-hardstyle"
+  ]
+ },
+ "Free tekno": {
+  "from": 1990,
+  "to": 1993,
+  "where": [],
+  "cite": [
+   "wp-free-tekno"
+  ],
+  "words": "Tekno evolved in tandem with the teknival movement in the early 1990s"
+ },
+ "Hard dance": {
+  "from": 1997,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-hardcore-edm"
+  ]
+ },
+ "Hard NRG": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-hard-nrg"
+  ],
+  "words": "Mid-1990s, United Kingdom"
+ },
+ "Hardstep": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-hardstep"
+  ]
+ },
+ "Hardtekk": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "s2-freitag-hardtekk"
+  ]
+ },
+ "Raggatek": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-raggatek",
+   "yt-vos0EzwC1Lg"
+  ]
+ },
+ "Rawstyle": {
+  "from": 2010,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "wp-hardstyle"
+  ]
+ },
+ "UK hard house": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-uk-hard-house"
+  ],
+  "words": "Early 1990s, United Kingdom"
+ },
+ "Xtra raw": {
+  "from": 2016,
+  "to": 2016,
+  "where": [],
+  "cite": [
+   "s2-wpnl-rawstyle"
+  ]
+ },
+ "Bouncy techno": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Scotland",
+   "England"
+  ],
+  "cite": [
+   "wp-bouncy-techno"
+  ],
+  "words": "developed in the early 1990s from Scotland and Northern England"
+ },
+ "Deep techno": {
+  "from": 1990,
+  "to": 2009,
+  "where": [],
+  "cite": [
+   "s2-microgenre-deeptechno",
+   "melodigging-deep-techno"
+  ]
+ },
+ "German techno": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Frankfurt, Germany",
+   "Berlin, Germany"
+  ],
+  "cite": [
+   "wp-german-techno"
+  ],
+  "words": "In the late 1980s, early techno scenes emerged in Frankfurt and Berlin"
+ },
+ "Techno bass": {
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "rbma-car-bass",
+   "yt-d_kU_k4RCdU"
+  ]
+ },
+ "Techno kayō": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "ragnet-techno-kayo"
+  ]
+ },
+ "Toytown techno": {
+  "from": 1990,
+  "to": 1993,
+  "where": [],
+  "cite": [
+   "wp-toytown-techno",
+   "wp-roobarb-custard"
+  ]
+ },
+ "Blog house": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-bloghouse"
+  ],
+  "words": "Early 2000s, United States"
+ },
+ "Circuit house": {
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "md-circuit-house"
+  ]
+ },
+ "G-house": {
+  "from": 2010,
+  "to": 2016,
+  "where": [
+   "France"
+  ],
+  "cite": [
+   "md-g-house",
+   "wp-g-house-redirect"
+  ]
+ },
+ "Jackin house": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "md-jackin-house",
+   "wp-jacking"
+  ]
+ },
+ "Juke house": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "wp-footwork"
+  ]
+ },
+ "Lo-fi house": {
+  "from": 2014,
+  "to": 2016,
+  "where": [],
+  "cite": [
+   "wp-outsider-house"
+  ]
+ },
+ "Organic house": {
+  "from": 2010,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "wp-organic-house"
+  ],
+  "words": "2010s"
+ },
+ "Soulful house": {
+  "from": 1987,
+  "to": 1993,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "md-soulful-house"
+  ]
+ },
+ "Stadium house": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-stadium-house"
+  ],
+  "words": "Early 1990s, United Kingdom"
+ },
+ "Stutter house": {
+  "from": 2020,
+  "to": 2023,
+  "where": [],
+  "cite": [
+   "hb-stutter",
+   "wp-marea"
+  ]
+ },
+ "Vocal house": {
+  "from": 1987,
+  "to": 1993,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "s2-wpfr-vocalhouse"
+  ]
+ },
+ "Atmospheric drum and bass": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-atmospheric-drum-and-bass"
+  ]
+ },
+ "Breakstep": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-breakstep"
+  ],
+  "words": "Late 1990s, London, UK"
+ },
+ "Chillstep": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-chillstep"
+  ],
+  "words": "Chillstep emerged in the late 2000s, primarily in the United Kingdom"
+ },
+ "Dancefloor drum and bass": {
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-dancefloor-drum-and-bass"
+  ]
+ },
+ "Deep drum and bass": {
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-deep-drum-and-bass"
+  ]
+ },
+ "Drumstep": {
+  "from": 2009,
+  "to": 2009,
+  "where": [],
+  "cite": [
+   "md-drumstep"
+  ]
+ },
+ "Funkstep": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-funkstep"
+  ],
+  "words": "Late 2000s, UK"
+ },
+ "Jazzstep": {
+  "from": 1995,
+  "to": 1995,
+  "where": [
+   "London, United Kingdom",
+   "Bristol, United Kingdom"
+  ],
+  "cite": [
+   "md-jazzstep",
+   "wp-dnb"
+  ]
+ },
+ "Melodic dubstep": {
+  "from": 2010,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "md-melodic-dubstep",
+   "splice-dubstep"
+  ]
+ },
+ "Minimal drum and bass": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-minimal-dnb"
+  ]
+ },
+ "Post-dubstep": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-post-dubstep"
+  ],
+  "words": "Late 2000s, London, UK"
+ },
+ "Reggaestep": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-reggaestep"
+  ],
+  "words": "Late 2000s, United Kingdom"
+ },
+ "Tearout dubstep": {
+  "from": 2004,
+  "to": 2009,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "splice-dubstep"
+  ]
+ },
+ "Acid breaks": {
+  "from": 1987,
+  "to": 1989,
+  "where": [],
+  "cite": [
+   "md-acid-breaks"
+  ]
+ },
+ "Funky breaks": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom",
+   "United States"
+  ],
+  "cite": [
+   "insomniac-funky-breaks",
+   "magnetic-west-breaks"
+  ]
+ },
+ "Ambient dub": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Birmingham, United Kingdom"
+  ],
+  "cite": [
+   "wp-beyond-records",
+   "md-ambient-dub"
+  ]
+ },
+ "Bass": {
+  "from": 1980,
+  "to": 1989,
+  "where": [],
+  "cite": [
+   "wp-bass-music"
+  ]
+ },
+ "Bubblegum bass": {
+  "from": 2013,
+  "to": 2013,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-hyperpop"
+  ]
+ },
+ "Dubstyle": {
+  "from": 2010,
+  "to": 2010,
+  "where": [
+   "Netherlands",
+   "Belgium",
+   "Italy"
+  ],
+  "cite": [
+   "wp-dubstyle",
+   "md-dubstyle"
+  ]
+ },
+ "Kawaii future bass": {
+  "from": 2010,
+  "to": 2016,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "wp-futurebass"
+  ]
+ },
+ "Neo-grime": {
+  "from": 2017,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "md-neo-grime",
+   "wp-grime"
+  ]
+ },
+ "UK bass": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-uk-bass"
+  ],
+  "words": "emerged in the United Kingdom during the mid-2000s"
+ },
+ "Space disco": {
+  "from": 1974,
+  "to": 1979,
+  "where": [
+   "Europe",
+   "France",
+   "Canada"
+  ],
+  "cite": [
+   "wp-space-disco",
+   "md-space-disco"
+  ]
+ },
+ "Space music": {
+  "from": 1970,
+  "to": 1973,
+  "where": [
+   "Germany",
+   "Japan"
+  ],
+  "cite": [
+   "wp-space-music"
+  ],
+  "words": "Early 1970s, Germany and Japan"
+ },
+ "Dark disco": {
+  "from": 2010,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "md-dark-disco",
+   "s2-beatportal-darkdisco"
+  ]
+ },
+ "Dark electro": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Central Europe"
+  ],
+  "cite": [
+   "wp-electro-industrial"
+  ]
+ },
+ "Harsh noise": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "wp-harsh-noise"
+  ],
+  "words": "emerged in the early 1980s, originating from the Kansai no wave"
+ },
+ "Harsh noise wall": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "United States",
+   "Japan",
+   "France"
+  ],
+  "cite": [
+   "wp-harsh-noise"
+  ]
+ },
+ "Industrial hip-hop": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "United Kingdom",
+   "United States"
+  ],
+  "cite": [
+   "wp-industrial-hip-hop"
+  ],
+  "words": "Mid-1980s, United Kingdom and United States"
+ },
+ "Japanoise": {
+  "from": 1977,
+  "to": 1979,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "wp-japanoise"
+  ],
+  "words": "emerged in Japan from the late 1970s onward"
+ },
+ "Martial industrial": {
+  "from": 1980,
+  "to": 1989,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "wp-martial-industrial"
+  ],
+  "words": "1980s, Europe"
+ },
+ "Neoclassical dark wave": {
+  "from": 1985,
+  "to": 1989,
+  "where": [],
+  "cite": [
+   "wp-neoclassical-dark-wave"
+  ],
+  "words": "In the second half of the 1980s, former post-punk bands"
+ },
+ "Power noise": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "Germany",
+   "Belgium",
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-power-noise"
+  ],
+  "words": "Mid-1990s; Germany, Belgium and United Kingdom"
+ },
+ "Cold wave": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "France",
+   "Poland",
+   "Belgium"
+  ],
+  "cite": [
+   "wp-cold-wave"
+  ],
+  "words": "emerged during the late 1970s and early 1980s, particularly in France"
+ },
+ "Comfy synth": {
+  "from": 2019,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "dazed-comfy",
+   "bc-daily-comfy"
+  ]
+ },
+ "Dance-pop": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "United States",
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-dance-pop"
+  ],
+  "words": "Late 1970s to early 1980s, United States and United Kingdom"
+ },
+ "Disco polo": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Poland"
+  ],
+  "cite": [
+   "wp-disco-polo"
+  ],
+  "words": "Late 1980s, Poland"
+ },
+ "Electro-disco": {
+  "from": 1977,
+  "to": 1979,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "md-electro-disco"
+  ]
+ },
+ "Ethereal wave": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-ethereal-wave"
+  ],
+  "words": "Early 1980s, United Kingdom"
+ },
+ "Eurodisco": {
+  "from": 1974,
+  "to": 1976,
+  "where": [],
+  "cite": [
+   "wp-eurodisco"
+  ],
+  "words": "evolved from disco in the middle 1970s"
+ },
+ "Glitch pop": {
+  "from": 1997,
+  "to": 2003,
+  "where": [],
+  "cite": [
+   "md-glitch-pop",
+   "wp-glitch"
+  ]
+ },
+ "Hardwave": {
+  "from": 2017,
+  "to": 2017,
+  "where": [
+   "Perth, Australia"
+  ],
+  "cite": [
+   "wp-wave-music"
+  ]
+ },
+ "Horror synth": {
+  "from": 2010,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "md-horror-synth",
+   "rh-horror"
+  ]
+ },
+ "Hypnagogic pop": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-hypnagogic"
+  ],
+  "words": "2000s, United States"
+ },
+ "Keller synth": {
+  "from": 2018,
+  "to": 2018,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-dungeon-synth",
+   "melodigging-keller"
+  ]
+ },
+ "Minimal synth": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "United Kingdom",
+   "United States",
+   "Europe"
+  ],
+  "cite": [
+   "wp-minimal-wave"
+  ]
+ },
+ "New wave": {
+  "from": 1974,
+  "to": 1979,
+  "where": [
+   "United States",
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-new-wave"
+  ],
+  "words": "Mid-to-late 1970s, United States and United Kingdom"
+ },
+ "Sophisti-pop": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-sophisti-pop"
+  ],
+  "words": "Mid-1980s, United Kingdom"
+ },
+ "Synth-funk": {
+  "from": 1979,
+  "to": 1983,
+  "where": [],
+  "cite": [
+   "melodigging-synth-funk"
+  ]
+ },
+ "Synth-punk": {
+  "from": 1977,
+  "to": 1979,
+  "where": [
+   "New York City, United States"
+  ],
+  "cite": [
+   "wp-synth-punk"
+  ],
+  "words": "Late 1970s"
+ },
+ "Christian electronic dance music": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-cedm"
+  ],
+  "words": "Early 2000s, US"
+ },
+ "Electro hop": {
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-hip-house",
+   "melodigging-electro-hop"
+  ]
+ },
+ "Electro latino": {
+  "from": 2007,
+  "to": 2009,
+  "where": [],
+  "cite": [
+   "melodigging-electro-latino",
+   "wp-es-juan-magan"
+  ]
+ },
+ "Electroacoustic improvisation": {
+  "from": 1930,
+  "to": 1939,
+  "where": [],
+  "cite": [
+   "wp-live-electronics"
+  ]
+ },
+ "Electrotango": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Argentina",
+   "Uruguay"
+  ],
+  "cite": [
+   "wpes-tango-electronico"
+  ]
+ },
+ "Ethnic electronica": {
+  "from": 1980,
+  "to": 1989,
+  "where": [],
+  "cite": [
+   "wp-ethnic-electronica"
+  ],
+  "words": "1980s, worldwide"
+ },
+ "Live electronic": {
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "wp-live-electronics"
+  ]
+ },
+ "Power electronics": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-power-electronics"
+  ],
+  "words": "Late 1970s to early 1980s, United Kingdom"
+ },
+ "Progressive electronic": {
+  "from": 1970,
+  "to": 1979,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "melodigging-progressive-electronic",
+   "wp-progressive-music"
+  ]
+ },
+ "Shangaan electro": {
+  "where": [
+   "South Africa"
+  ],
+  "cite": [
+   "wp-shangaan"
+  ]
+ },
+ "Russ music": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "Norway"
+  ],
+  "cite": [
+   "wp-russ-music"
+  ],
+  "words": "originated from Norway during the mid-2000s"
+ },
+ "Acousmatic": {
+  "from": 1947,
+  "to": 1949,
+  "where": [],
+  "cite": [
+   "wp-acousmatic"
+  ],
+  "words": "origins of musique concrète in the late 1940s"
+ },
+ "Afro tech": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "South Africa"
+  ],
+  "cite": [
+   "wp-afro-tech"
+  ],
+  "words": "2010s, South Africa"
+ },
+ "Alternative dance": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-alt-dance"
+  ],
+  "words": "Early 1980s, United Kingdom"
+ },
+ "Asian Underground": {
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-asian-underground",
+   "mixmag-talvin"
+  ]
+ },
+ "Ballroom": {
+  "where": [
+   "New York, United States"
+  ],
+  "cite": [
+   "wp-ball-culture"
+  ]
+ },
+ "Batida": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "Lisbon, Portugal"
+  ],
+  "cite": [
+   "wp-marfox",
+   "bc-principe-feature"
+  ]
+ },
+ "Batidão romântico": {
+  "from": 2018,
+  "to": 2018,
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "s2-wppt-batidao",
+   "s2-kondzilla-batidao"
+  ]
+ },
+ "Berlin School": {
+  "from": 1970,
+  "to": 1979,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-krautrock",
+   "wp-phaedra"
+  ]
+ },
+ "Birmingham sound": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Birmingham, United Kingdom"
+  ],
+  "cite": [
+   "wp-birmingham"
+  ]
+ },
+ "Black MIDI": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "wp-black-midi"
+  ],
+  "words": "Late 2000s – early 2010s, Japan (arguably)"
+ },
+ "Boogie": {
+  "from": 1977,
+  "to": 1979,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-boogie"
+  ],
+  "words": "Late 1970s, US"
+ },
+ "Bubblegum dance": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Scandinavia",
+   "Denmark"
+  ],
+  "cite": [
+   "mdg-bubblegum-dance"
+  ]
+ },
+ "Changa tuki": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Caracas, Venezuela"
+  ],
+  "cite": [
+   "wp-raptor-house"
+  ],
+  "words": "originated in Caracas, Venezuela in early-1990s"
+ },
+ "Cruise": {
+  "where": [
+   "Lagos, Nigeria"
+  ],
+  "cite": [
+   "pam-cruise",
+   "bandcamp-cruise"
+  ]
+ },
+ "Dance-punk": {
+  "from": 1977,
+  "to": 1979,
+  "where": [
+   "New York City, United States",
+   "Leeds, England",
+   "Los Angeles, United States"
+  ],
+  "cite": [
+   "wp-dance-punk"
+  ],
+  "words": "Late 1970s, United States (Los Angeles, New York City, San Francisco)"
+ },
+ "Deep tech": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "mixmag-genre-names",
+   "mdg-deep-tech"
+  ]
+ },
+ "Denpa": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Tokyo, Japan"
+  ],
+  "cite": [
+   "wp-denpa"
+  ],
+  "words": "Early 1990s, Tokyo, Japan (especially Akihabara and Harajuku)"
+ },
+ "Digital cumbia": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Buenos Aires, Argentina"
+  ],
+  "cite": [
+   "s2-marquez-zizek"
+  ]
+ },
+ "Dreampunk": {
+  "from": 2014,
+  "to": 2016,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-dreampunk"
+  ],
+  "words": "Mid-2010s, United Kingdom"
+ },
+ "Drumfunk": {
+  "from": 1997,
+  "to": 2003,
+  "where": [],
+  "cite": [
+   "md-drumfunk"
+  ]
+ },
+ "Epic collage": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-epic-collage"
+  ],
+  "words": "Early 2010s, United States"
+ },
+ "Extratone": {
+  "from": 1997,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "bc-extratone",
+   "wp-speedcore"
+  ]
+ },
+ "Funktronica": {
+  "from": 2000,
+  "to": 2000,
+  "where": [
+   "North America"
+  ],
+  "cite": [
+   "md-funktronica",
+   "wp-funk"
+  ]
+ },
+ "Future bounce": {
+  "from": 2014,
+  "to": 2016,
+  "where": [
+   "Netherlands",
+   "Europe"
+  ],
+  "cite": [
+   "wp-future-house"
+  ]
+ },
+ "Future rave": {
+  "from": 2017,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "wp-future-rave"
+  ],
+  "words": "Late 2010s"
+ },
+ "Grindie": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-grindie"
+  ],
+  "words": "fusion genre that emerged in the 2000s"
+ },
+ "Hardbag": {
+  "from": 1993,
+  "to": 1994,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-hardbag"
+  ],
+  "words": "evolved out of the handbag house scene in 1993–1994"
+ },
+ "Hardgroove": {
+  "from": 1994,
+  "to": 1996,
+  "where": [],
+  "cite": [
+   "md-hardgroove-techno",
+   "fys-williams"
+  ]
+ },
+ "Hauntology": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-hauntology"
+  ],
+  "words": "It developed in the 2000s primarily among British electronic musicians"
+ },
+ "Indie dance": {
+  "from": 1982,
+  "to": 1983,
+  "where": [
+   "British Isles"
+  ],
+  "cite": [
+   "wp-altdance"
+  ]
+ },
+ "Instrumental hip-hop": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "melo-instrumental-hip-hop",
+   "wp-endtroducing"
+  ]
+ },
+ "Kosmische musik": {
+  "from": 1967,
+  "to": 1973,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-krautrock",
+   "melo-kosmische-musik"
+  ]
+ },
+ "Lento violento": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Italy"
+  ],
+  "cite": [
+   "wp-lento"
+  ],
+  "words": "Late 1990s, Italy"
+ },
+ "Livetronica": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-jamband",
+   "melo-livetronica"
+  ]
+ },
+ "Lo-fi": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-lofi-music",
+   "wp-slacker"
+  ],
+  "words": "recognized as a style of popular music in the 1990s"
+ },
+ "Lowercase": {
+  "where": [
+   "Los Angeles, United States"
+  ],
+  "cite": [
+   "wp-lowercase",
+   "melo-lowercase"
+  ]
+ },
+ "Mahraganat": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Egypt"
+  ],
+  "cite": [
+   "wp-mahraganat"
+  ],
+  "words": "Early 2000s, Egypt"
+ },
+ "Mallsoft": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-mallsoft"
+  ],
+  "words": "Mallsoft originated in the early 2010s"
+ },
+ "Manyao": {
+  "from": 2000,
+  "to": 2000,
+  "where": [
+   "Hong Kong"
+  ],
+  "cite": [
+   "pioneer-sea",
+   "bandwagon-manyao"
+  ]
+ },
+ "Mega funk": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "cnn-megafunk",
+   "melodigging-megafunk"
+  ]
+ },
+ "Microfunk": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "Russia"
+  ],
+  "cite": [
+   "melodigging-microfunk",
+   "bc-microfunk-sunrise"
+  ]
+ },
+ "Neoperreo": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "Spain"
+  ],
+  "cite": [
+   "wp-neoperreo"
+  ],
+  "words": "Late 2010s, Latin America and Spain"
+ },
+ "Neue Deutsche Todeskunst": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-ndt"
+  ],
+  "words": "developed in Germany in the late 1980s"
+ },
+ "Neue Deutsche Welle": {
+  "from": 1977,
+  "to": 1979,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-neue-deutsche-welle"
+  ],
+  "words": "Late 1970s, West Germany"
+ },
+ "New Jersey sound": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "Newark, United States"
+  ],
+  "cite": [
+   "wp-new-jersey-sound"
+  ],
+  "words": "originating in Newark, New Jersey, during the early 1980s"
+ },
+ "New romantic": {
+  "from": 1977,
+  "to": 1979,
+  "where": [
+   "London, United Kingdom",
+   "Birmingham, United Kingdom"
+  ],
+  "cite": [
+   "wp-new-romantic"
+  ],
+  "words": "originated in the United Kingdom in the late 1970s"
+ },
+ "Nortec": {
+  "from": 1999,
+  "to": 1999,
+  "where": [
+   "Tijuana, Mexico"
+  ],
+  "cite": [
+   "wp-nortec"
+  ],
+  "words": "Nortec originated in 1999 when Pepe Mogt started"
+ },
+ "Partyschlager": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-partyschlager"
+  ],
+  "words": "has been popular since the 1990s"
+ },
+ "Philly club": {
+  "where": [
+   "Philadelphia, United States"
+  ],
+  "cite": [
+   "vice-club"
+  ]
+ },
+ "Plunderphonics": {
+  "from": 1980,
+  "to": 1989,
+  "where": [],
+  "cite": [
+   "wp-plunderphonics"
+  ],
+  "words": "1980s"
+ },
+ "Purple sound": {
+  "from": 2006,
+  "to": 2006,
+  "where": [
+   "Bristol, United Kingdom"
+  ],
+  "cite": [
+   "dummy-purple",
+   "xlr8r-purplewow"
+  ]
+ },
+ "Rabòday": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "Haiti"
+  ],
+  "cite": [
+   "wp-raboday"
+  ],
+  "words": "Rabòday emerged in the mid-2000s"
+ },
+ "Rara tech": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Haiti"
+  ],
+  "cite": [
+   "wp-raratech"
+  ],
+  "words": "Early 2010s, Haiti"
+ },
+ "RKT": {
+  "from": 2007,
+  "to": 2011,
+  "where": [
+   "San Martín, Argentina"
+  ],
+  "cite": [
+   "izq-rkt",
+   "remezcla-rkt"
+  ]
+ },
+ "Rominimal": {
+  "from": 2004,
+  "to": 2009,
+  "where": [
+   "Romania"
+  ],
+  "cite": [
+   "s2-mixmag-cezar",
+   "s2-eb-rominimal"
+  ]
+ },
+ "Sampledelia": {
+  "from": 1967,
+  "to": 1969,
+  "where": [],
+  "cite": [
+   "wp-sampledelia"
+  ],
+  "words": "Late 1960s–1980s"
+ },
+ "Schaffel": {
+  "from": 1997,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-schaffel"
+  ]
+ },
+ "Seapunk": {
+  "from": 2011,
+  "to": 2011,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-seapunk"
+  ],
+  "words": "2011, Tumblr cyberculture"
+ },
+ "Turntablism": {
+  "from": 1970,
+  "to": 1979,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-turntablism"
+  ],
+  "words": "did not surface until the advent of hip-hop in the 1970s"
+ },
+ "Weightless": {
+  "from": 2014,
+  "to": 2014,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "rbma-weightless"
+  ]
+ },
+ "Automotivo": {
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "melodigging-funk-automotivo"
+  ]
+ },
+ "Memphis phonk": {
+  "from": 2010,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "splice-funk",
+   "wp-phonk"
+  ]
+ },
+ "Phonk house": {
+  "from": 2021,
+  "to": 2023,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "melodigging-phonk-house"
+  ]
+ },
+ "Afrikaans gqom": {
+  "where": [
+   "South Africa"
+  ],
+  "cite": [
+   "wp-gqom",
+   "citizen-afrikaans-gqom"
+  ]
+ },
+ "Afropiano": {
+  "where": [
+   "Nigeria"
+  ],
+  "cite": [
+   "grammy-amapiano-10"
+  ]
+ },
+ "Azonto": {
+  "where": [
+   "Accra, Ghana"
+  ],
+  "cite": [
+   "wp-azonto",
+   "melodigging-azonto"
+  ]
+ },
+ "Hi-tech full-on": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "Israel"
+  ],
+  "cite": [
+   "md-hi-tech-full-on-038"
+  ]
+ },
+ "Minimal psytrance": {
+  "from": 1997,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "md-minimal-psytrance-038"
+  ]
+ },
+ "Psycore": {
+  "from": 2002,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "harddata-psycore",
+   "md-psycore-038"
+  ]
+ },
+ "Psystyle": {
+  "from": 2015,
+  "to": 2016,
+  "where": [],
+  "cite": [
+   "s2-wpnl-hardstyle"
+  ]
+ },
+ "Psytech": {
+  "from": 2000,
+  "to": 2009,
+  "where": [],
+  "cite": [
+   "md-psytech-038",
+   "psytranceguide"
+  ]
+ },
+ "Big room trance": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-trance-list"
+  ]
+ },
+ "Buchiage trance": {
+  "from": 2004,
+  "to": 2004,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "s2-billboard-buchiage",
+   "s2-jawiki-gyaru"
+  ]
+ },
+ "Dutch trancecore": {
+  "from": 1996,
+  "to": 1996,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "harddata-psycore"
+  ]
+ },
+ "German Trance": {
+  "from": 1990,
+  "to": 1996,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "ishkur-german-trance",
+   "en-germantrance"
+  ]
+ },
+ "Melodic trance": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Netherlands",
+   "Germany"
+  ],
+  "cite": [
+   "md-melodic-trance"
+  ]
+ },
+ "Trance 2.0": {
+  "from": 2010,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "md-trance-2-0"
+  ]
+ },
+ "Trancestep": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-trancestep"
+  ]
+ },
+ "Amigacore": {
+  "from": 1990,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "md-amigacore",
+   "ishkur-amiga"
+  ]
+ },
+ "Artcore": {
+  "from": 2002,
+  "to": 2004,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "s2-jawiki-artcore"
+  ]
+ },
+ "Belgian hardcore techno": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Belgium"
+  ],
+  "cite": [
+   "wp-belgian-hardcore"
+  ],
+  "words": "Early 1990s, Belgium"
+ },
+ "Deathchant hardcore": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "nts-hellfish",
+   "md-deathchant-hardcore"
+  ]
+ },
+ "Frapcore": {
+  "from": 2014,
+  "to": 2016,
+  "where": [
+   "Paris, France"
+  ],
+  "cite": [
+   "konbini-frapcore",
+   "md-frapcore"
+  ]
+ },
+ "Future core": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Japan",
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-future-core"
+  ]
+ },
+ "Gabberpop": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-gabberpop"
+  ],
+  "words": "Early 1990s; Netherlands"
+ },
+ "Lolicore": {
+  "from": 2004,
+  "to": 2004,
+  "where": [],
+  "cite": [
+   "wd-lolicore"
+  ]
+ },
+ "Chicago hard house": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "fact-trajic",
+   "wd-chicago-hard-house"
+  ]
+ },
+ "Early hardstyle": {
+  "from": 1997,
+  "to": 2003,
+  "where": [
+   "Netherlands",
+   "Italy",
+   "Belgium"
+  ],
+  "cite": [
+   "wp-hardstyle",
+   "nlwp-early-hardstyle"
+  ]
+ },
+ "Hard beat": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Belgium"
+  ],
+  "cite": [
+   "wp-new-beat"
+  ]
+ },
+ "Hard drum": {
+  "from": 2015,
+  "to": 2015,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "dazed-hard-drum"
+  ]
+ },
+ "Hard trap": {
+  "from": 2012,
+  "to": 2012,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wd-hard-trap",
+   "md-hard-trap"
+  ]
+ },
+ "Rawphoric": {
+  "from": 2016,
+  "to": 2016,
+  "where": [],
+  "cite": [
+   "wd-rawphoric",
+   "md-rawphoric"
+  ]
+ },
+ "Hypertechno": {
+  "from": 2022,
+  "to": 2023,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "md-hypertechno"
+  ]
+ },
+ "Jungle techno": {
+  "from": 1991,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-edm-page",
+   "wp-ragga-jungle"
+  ]
+ },
+ "Nerdcore techno": {
+  "from": 1994,
+  "to": 1994,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "wd-nerdcore-techno",
+   "md-nerdcore-techno"
+  ]
+ },
+ "Peak time techno": {
+  "from": 2011,
+  "to": 2016,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "md-peak-time-techno",
+   "wd-peak-time-techno"
+  ]
+ },
+ "Techno body music": {
+  "from": 1997,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wpnl-tbm",
+   "md-tbm"
+  ]
+ },
+ "Technoid": {
+  "from": 2004,
+  "to": 2006,
+  "where": [],
+  "cite": [
+   "wpru-technoid",
+   "md-technoid"
+  ]
+ },
+ "Wonky techno": {
+  "from": 1994,
+  "to": 1999,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "quietus-wonky"
+  ]
+ },
+ "Bubbling house": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "crack-bubbling"
+  ]
+ },
+ "Dark progressive house": {
+  "from": 1999,
+  "to": 2001,
+  "where": [],
+  "cite": [
+   "insomniac-prog"
+  ]
+ },
+ "Detroit house": {
+  "from": 1980,
+  "to": 1989,
+  "where": [
+   "Detroit, United States"
+  ],
+  "cite": [
+   "s2-carnegie-house"
+  ]
+ },
+ "Epic house": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-sasha-dj",
+   "wp-sasha-digweed"
+  ]
+ },
+ "Festival progressive house": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "Sweden"
+  ],
+  "cite": [
+   "md-festival-progressive-house"
+  ]
+ },
+ "Gospel house": {
+  "from": 1980,
+  "to": 1989,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "s2-toolroom-gospel"
+  ]
+ },
+ "Merenhouse": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "New York City, United States"
+  ],
+  "cite": [
+   "wp-merenhouse"
+  ],
+  "words": "started in New York City in the late 1980s"
+ },
+ "Piano house": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "beatportal-piano",
+   "toolroom-piano"
+  ]
+ },
+ "Pumping house": {
+  "from": 1997,
+  "to": 1997,
+  "where": [],
+  "cite": [
+   "wp-hard-house"
+  ]
+ },
+ "Scouse house": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Wigan, United Kingdom",
+   "Liverpool, United Kingdom",
+   "Bolton, United Kingdom"
+  ],
+  "cite": [
+   "wp-hard-house",
+   "md-scouse-house"
+  ]
+ },
+ "UK House": {
+  "from": 1987,
+  "to": 1987,
+  "where": [
+   "London, United Kingdom",
+   "Nottingham, United Kingdom",
+   "Manchester, United Kingdom"
+  ],
+  "cite": [
+   "testpressing-ukhouse"
+  ]
+ },
+ "Footwork jungle": {
+  "from": 2011,
+  "to": 2011,
+  "where": [
+   "London, United Kingdom",
+   "New York, United States"
+  ],
+  "cite": [
+   "rbma-footwork"
+  ]
+ },
+ "Intelligent drum and bass": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-dnb"
+  ]
+ },
+ "Jungle dutch": {
+  "where": [
+   "Indonesia"
+  ],
+  "cite": [
+   "s2-mb-jungle-dutch"
+  ]
+ },
+ "Neurohop": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-neurohop",
+   "wp-glitch"
+  ]
+ },
+ "Skullstep": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-skullstep"
+  ]
+ },
+ "Tearout brostep": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "North America",
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-tearout-brostep"
+  ]
+ },
+ "Breakbeat kota": {
+  "from": 2007,
+  "to": 2013,
+  "where": [
+   "Indonesia"
+  ],
+  "cite": [
+   "wp-funkot",
+   "md-breakbeat-kota"
+  ]
+ },
+ "West Coast breaks": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "California, United States"
+  ],
+  "cite": [
+   "insomniac-wcbreaks",
+   "substack-wcbreaks"
+  ]
+ },
+ "Colour bass": {
+  "from": 2010,
+  "to": 2016,
+  "where": [],
+  "cite": [
+   "wp-dubstep"
+  ]
+ },
+ "Dark garage": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-ukg",
+   "wp-2step"
+  ]
+ },
+ "Dek bass": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "West Bengal, India"
+  ],
+  "cite": [
+   "wp-dekbass"
+  ],
+  "words": "active since the late 2000s, in rural West Bengal"
+ },
+ "Electro dub": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "France"
+  ],
+  "cite": [
+   "s2-frwiki-dub"
+  ]
+ },
+ "Festival trap": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-trap",
+   "md-festival-trap"
+  ]
+ },
+ "Future riddim": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "md-future-riddim"
+  ]
+ },
+ "Heaven trap": {
+  "from": 2014,
+  "to": 2016,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "md-heaven-trap"
+  ]
+ },
+ "Hybrid trap": {
+  "from": 2010,
+  "to": 2016,
+  "where": [],
+  "cite": [
+   "wp-trap",
+   "md-hybrid-trap"
+  ]
+ },
+ "Melodic bass": {
+  "from": 2010,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "s2-apple-melodic-bass"
+  ]
+ },
+ "Rhythm & grime": {
+  "from": 2004,
+  "to": 2005,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-grime"
+  ]
+ },
+ "Vaportrap": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-vaporwave"
+  ]
+ },
+ "Ambient pop": {
+  "from": 1990,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-ambient"
+  ]
+ },
+ "Ritual ambient": {
+  "from": 1980,
+  "to": 1989,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-ritual-ambient",
+   "bc-ritual"
+  ]
+ },
+ "Tribal ambient": {
+  "from": 1978,
+  "to": 1989,
+  "where": [],
+  "cite": [
+   "md-tribal-ambient",
+   "wd-Q98528139"
+  ]
+ },
+ "Black noise": {
+  "from": 1980,
+  "to": 1990,
+  "where": [],
+  "cite": [
+   "md-black-noise",
+   "wd-Q111971710"
+  ]
+ },
+ "Doskpop": {
+  "from": 1987,
+  "to": 1995,
+  "where": [],
+  "cite": [
+   "md-doskpop",
+   "ma-lks"
+  ]
+ },
+ "Dreamwave": {
+  "from": 2007,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "md-dreamwave"
+  ]
+ },
+ "Pon-chak disco": {
+  "from": 1980,
+  "to": 1989,
+  "where": [
+   "South Korea"
+  ],
+  "cite": [
+   "md-pon-chak-disco",
+   "jawiki-ponchak"
+  ]
+ },
+ "Post-disco": {
+  "from": 1977,
+  "to": 1979,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-post-disco"
+  ],
+  "words": "Late 1970s – early 1980s"
+ },
+ "Red disco": {
+  "from": 1985,
+  "to": 1989,
+  "where": [
+   "Soviet Union"
+  ],
+  "cite": [
+   "md-red-disco",
+   "wd-Q110226234"
+  ]
+ },
+ "Slushwave": {
+  "from": 2010,
+  "to": 2013,
+  "where": [],
+  "cite": [
+   "md-slushwave",
+   "wd-Q117193815"
+  ]
+ },
+ "Winter synth": {
+  "from": 2014,
+  "to": 2019,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "md-winter-synth"
+  ]
+ },
+ "Yugoslav new wave": {
+  "from": 1977,
+  "to": 1979,
+  "where": [
+   "Yugoslavia"
+  ],
+  "cite": [
+   "wp-yugoslav-new-wave"
+  ],
+  "words": "new wave scene in Yugoslavia emerged in the late 1970s"
+ },
+ "Celtic electronica": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-celtic-electronica",
+   "wp-martyn-bennett"
+  ]
+ },
+ "French electro": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "Paris, France"
+  ],
+  "cite": [
+   "s2-voice-edbanger",
+   "s2-dazed-edbanger"
+  ]
+ },
+ "Afro/cosmic music": {
+  "from": 1977,
+  "to": 1979,
+  "where": [
+   "Italy"
+  ],
+  "cite": [
+   "wp-afro-cosmic"
+  ],
+  "words": "Northern Italy from the late 1970s through the mid-1980s"
+ },
+ "Bit music": {
+  "from": 1977,
+  "to": 1983,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "wp-chiptune"
+  ]
+ },
+ "Flex dance music": {
+  "where": [
+   "Brooklyn, United States"
+  ],
+  "cite": [
+   "vice-uninamise",
+   "dazed-flex"
+  ]
+ },
+ "Acholitronix": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Gulu, Uganda"
+  ],
+  "cite": [
+   "vf-acholi",
+   "pam-palayeng"
+  ]
+ },
+ "Aquacrunk": {
+  "from": 2004,
+  "to": 2009,
+  "where": [
+   "Glasgow, United Kingdom"
+  ],
+  "cite": [
+   "wp-rustie",
+   "clash-rustie"
+  ]
+ },
+ "Autonomic": {
+  "from": 2009,
+  "to": 2009,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "ra-news-autonomic",
+   "dis-autonomic"
+  ]
+ },
+ "Bakalao": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "Valencia, Spain"
+  ],
+  "cite": [
+   "wp-ruta"
+  ]
+ },
+ "Balani show": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Bamako, Mali"
+  ],
+  "cite": [
+   "wp-balani"
+  ],
+  "words": "Late 1990s, Bamako, Mali"
+ },
+ "Barber beats": {
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-vaporwave"
+  ]
+ },
+ "Braindance": {
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-rephlex",
+   "bcd-braindance"
+  ]
+ },
+ "Broken transmission": {
+  "from": 2010,
+  "to": 2016,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-vaporwave",
+   "md-broken-transmission"
+  ]
+ },
+ "Bubbling": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "crack-bubbling",
+   "md-bubbling"
+  ]
+ },
+ "Bytebeat": {
+  "from": 2011,
+  "to": 2011,
+  "where": [],
+  "cite": [
+   "viznut-blog",
+   "wp-low-complexity"
+  ]
+ },
+ "Bérite club": {
+  "from": 2016,
+  "to": 2016,
+  "where": [
+   "Paris, France"
+  ],
+  "cite": [
+   "vice-berite"
+  ]
+ },
+ "Crossbreed": {
+  "from": 2004,
+  "to": 2009,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "wp-dnb",
+   "md-crossbreed"
+  ]
+ },
+ "Cumbiatón": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "Mexico City, Mexico"
+  ],
+  "cite": [
+   "filo",
+   "md-cumbiaton-2579"
+  ]
+ },
+ "Deutscher Krach": {
+  "from": 2023,
+  "to": 2023,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "md-deutscher-krach"
+  ]
+ },
+ "Digital fusion": {
+  "from": 2005,
+  "to": 2013,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wd-digital-fusion",
+   "md-digital-fusion"
+  ]
+ },
+ "Dungeon sound": {
+  "from": 2006,
+  "to": 2006,
+  "where": [],
+  "cite": [
+   "wd-dungeon-sound",
+   "dsf-dungeon-sound"
+  ]
+ },
+ "Eletrofunk": {
+  "from": 2000,
+  "to": 2011,
+  "where": [
+   "Curitiba, Brazil"
+  ],
+  "cite": [
+   "ptwp-funk-carioca",
+   "ohoje-eletrofunk"
+  ]
+ },
+ "Epadunk": {
+  "from": 2020,
+  "to": 2023,
+  "where": [
+   "Sweden"
+  ],
+  "cite": [
+   "wp-epadunk"
+  ],
+  "words": "in Sweden since the early 2020s"
+ },
+ "Funknejo": {
+  "from": 2010,
+  "to": 2016,
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "wp-funknejo"
+  ],
+  "words": "Early to mid-2010s, Brazil"
+ },
+ "Ghetto funk": {
+  "from": 2010,
+  "to": 2010,
+  "where": [
+   "Bristol, United Kingdom"
+  ],
+  "cite": [
+   "s2-stereofox",
+   "s2-dmnw"
+  ]
+ },
+ "J-euro": {
+  "from": 1990,
+  "to": 1993,
+  "where": [],
+  "cite": [
+   "wp-eurobeat"
+  ]
+ },
+ "Kidandali": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "Kampala, Uganda"
+  ],
+  "cite": [
+   "wp-kidandali"
+  ],
+  "words": "Mid 1990s, Kampala Uganda"
+ },
+ "Koplo": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Indonesia"
+  ],
+  "cite": [
+   "wp-koplo"
+  ],
+  "words": "originated in East Java during the early 2000s"
+ },
+ "Maloya électronique": {
+  "from": 1980,
+  "to": 1980,
+  "where": [
+   "Réunion"
+  ],
+  "cite": [
+   "pam-maron-alien",
+   "vf-digital-kabar"
+  ]
+ },
+ "Mashup": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Europe",
+   "North America"
+  ],
+  "cite": [
+   "wp-mashup"
+  ],
+  "words": "Late 1990s, 2000s; Europe, North America"
+ },
+ "Minatory": {
+  "from": 2017,
+  "to": 2023,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "md-minatory"
+  ]
+ },
+ "Moogsploitation": {
+  "from": 1968,
+  "to": 1969,
+  "where": [],
+  "cite": [
+   "md-moogsploitation",
+   "wp-moog-synth"
+  ]
+ },
+ "Neo rave": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "md-neo-rave"
+  ]
+ },
+ "Noiadance": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "md-noiadance"
+  ]
+ },
+ "Nu-gaze": {
+  "from": 2000,
+  "to": 2000,
+  "where": [
+   "England",
+   "Sweden",
+   "France"
+  ],
+  "cite": [
+   "wp-nu-gaze"
+  ],
+  "words": "Nu gaze began around 2000"
+ },
+ "Nustyle": {
+  "from": 2004,
+  "to": 2009,
+  "where": [
+   "Netherlands",
+   "Italy"
+  ],
+  "cite": [
+   "md-nustyle"
+  ]
+ },
+ "Onkyokei": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Tokyo, Japan"
+  ],
+  "cite": [
+   "wp-onkyokei"
+  ]
+ },
+ "Ori deck": {
+  "from": 2006,
+  "to": 2006,
+  "where": [
+   "French Polynesia"
+  ],
+  "cite": [
+   "crack-ori-deck"
+  ]
+ },
+ "Powerstomp": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-powerstomp",
+   "yt-nvpRamkQNy0"
+  ]
+ },
+ "Rage": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-rage"
+  ],
+  "words": "originated in the United States in the late 2010s"
+ },
+ "Rock doido": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "Belém, Brazil"
+  ],
+  "cite": [
+   "wp-rock-doido"
+  ],
+  "words": "Late 2000s, Belém, Pará, Brazil"
+ },
+ "Skizzo": {
+  "from": 1988,
+  "to": 1990,
+  "where": [
+   "Belgium"
+  ],
+  "cite": [
+   "wp-new-beat"
+  ]
+ },
+ "Slimepunk": {
+  "from": 2014,
+  "to": 2019,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "melodigging-slimepunk",
+   "wp-seapunk"
+  ]
+ },
+ "Tecnocumbia": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "Mexico"
+  ],
+  "cite": [
+   "wp-tecnocumbia"
+  ],
+  "words": "during the mid 1980s in Mexico"
+ },
+ "Tecnofunk": {
+  "from": 2014,
+  "to": 2016,
+  "where": [
+   "Belém, Brazil"
+  ],
+  "cite": [
+   "s2-dol",
+   "s2-ubc"
+  ]
+ },
+ "Tecnorumba": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "Spain"
+  ],
+  "cite": [
+   "wp-camela",
+   "wp-es-camela"
+  ]
+ },
+ "Thai Beat": {
+  "where": [
+   "Thailand"
+  ],
+  "cite": [
+   "wd-thai-beat",
+   "pioneer-sea"
+  ]
+ },
+ "Twerk": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "melodigging-twerk"
+  ]
+ },
+ "UK jackin'": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "s2-tportal"
+  ]
+ },
+ "Utopian virtual": {
+  "from": 2011,
+  "to": 2011,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-utopian-virtual"
+  ],
+  "words": "with the release of Far Side Virtual (2011)"
+ },
+ "Aura phonk": {
+  "from": 2024,
+  "to": 2024,
+  "where": [
+   "Russia"
+  ],
+  "cite": [
+   "splice-funk"
+  ]
+ },
+ "Automotivo phonk": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "São Paulo, Brazil",
+   "Internet"
+  ],
+  "cite": [
+   "splice-funk"
+  ]
+ },
+ "Doomshop phonk": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "md-doomshop",
+   "masked-gorilla-doomshop"
+  ]
+ },
+ "Montagem": {
+  "from": 1989,
+  "to": 1989,
+  "where": [
+   "Rio de Janeiro, Brazil"
+  ],
+  "cite": [
+   "scielo-technical-turn"
+  ]
+ },
+ "Rare phonk": {
+  "from": 2010,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "wp-phonk"
+  ]
+ },
+ "Funk 150 bpm": {
+  "from": 2015,
+  "to": 2018,
+  "where": [
+   "Rio de Janeiro, Brazil"
+  ],
+  "cite": [
+   "wp-funk-carioca",
+   "scielo-technical-turn"
+  ]
+ },
+ "Funk de bh": {
+  "from": 2015,
+  "to": 2015,
+  "where": [
+   "Belo Horizonte, Brazil"
+  ],
+  "cite": [
+   "crack-funk-mineiro"
+  ]
+ },
+ "Funk mtg": {
+  "where": [
+   "Belo Horizonte, Brazil"
+  ],
+  "cite": [
+   "billboard-br-mtg"
+  ]
+ },
+ "Funk ousadia": {
+  "from": 2013,
+  "to": 2013,
+  "where": [
+   "São Paulo, Brazil"
+  ],
+  "cite": [
+   "wp-funk-ousadia"
+  ]
+ },
+ "Ritmada": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "São Paulo, Brazil"
+  ],
+  "cite": [
+   "md-ritmada",
+   "s2-g1"
+  ]
+ },
+ "Electro gqom": {
+  "from": 2019,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "wp-gqom",
+   "timeslive-egm"
+  ]
+ },
+ "Gospel gqom": {
+  "from": 2020,
+  "to": 2026,
+  "where": [
+   "Cape Town, South Africa"
+  ],
+  "cite": [
+   "wp-gqom"
+  ]
+ },
+ "Gqom trap": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "South Africa"
+  ],
+  "cite": [
+   "wp-gqom"
+  ]
+ },
+ "Lekompo": {
+  "where": [
+   "South Africa"
+  ],
+  "cite": [
+   "ewn-lekompo",
+   "okayafrica-lekompo"
+  ]
+ },
+ "Sgija": {
+  "where": [
+   "South Africa"
+  ],
+  "cite": [
+   "amapianos-guide"
+  ]
+ },
+ "Tarraxinha": {
+  "where": [
+   "Angola"
+  ],
+  "cite": [
+   "wp-tarraxinha"
+  ]
+ },
+ "8th Note Prog": {
+  "from": 2006,
+  "to": 2006,
+  "where": [],
+  "cite": [
+   "ishkur-8th-note-prog"
+  ]
+ },
+ "Classic psytrance": {
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "psytranceguide"
+  ]
+ },
+ "McProg": {
+  "from": 2000,
+  "to": 2003,
+  "where": [],
+  "cite": [
+   "ishkur-mcprog"
+  ]
+ },
+ "Minimal Prog": {
+  "from": 2004,
+  "to": 2006,
+  "where": [],
+  "cite": [
+   "ishkur-minimal-prog"
+  ]
+ },
+ "Offbeat psytrance": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "Hamburg, Germany"
+  ],
+  "cite": [
+   "psytranceguide"
+  ]
+ },
+ "Psybass": {
+  "from": 2000,
+  "to": 2003,
+  "where": [],
+  "cite": [
+   "s2-thatdrop"
+  ]
+ },
+ "Twinkle Prog": {
+  "from": 1999,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "ishkur-twinkle-prog-056"
+  ]
+ },
+ "Classic trance": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Germany",
+   "Netherlands",
+   "Belgium"
+  ],
+  "cite": [
+   "wp-es-classic-trance"
+  ]
+ },
+ "Hypertrance": {
+  "from": 2020,
+  "to": 2026,
+  "where": [],
+  "cite": [
+   "s2-wknc"
+  ]
+ },
+ "Symphonic trance": {
+  "from": 1990,
+  "to": 1993,
+  "where": [],
+  "cite": [
+   "wp-fi-symphonic"
+  ]
+ },
+ "Tranceira": {
+  "from": 2019,
+  "to": 2019,
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "wp-it-brega-funk"
+  ]
+ },
+ "Aliencore": {
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wd-aliencore-058",
+   "botz-aliencore-058"
+  ]
+ },
+ "Euphoric frenchcore": {
+  "from": 2016,
+  "to": 2016,
+  "where": [],
+  "cite": [
+   "wp-frenchcore"
+  ]
+ },
+ "Gabber metal": {
+  "where": [
+   "United States",
+   "Germany"
+  ],
+  "cite": [
+   "shwp-gabber-metal-058"
+  ]
+ },
+ "Glitchcore": {
+  "from": 2020,
+  "to": 2020,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-digicore"
+  ]
+ },
+ "Maidcore": {
+  "from": 2013,
+  "to": 2013,
+  "where": [
+   "Russia"
+  ],
+  "cite": [
+   "wp-maidcore"
+  ],
+  "words": "c. 2013"
+ },
+ "Speedbass": {
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "frwp-speedbass",
+   "mixmag-mandidextrous"
+  ]
+ },
+ "Donk": {
+  "from": 1997,
+  "to": 2003,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-hard-house"
+  ]
+ },
+ "Hard Acid": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "ishkur-hard-acid"
+  ]
+ },
+ "Jtek": {
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "svwp-jtek"
+  ]
+ },
+ "LA hard house": {
+  "from": 1996,
+  "to": 1996,
+  "where": [
+   "Los Angeles, United States"
+  ],
+  "cite": [
+   "wp-house-music",
+   "wd-lahh"
+  ]
+ },
+ "Modern hardtek": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "France"
+  ],
+  "cite": [
+   "md060-modern-hardtek"
+  ]
+ },
+ "Tekk": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "md060-tekk"
+  ]
+ },
+ "Bangin Techno": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "Sweden",
+   "Germany"
+  ],
+  "cite": [
+   "ishkur-bangin"
+  ]
+ },
+ "Berlin techno": {
+  "from": 1987,
+  "to": 1993,
+  "where": [
+   "Berlin, Germany"
+  ],
+  "cite": [
+   "wp-german-techno"
+  ]
+ },
+ "Euro Techno": {
+  "from": 1987,
+  "to": 1989,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "ishkur-euro-techno"
+  ]
+ },
+ "Meme techno": {
+  "from": 2022,
+  "to": 2022,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "wpnl-memetechno",
+   "wd-meme-techno-nl"
+  ]
+ },
+ "Proto-techno": {
+  "from": 1974,
+  "to": 1983,
+  "where": [
+   "Germany",
+   "Japan",
+   "Detroit, United States"
+  ],
+  "cite": [
+   "md-proto-techno",
+   "wp-techno"
+  ]
+ },
+ "Bahia house": {
+  "from": 2015,
+  "to": 2019,
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "itwiki-bahia-house",
+   "yt-YzCoZGsod0c"
+  ]
+ },
+ "Club house": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "nlwiki-clubhouse"
+  ]
+ },
+ "Euro Deep House": {
+  "from": 1990,
+  "to": 1993,
+  "where": [
+   "Italy"
+  ],
+  "cite": [
+   "ishkur-euro-deep-house"
+  ]
+ },
+ "Filthy Electrohouse": {
+  "from": 2000,
+  "to": 2003,
+  "where": [],
+  "cite": [
+   "ishkur-filthy-electrohouse"
+  ]
+ },
+ "Smurf house": {
+  "where": [
+   "Netherlands"
+  ],
+  "cite": [
+   "nl-smurfenhouse",
+   "nl-irene-moors"
+  ]
+ },
+ "US Deep House": {
+  "from": 1980,
+  "to": 1989,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "ishkur-us-deep-house",
+   "wp-deep-house"
+  ]
+ },
+ "World House": {
+  "from": 1987,
+  "to": 1989,
+  "where": [],
+  "cite": [
+   "ishkur-world-house"
+  ]
+ },
+ "Artcore drum and bass": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "12edit-artcore"
+  ]
+ },
+ "Drum and bass electronic rock": {
+  "from": 2009,
+  "to": 2009,
+  "where": [],
+  "cite": [
+   "wd-dnb-rock",
+   "wp-qemists"
+  ]
+ },
+ "Dubwise drum and bass": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "12edit-dubwise",
+   "wd-dubwise-dnb"
+  ]
+ },
+ "Neurostep": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-neurostep-064"
+  ]
+ },
+ "Powwow-step": {
+  "from": 2007,
+  "to": 2008,
+  "where": [
+   "Ottawa, Canada"
+  ],
+  "cite": [
+   "wp-powwowstep-064"
+  ],
+  "words": "first event, called Electric Pow Wow, at Ottawa's Babylon nightclub in 2007"
+ },
+ "Substep": {
+  "from": 2010,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "md-substep-064"
+  ]
+ },
+ "Freeland Breaks": {
+  "from": 2000,
+  "to": 2006,
+  "where": [],
+  "cite": [
+   "ishkur-freeland-064"
+  ]
+ },
+ "Sinogrime": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-grime"
+  ]
+ },
+ "Ambient americana": {
+  "from": 1970,
+  "to": 1979,
+  "where": [],
+  "cite": [
+   "bcdaily-ambient-country"
+  ]
+ },
+ "Glitchbreak": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "md-gb-065"
+  ]
+ },
+ "Car audio bass": {
+  "from": 1987,
+  "to": 1993,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "rbma-caraudio-065"
+  ]
+ },
+ "Dubtronica": {
+  "from": 1980,
+  "to": 1989,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wpfr-dubtronica-065",
+   "wpes-dubtronica-065"
+  ]
+ },
+ "Experimental bass": {
+  "from": 2007,
+  "to": 2009,
+  "where": [],
+  "cite": [
+   "md-eb-065"
+  ]
+ },
+ "Finnish grime": {
+  "where": [
+   "Finland"
+  ],
+  "cite": [
+   "wp-fi-grime-065",
+   "wikidata-fingrime-065"
+  ]
+ },
+ "Flamenco chill": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Málaga, Spain"
+  ],
+  "cite": [
+   "wp-chambao",
+   "es-chambao"
+  ]
+ },
+ "J-ambient": {
+  "from": 1980,
+  "to": 1989,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "md-jambient",
+   "unseen-kankyo"
+  ]
+ },
+ "Spacewave": {
+  "from": 2010,
+  "to": 2019,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "md-spacewave"
+  ]
+ },
+ "Anhalt EBM": {
+  "from": 1997,
+  "to": 1999,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "ptwiki-anhalt"
+  ]
+ },
+ "Industrial dance": {
+  "from": 1984,
+  "to": 1986,
+  "where": [
+   "United States",
+   "Canada"
+  ],
+  "cite": [
+   "wp-ebm"
+  ]
+ },
+ "Industrial pop": {
+  "from": 1980,
+  "to": 1983,
+  "where": [],
+  "cite": [
+   "wp-industrial"
+  ]
+ },
+ "Post-industrial": {
+  "from": 1980,
+  "to": 1983,
+  "where": [],
+  "cite": [
+   "wp-industrial"
+  ]
+ },
+ "Post-noise": {
+  "from": 1990,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-post-noise"
+  ],
+  "words": "took place from the 1990s onwards"
+ },
+ "Vapornoise": {
+  "from": 2012,
+  "to": 2019,
+  "where": [
+   "United States",
+   "Internet"
+  ],
+  "cite": [
+   "wp-vaporwave",
+   "melo-vapornoise"
+  ]
+ },
+ "Discofox": {
+  "from": 1967,
+  "to": 1967,
+  "where": [],
+  "cite": [
+   "wp-discofox-de"
+  ]
+ },
+ "Electro-pop francais": {
+  "where": [
+   "France"
+  ],
+  "cite": [
+   "en-electropopfrancais"
+  ]
+ },
+ "Electropowerpop": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "melo-electropowerpop"
+  ]
+ },
+ "Indonesian lo-fi pop": {
+  "where": [
+   "Indonesia"
+  ],
+  "cite": [
+   "en-indonesianlofipop"
+  ]
+ },
+ "Neo-synthpop": {
+  "from": 2000,
+  "to": 2009,
+  "where": [],
+  "cite": [
+   "melo-neo-synthpop"
+  ]
+ },
+ "Popcorn music": {
+  "from": 2007,
+  "to": 2009,
+  "where": [
+   "Romania"
+  ],
+  "cite": [
+   "wp-popcorn-romanian"
+  ]
+ },
+ "Popwave": {
+  "from": 2017,
+  "to": 2019,
+  "where": [],
+  "cite": [
+   "s2-electroz"
+  ]
+ },
+ "Spandau synthpop": {
+  "from": 2014,
+  "to": 2014,
+  "where": [
+   "Poland"
+  ],
+  "cite": [
+   "plwiki-spandau",
+   "onet-yu"
+  ]
+ },
+ "Swedish synth": {
+  "from": 1980,
+  "to": 1983,
+  "where": [
+   "Sweden"
+  ],
+  "cite": [
+   "md-swedish-synth",
+   "cwnl-swedish"
+  ]
+ },
+ "Synth-metal": {
+  "from": 1980,
+  "to": 1986,
+  "where": [],
+  "cite": [
+   "wp-electronic-rock"
+  ]
+ },
+ "Tanzhammer-pop": {
+  "where": [
+   "Sweden"
+  ],
+  "cite": [
+   "wd-tanzhammer"
+  ]
+ },
+ "Wonky pop": {
+  "from": 2004,
+  "to": 2006,
+  "where": [
+   "Europe"
+  ],
+  "cite": [
+   "wp-wonkypop"
+  ],
+  "words": "Mid-2000s, Europe"
+ },
+ "Alternative electronic": {
+  "from": 1960,
+  "to": 1963,
+  "where": [],
+  "cite": [
+   "eswiki-alt-electronic"
+  ]
+ },
+ "Dreck-electro": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-fr-dreck-electro"
+  ]
+ },
+ "Electro urban": {
+  "from": 2000,
+  "to": 2003,
+  "where": [],
+  "cite": [
+   "wp-fr-electro-urban"
+  ]
+ },
+ "Electro-folk": {
+  "from": 1990,
+  "to": 1990,
+  "where": [],
+  "cite": [
+   "wd-electro-folk"
+  ]
+ },
+ "Electro-R&B": {
+  "from": 1999,
+  "to": 1999,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wd-electro-rnb",
+   "wp-contemporary-rnb"
+  ]
+ },
+ "Electroyoik": {
+  "where": [
+   "Sápmi"
+  ],
+  "cite": [
+   "wd-electroyoik"
+  ]
+ },
+ "Minimal electronic music": {
+  "from": 1957,
+  "to": 1963,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-minimal-music"
+  ]
+ },
+ "Neo-electro": {
+  "from": 1994,
+  "to": 1996,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wp-electro"
+  ]
+ },
+ "Progressive electronic dance music": {
+  "from": 1990,
+  "to": 1990,
+  "where": [
+   "Frankfurt, Germany"
+  ],
+  "cite": [
+   "wd-progressive-edm",
+   "wp-es-progressive"
+  ]
+ },
+ "Abstract idm": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "md-abstract-idm"
+  ]
+ },
+ "Tape music": {
+  "from": 1944,
+  "to": 1950,
+  "where": [
+   "Cairo, Egypt",
+   "Paris, France",
+   "Cologne, Germany"
+  ],
+  "cite": [
+   "wp-electroacoustic"
+  ]
+ },
+ "A&D": {
+  "where": [
+   "United Kingdom"
+  ],
+  "cite": [
+   "wpja-ad",
+   "wp-analord"
+  ]
+ },
+ "Amiga/Tracker": {
+  "from": 1987,
+  "to": 1989,
+  "where": [],
+  "cite": [
+   "ishkur-amiga-2"
+  ]
+ },
+ "Arrocha funk": {
+  "from": 2015,
+  "to": 2015,
+  "where": [
+   "Rio de Janeiro, Brazil"
+  ],
+  "cite": [
+   "wppt-arrochafunk"
+  ]
+ },
+ "Balkan beats": {
+  "from": 1993,
+  "to": 1993,
+  "where": [
+   "Berlin, Germany"
+  ],
+  "cite": [
+   "wpnl-balkanbeats"
+  ]
+ },
+ "Beat bolha": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "md-bolha"
+  ]
+ },
+ "Beat fino": {
+  "from": 2017,
+  "to": 2019,
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "wd-fino",
+   "md-fino"
+  ]
+ },
+ "Bemani": {
+  "from": 1997,
+  "to": 1997,
+  "where": [
+   "Japan"
+  ],
+  "cite": [
+   "wp-bemani",
+   "remywiki-bemani"
+  ]
+ },
+ "Bhantu Bounce": {
+  "from": 2026,
+  "to": 2026,
+  "where": [
+   "Southern Africa"
+  ],
+  "cite": [
+   "bhantu-site"
+  ]
+ },
+ "Cedm": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "United States"
+  ],
+  "cite": [
+   "wp-cedm"
+  ]
+ },
+ "Clicks & cuts": {
+  "from": 2000,
+  "to": 2000,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "wp-clicks-cuts",
+   "wp-glitch"
+  ]
+ },
+ "Core tribe": {
+  "where": [
+   "South Africa"
+  ],
+  "cite": [
+   "wp-gqom"
+  ]
+ },
+ "Drill beats": {
+  "from": 2010,
+  "to": 2013,
+  "where": [
+   "Chicago, United States"
+  ],
+  "cite": [
+   "md-drill",
+   "wp-ukdrill"
+  ]
+ },
+ "Eccojams": {
+  "from": 2009,
+  "to": 2010,
+  "where": [
+   "Internet"
+  ],
+  "cite": [
+   "wp-vaporwave"
+  ]
+ },
+ "Indie sleaze revival": {
+  "from": 2021,
+  "to": 2021,
+  "where": [],
+  "cite": [
+   "wp-indie-sleaze"
+  ]
+ },
+ "Jazzdance": {
+  "from": 1970,
+  "to": 1979,
+  "where": [
+   "London, United Kingdom"
+  ],
+  "cite": [
+   "wp-uk-jazz-dance"
+  ]
+ },
+ "Jedag-Jedug": {
+  "where": [
+   "Indonesia"
+  ],
+  "cite": [
+   "jakartapost-jedag",
+   "jawapos-jedag"
+  ]
+ },
+ "Kankyō ongaku": {
+  "from": 1970,
+  "to": 1979,
+  "where": [
+   "Tokyo, Japan"
+  ],
+  "cite": [
+   "xlr8r-kankyo",
+   "bcdaily-kankyo"
+  ]
+ },
+ "Laptronica": {
+  "from": 1990,
+  "to": 1999,
+  "where": [],
+  "cite": [
+   "wp-live-electronics"
+  ]
+ },
+ "Minimal Tech": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Germany"
+  ],
+  "cite": [
+   "ishkur-minimal-tech",
+   "sc-minimal-tech-house"
+  ]
+ },
+ "Poky": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "Spain"
+  ],
+  "cite": [
+   "eswp-poky"
+  ]
+ },
+ "Rave funk": {
+  "from": 2016,
+  "to": 2016,
+  "where": [
+   "Brazil"
+  ],
+  "cite": [
+   "wp-funk-carioca"
+  ]
+ },
+ "Sgubhu": {
+  "where": [
+   "Durban, South Africa"
+  ],
+  "cite": [
+   "wp-gqom"
+  ]
+ },
+ "Techengue": {
+  "from": 2020,
+  "to": 2020,
+  "where": [
+   "Argentina"
+  ],
+  "cite": [
+   "s2-notife",
+   "s2-qmusica"
+  ]
+ },
+ "Tecktonik": {
+  "from": 2000,
+  "to": 2009,
+  "where": [
+   "Paris, France"
+  ],
+  "cite": [
+   "wp-electro-dance"
+  ],
+  "words": "emerged in the 2000s in the southern suburbs of Paris"
+ },
+ "Tribe": {
+  "from": 1990,
+  "to": 1999,
+  "where": [
+   "United Kingdom",
+   "France",
+   "Netherlands"
+  ],
+  "cite": [
+   "frwp-tribe-musique"
+  ]
+ },
+ "Trip bit": {
+  "from": 2020,
+  "to": 2026,
+  "where": [
+   "Pernambuco, Brazil"
+  ],
+  "cite": [
+   "itwp-trip-bit"
+  ]
+ },
+ "Turbine": {
+  "from": 2000,
+  "to": 2003,
+  "where": [
+   "France",
+   "Berlin, Germany"
+  ],
+  "cite": [
+   "frwp-turbine"
+  ]
+ },
+ "Turreo": {
+  "from": 2000,
+  "to": 2011,
+  "where": [
+   "Argentina"
+  ],
+  "cite": [
+   "filo"
+  ]
+ },
+ "uThayela": {
+  "where": [
+   "Durban, South Africa"
+  ],
+  "cite": [
+   "oroko-unticipated",
+   "wp-gqom"
+  ]
+ },
+ "Vina Bounce": {
+  "where": [
+   "Vietnam"
+  ],
+  "cite": [
+   "pioneer-sea"
+  ]
+ },
+ "Vixa": {
+  "from": 1998,
+  "to": 1998,
+  "where": [
+   "Poland"
+  ],
+  "cite": [
+   "plwp-wiksa"
+  ]
+ }
+}

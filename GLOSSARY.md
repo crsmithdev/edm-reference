@@ -21,7 +21,7 @@ One of the four views of a full entry: Sound, Make, History, Relations.
 
 **Evidence**:
 The kind of support of a statement. _Sourced_: a source that was opened says it. _Measured_: counted from a named dataset.
-_Derived_: computed from this reference by a named rule, such as the year read from the origin text. _Template_: written
+_Derived_: computed from this reference by a named rule, such as the middle of the years in which a genre began. _Template_: written
 for this reference. _Silent_: the opened sources do not say.
 
 **Measured style**:
@@ -29,6 +29,14 @@ A style that a dataset has numbers for. A genre shows them when it is that style
 
 **Compare screen**:
 Two or three genres side by side: what they share is said once, and what differs is drawn on one scale.
+
+**Began**:
+The years and the place in which a genre started, as its source gives them. "Early 1990s" is 1990 to 1993, and "1990s" is 1990
+to 1999. A list, a filter and the map use the middle of the range.
+
+**Scene**:
+A place and a period in which genres formed or changed. It has a timeline, people, labels, places and machines, and each fact
+holds the words of its source.
 
 **Map**:
 Every full entry as a dot, by year and prompt tempo. A click draws the lineage of one genre.
@@ -40,6 +48,18 @@ A reusable structure, chord progression, bassline, drum pattern or sound that ge
 
 **Recipe**:
 The DAW instructions for a technique, in general synth terms with real values.
+
+**Live value**:
+A number of a recipe or of a player voice that a slider moves. The sentence, the filter curve and the sound follow it.
+A reset sets it back.
+
+**Drum samples**:
+Ten recorded sounds of one Roland TR-808 that the player can use in place of its synthesized drums.
+_Avoid_: kit (a kit row is a line of the toolkit)
+
+**Concept**:
+An idea of rhythm, harmony, form, synthesis or mixing that many genres share. It has one figure to try, facts that hold
+the words of their source, and links to patterns.
 
 **Pattern**:
 The MIDI notes of a technique, playable on the page.

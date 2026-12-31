@@ -206,10 +206,33 @@ Added by the user at the review:
 4. **Recipes with live values, and Concepts.** Dials on recipe lines, the filter curve, and the first concepts:
    about twelve, chosen from the struggles that the research ranks first (arrangement, kick and bass, loudness,
    swing, filters, delay, sidechain).
+
+   As built:
+   - Every value that the player reads has a slider, in 37 recipes beside the sentence that names it.
+   - The concepts are swing, evenly spread hits, scales, arrangement in bars, build-up, filter, LFO, detune, delay, kick and
+     bass, sidechain and loudness. Each fact holds the words of its source.
+   - The TR-808 set joined as ten sounds, about 180 KB, behind a switch. It starts on where a genre or a pattern names
+     the machine. The user has not judged either kind of drum by ear.
+   - `build/links.ts` had never read the sources of `data/toolkit/`, because it did not load those files. It does now.
 5. **History.** Year and place for all genres, prefilled and checked; scenes for the genres with the most links;
    people, labels and places with sources.
+
+   As built:
+   - `data/began.json` holds a year range, a place and a source for each genre whose sources give one: 577 with years, 516 with
+     places. The words come from the genre's article where it has one, and from the origin text otherwise. The year that a
+     script read is gone.
+   - 31 of 1,393 dated lineage links still put a child before its parent. The sources disagree there, and the About screen
+     says so.
+   - `data/scenes.json` holds 22 scenes with 429 facts. Los Angeles, 2006 to 2014, was written and left out, because its sources
+     cover one producer and one label.
 6. **Depth at scale.** The Make and History fields of the remaining genres in batches, best-sourced first; more
-   sounds (11 today); test takes once the user approves credits.
+   sounds; test takes once the user approves credits.
+
+   As built:
+   - 278 genres have events, people, labels, places or production facts from their own article. The other 479 have no article of
+     their own among the saved sources, and their Make and History fields stay short.
+   - Eight sounds joined, 19 in all. The player gained frequency modulation and a moving filter for chords.
+   - A script checked that each quote stands in its source. The second reader of section 5, step 6, did not run.
 
 ## 7. Risks
 

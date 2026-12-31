@@ -8,7 +8,9 @@ import bassVariations from "../data/toolkit/bass-variations.ts";
 import drumVariations from "../data/toolkit/drum-variations.ts";
 import structures from "../data/toolkit/structures.ts";
 import instruments from "../data/toolkit/instruments.ts";
-import { agrees, rangeOf, tempos, yearOf } from "./derive.ts";
+import sounds from "../data/toolkit/sounds.ts";
+import concepts from "../data/toolkit/concepts.ts";
+import { agrees, rangeOf, tempos } from "./derive.ts";
 
 const json = (name: string) => Bun.file(name).json();
 const text = (name: string) => Bun.file(name).text();
@@ -23,14 +25,18 @@ const wheel: any[] = (await json("genres.json")).map((x: any) => ({
   n: x.genre, p: x.prompt, f: FAMILIES[x.color], u: x.samples.map((s: string) => s.split("/").pop()),
 }));
 const inventory = (await json("data/inventory.json")).genres;
-const deep = await json("data/deep.json"); // events, people, labels, places and craft of the genres done to full depth
+const deep = await json("data/deep.json"); // events, people, labels, places and craft of the genres that an article covers
+// when and where each genre began, with its source: {from, to, where, cite, words}
+const began: Record<string, any> = await json("data/began.json");
 // the tempo facts of these name one song, a neighbour or a later strain, and not the genre itself
 const OTHER_TEMPO = ["Sophisti-pop", "Batidão romântico", "Hypnotic trance"];
+// one year to sort and to place a genre by: the middle of the range
+const middle = (b?: any) => (b?.from ? Math.floor((b.from + b.to) / 2) : 0);
 const entries: any[] = (await json("data/entries.json")).map((e: any) => {
   const { synonyms, sources: lists } = inventory.find((g: any) => g.name === e.name);
   const given = tempos(e.tempo), bpm = +(e.prompt.match(/(\d+)\s*bpm/i)?.[1] ?? 0);
   if (bpm && !agrees(bpm, given) && !OTHER_TEMPO.includes(e.name)) throw new Error(`${e.name}: the prompt says ${bpm} BPM, the sources ${given.map((r) => r.join(" to ")).join(", ")}`);
-  return { ...e, synonyms, lists, prompts: [], deep: deep.genres[e.name], range: rangeOf(bpm, given), year: yearOf(e.origin.map((f: any) => f[0]).join(" ")) };
+  return { ...e, synonyms, lists, prompts: [], deep: deep.genres[e.name], range: rangeOf(bpm, given), began: began[e.name], year: middle(began[e.name]) };
 });
 const clips = await json("data/clips.json");
 const mock = await json("data/mock.json");
@@ -48,7 +54,7 @@ for (const clip of clips) {
 }
 
 // A technique has notes and plays. An instrument has a `demo` technique in place of notes.
-const toolkit: any[] = [...chords, ...basslines, ...drums, ...structures, ...instruments];
+const toolkit: any[] = [...chords, ...basslines, ...drums, ...sounds, ...structures, ...instruments];
 const techniques: any[] = [...(await json("data/techniques.json")), ...toolkit];
 // the page lists the kinds of a section in this order
 const KINDS = ["Drop forms", "Song forms", "DJ tools and long grooves", "Open and slow forms", "Minor loops", "Major loops", "Seventh chords and jazz", "Modes, vamps and drones",
@@ -90,6 +96,10 @@ for (const [a, b, reason] of await json("data/links.json")) link(a, b, reason), 
 for (const t of toolkit) for (const [id, reason] of t.like ?? []) link(t.id, id, reason);
 for (const t of techniques) for (const [id] of t.similar) if (!byId.get(id).similar.some(([back]: string[]) => back === t.id)) link(id, t.id, "");
 
+// A scene lists the machines that its own text names.
+const scenes: any[] = await json("data/scenes.json");
+for (const s of scenes) s.gear = instruments.filter((t: any) => t.find?.test([s.summary, ...s.events.map((f: any) => f[1]), ...s.people.map((f: any) => f[1]), ...s.sound.map((f: any) => f[0])].join("\n"))).map((t: any) => t.id);
+
 // A genre lists the techniques it names, those that name it, and each instrument that its own text mentions.
 const genre = new Map<string, any>(entries.map((e: any) => [e.name, e]));
 for (const t of toolkit) {
@@ -120,6 +130,19 @@ for (const t of techniques) {
   names.add(t.name);
   for (const [fact, id] of [...t.facts, ...(t.heard ?? []).map((h: string[]) => [h[1], h[2]])]) if (id && !sources[id]) throw new Error(`${t.id}: no source ${id} for ${fact}`);
 }
+for (const c of concepts) {
+  if (names.has(c.name)) throw new Error(`${c.id}: the name ${c.name} is taken`);
+  names.add(c.name);
+  for (const id of c.see) if (!byId.has(id)) throw new Error(`${c.id}: no technique ${id}`);
+  for (const [fact, id, words] of c.facts) if (!sources[id] || !words) throw new Error(`${c.id}: no source or no words for ${fact}`);
+}
+for (const name of Object.keys(began)) if (!genre.has(name) || began[name].cite.some((id: string) => !sources[id])) throw new Error(`data/began.json: ${name}`);
+for (const s of scenes) {
+  if (names.has(s.name)) throw new Error(`scene ${s.id}: the name ${s.name} is taken`);
+  names.add(s.name);
+  for (const g of s.genres) if (!genre.has(g)) throw new Error(`scene ${s.id}: no genre ${g}`);
+  for (const fact of [...s.events, ...s.people, ...s.labels, ...s.places, ...s.sound]) if (!sources[fact.at(-2)] || !fact.at(-1)) throw new Error(`scene ${s.id}: no source for ${fact[0]}`);
+}
 for (const e of entries) if (e.clip && !clips.some((c: any) => c.id === e.clip)) throw new Error(`${e.name}: no clip ${e.clip}`);
 
 // the numbers of the status line. A verdict comes from data/review.json, which the page exports.
@@ -136,20 +159,21 @@ const coverage = Object.fromEntries(FIELDS.map((field) => {
   return [field, ["sourced", "template", "silent"].map((kind) => kinds.filter((k) => k === kind).length)];
 }));
 const known = (name: string) => byName.get(name.toLowerCase());
-const links = entries.flatMap((e) => e.from.map((name: string) => [e, known(name)])), early = links.filter(([e, p]) => p && e.year && p.year > e.year);
+const links = entries.flatMap((e) => e.from.map((name: string) => [e, known(name)])), early = links.filter(([e, p]) => p?.year && e.year && p.began.from > e.began.to);
 const quoted = [...entries.flatMap((e) => FIELDS.flatMap((f) => e[f])), ...Object.values<any>(deep.genres).flatMap((g) => Object.values<any>(g).flat())].filter((f: any) => typeof f.at(-1) === "string" && f.length > 2).length;
 const status = { coverage, early: early.length, dated: links.filter(([e, p]) => p?.year && e.year).length, outside: links.filter(([, p]) => !p).length, links: links.length, sources: Object.keys(sources).length };
 console.table(Object.fromEntries(Object.entries(coverage).map(([field, [sourced, template, silent]]) => [field, { sourced, template, silent }])));
 console.log(`${early.length} of ${status.dated} dated lineage links put the child before its parent. ${status.outside} of ${links.length} parents have no entry. ${quoted} facts hold their supporting words.`);
 
-const data = { measured, loudness, review, status, short, entries, clips, mock, soundNotes: await json("data/sound-notes.json"), techniques, sources, peaks: await json("data/peaks.json") };
+const data = { concepts, scenes, kit: await json("data/kit-808.json"), measured, loudness, review, status, short, entries, clips, mock, soundNotes: await json("data/sound-notes.json"), techniques, sources, peaks: await json("data/peaks.json") };
 const parts: Record<string, string> = {
   "/*DATA*/": JSON.stringify(data).replaceAll("</", "<\\/"),
   "/*PLAYER*/": await text("build/player.js"),
   "/*SCREENS*/": await text("build/screens.js"),
+  "/*FIGURES*/": await text("build/figures.js"),
   "/*APP*/": await text("build/app.js"),
   "/*FONT*/": Buffer.from(await Bun.file("build/overpass.woff2").arrayBuffer()).toString("base64"),
 };
-const page = (await text("build/page.html")).replace(/\/\*(?:DATA|PLAYER|SCREENS|APP|FONT)\*\//g, (slot) => parts[slot]);
+const page = (await text("build/page.html")).replace(/\/\*(?:DATA|PLAYER|SCREENS|FIGURES|APP|FONT)\*\//g, (slot) => parts[slot]);
 await Bun.write("site/index.html", page);
 console.log(`site/index.html: ${page.length} characters`);

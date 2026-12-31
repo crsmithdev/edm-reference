@@ -17,7 +17,7 @@ const PITCH: Record<string, string> = { kick: "kick", snare: "snare", ghost: "sn
 const SOUND: Record<string, any> = { shaker: { sound: "shaker" }, crash: { sound: "crash" }, cowbell: { sound: "cowbell" }, perc: { sound: "tom" } };
 function drums({ sum, genres, facts, grid, swing = 0, voices = {}, more = {}, bars = 1, heard = [], recipe, drive, ...s }: Spec) {
   const parts = { ...Object.fromEntries(Object.entries(grid).map(([name, steps]) => [name, beat(steps, name, { swing: name === "kick" ? 0 : swing })])), ...more };
-  return { ...s, tab: "drums", bars, heard, summary: sum, genres: genres.split(", "), recipe: [["Tempo", `${s.bpm} BPM.`], ...recipe], facts: [...facts, ["The steps are a template written for this reference.", null]], tested: false,
+  return { ...s, tab: "drums", bars, heard, summary: sum, genres: genres.split(", "), recipe: [["Tempo", "{bpm} BPM."], ...recipe], facts: [...facts, ["The steps are a template written for this reference.", null]], tested: false,
     voices: Object.fromEntries(Object.keys({ ...parts, ...voices }).map((name) => [name, { ...(SOUND[name] ?? {}), ...(drive && name === "kick" ? { drive } : {}), ...(voices[name] ?? {}) }])), parts };
 }
 /** hits, plus digits: 1 to 9 set a velocity of 14 times the digit, for accents between a ghost and a full hit. */

@@ -2,6 +2,10 @@
 // Slow, and it loads other people's servers: run it by hand, before a release. Run: bun build/links.ts
 // It writes data/link-check.json: the sources that do not answer, those that refuse a script, and the words that are gone.
 import { sources as toolkitSources } from "./patterns.ts";
+import sounds from "../data/toolkit/sounds.ts";
+import concepts from "../data/toolkit/concepts.ts";
+// each toolkit file adds its sources when it loads
+for (const file of ["chords", "basslines", "drums", "structures", "instruments"]) await import(`../data/toolkit/${file}.ts`);
 
 const json = (name: string) => Bun.file(name).json();
 const deep = await json("data/deep.json"), entries = await json("data/entries.json");
@@ -9,6 +13,9 @@ const sources: Record<string, { url: string }> = { ...(await json("data/sources.
 const words = new Map<string, Set<string>>();
 const quote = (source: string, text?: string) => text && (words.get(source) ?? words.set(source, new Set()).get(source)!).add(text);
 for (const e of entries) for (const field of ["definition", "origin", "tempo", "groove", "palette"]) for (const [, ids, text] of e[field]) quote(ids[0], text);
+for (const { cite, words } of Object.values<any>(await json("data/began.json"))) quote(cite[0], words);
+for (const s of await json("data/scenes.json")) for (const fact of [...s.events, ...s.people, ...s.labels, ...s.places, ...s.sound]) quote(fact.at(-2), fact.at(-1));
+for (const c of [...concepts, ...sounds]) for (const [, source, text] of c.facts) quote(source, text);
 for (const g of Object.values<any>(deep.genres)) for (const fact of Object.values<any>(g).flat()) quote(fact.at(-2), fact.at(-1));
 
 const plain = (html: string) => html.replace(/<(script|style)\b.*?<\/\1>/gs, " ").replace(/<[^>]+>/g, "").replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))

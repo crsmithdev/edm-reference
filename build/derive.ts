@@ -1,12 +1,5 @@
-// What a script reads out of the facts: the year and the tempo of a genre. Nobody has checked these values.
+// What a script reads out of the facts: the tempo of a genre. Nobody has checked these values.
 export type Fact = [text: string, sources: string[], words?: string];
-
-const DECADE: Record<string, number> = { early: 1, mid: 5, middle: 5, late: 8 };
-/** The first year that a text names. A decade gives a year inside it, by "early", "mid" or "late". 0 for none. */
-export function yearOf(text: string) {
-  const m = text.match(/\b(early|mid|middle|late)?[- ]?(?:to[- ](?:early|mid|late)[- ])?(1[89]\d\d|20[0-2]\d)(s)?\b/i);
-  return m ? +m[2] + (m[3] ? (DECADE[(m[1] ?? "").toLowerCase()] ?? 3) : 0) : 0;
-}
 
 /** Each tempo that a sourced fact gives, as [lowest, highest]. "Above 150" and "up to 150" leave one end open. */
 export function tempos(facts: Fact[]) {

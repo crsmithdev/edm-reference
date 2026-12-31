@@ -18,7 +18,7 @@ const four = (n = 1) => repeat(hits("X...X...X...X...", "kick"), n), claps = (n 
 type Spec = { id: string; name: string; kind: string; bpm: number; bars?: number; sum: string; words: string; facts: [string, string | null][]; recipe: [string, string][]; heard?: [string, string, string][];
   genres: string; like: [string, string][]; voices: Record<string, any>; parts: Record<string, Note[]> };
 const bassline = ({ sum, genres, facts, bars = 1, heard = [], recipe, ...s }: Spec) => ({
-  ...s, tab: "basslines", bars, heard, summary: sum, genres: genres.split(", "), recipe: [["Tempo", `${s.bpm} BPM.`], ...recipe], facts: [...facts, ["The notes are a template written for this reference.", null]], tested: false,
+  ...s, tab: "basslines", bars, heard, summary: sum, genres: genres.split(", "), recipe: [["Tempo", "{bpm} BPM."], ...recipe], facts: [...facts, ["The notes are a template written for this reference.", null]], tested: false,
 });
 
 export default [

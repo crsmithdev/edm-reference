@@ -96,11 +96,11 @@ function play(tech, fromBar, loop, onEnd) {
   }
   // the level falls on every beat and climbs back, as under a sidechained compressor
   function duck(name, v, at, start, length) {
-    const { mix } = bus(name, v), beat = 4 * step;
+    const { mix } = bus(name, v), beat = 4 * step, { to = 0.08, release = 0.75 } = v.duck;
     for (let t = at - (start % 4) * step; t < at + length; t += beat) {
       if (t < at - 0.001) continue;
-      mix.gain.setValueAtTime(0.08, t);
-      mix.gain.linearRampToValueAtTime(1, t + beat * 0.75);
+      mix.gain.setValueAtTime(to, t);
+      mix.gain.linearRampToValueAtTime(1, t + beat * release);
     }
   }
   const env = (at, peak, decay, to) => {
@@ -119,9 +119,9 @@ function play(tech, fromBar, loop, onEnd) {
     const source = node("createBufferSource", { buffer: noise }, node("createBiquadFilter", { type: filter, frequency: freq }, env(at, peak, length, to)));
     source.start(at, Math.random() * 0.5, length);
   };
-  // A drum takes the time, the loudness, where to play, the pitch and the length of the note in seconds.
+  // A drum takes the time, the loudness, where to play, the pitch, the length of the note in seconds and its voice.
   const drum = {
-    kick: (at, v, to) => tone("sine", 150, at, 0.35, env(at, v, 0.35, to)).frequency.exponentialRampToValueAtTime(45, at + 0.1),
+    kick: (at, v, to, pitch, length, { tune = 45 }) => tone("sine", 150, at, 0.35, env(at, v, 0.35, to)).frequency.exponentialRampToValueAtTime(tune, at + 0.1),
     hardkick: (at, v, to, pitch, length) => tone("sine", hz(pitch) * 6, at, length, env(at, v, length * 1.5, to)).frequency.exponentialRampToValueAtTime(hz(pitch), at + 0.06),
     // written at MIDI pitch 38; another pitch tunes the drum, as in a roll that climbs
     snare: (at, v, to, pitch) => { const tune = 2 ** ((pitch - 38) / 12); hiss(at, 0.16, "bandpass", 1800 * tune, v, to); tone("triangle", 185 * tune, at, 0.1, env(at, v * 0.5, 0.1, to)); },
@@ -160,6 +160,20 @@ function play(tech, fromBar, loop, onEnd) {
     },
   };
   drum.roll = drum.snare;
+  /** Plays a recorded drum of the TR-808. A tuned drum changes its speed, as a sampler does. */
+  function sampled(sound, at, v, to, pitch, { tune = 50 }) {
+    const { buffer, level, base } = sampled.kit[sound];
+    const rate = { kick: tune / 50, snare: 2 ** ((pitch - 38) / 12), tom: hz(pitch) / base, cowbell: pitch === 56 ? 1 : hz(pitch) / base }[sound] ?? 1;
+    const source = node("createBufferSource", { buffer, playbackRate: Math.max(0.4, Math.min(3, rate)) }, node("createGain", { gain: v * level }, to));
+    source.start(at);
+  }
+  // each sound: its level beside the synthesized one, and the pitch in Hz of the recording
+  if (tech.kit) sampled.kit = play.kit ??= Object.fromEntries(Object.entries({ kick: [1.3], snare: [1.4], clap: [1], rim: [0.6], hat: [0.8], ohat: [0.6], crash: [0.4], shaker: [0.35], cowbell: [0.5, 540], tom: [1, 135] }).map(([name, [level, base]]) => {
+    const [rate, text] = D.kit.sounds[name], bytes = Uint8Array.from(atob(text), (c) => c.charCodeAt(0)), pcm = new Int16Array(bytes.buffer);
+    const buffer = ctx.createBuffer(1, pcm.length, rate);
+    buffer.copyToChannel(Float32Array.from(pcm, (x) => x / 32768), 0);
+    return [name, { buffer, level, base }];
+  }));
 
   // A mono synth voice keeps its oscillators running and shapes each note with the gate and the filter.
   const mono = {};
@@ -210,7 +224,7 @@ function play(tech, fromBar, loop, onEnd) {
     const soft = v.sound === "pad";
     const count = v.oscillators ?? 1, octaves = v.octaves ?? [0];
     const attack = v.attack ?? (soft ? 0.15 : 0.005);
-    const gain = node("createGain", { gain: 0 }, node("createBiquadFilter", { type: "lowpass", frequency: v.cutoff, Q: v.resonance ?? 0 }, bus(name, v).input));
+    const filter = node("createBiquadFilter", { type: "lowpass", frequency: v.cutoff, Q: v.resonance ?? 0 }, bus(name, v).input), gain = node("createGain", { gain: 0 }, filter);
     const level = (vel / 127) * (soft ? 0.09 : 0.2) / Math.sqrt(count * octaves.length);
     gain.gain.setValueAtTime(0, at);
     gain.gain.linearRampToValueAtTime(level, at + attack);
@@ -218,10 +232,18 @@ function play(tech, fromBar, loop, onEnd) {
     if (v.pluck) gain.gain.setTargetAtTime(0, at + attack, v.pluck / 3);
     else gain.gain.setTargetAtTime(0, at + length * 0.9, soft ? 0.12 : 0.03);
     if (v.duck) duck(name, v, at, start, length);
+    const last = (v.pluck ?? length) + 0.5;
+    // the same oscillator on the cutoff as in a mono voice, but it starts again with each note
+    if (v.wobble) tone("sine", 1 / (v.wobble * step), at, last, node("createGain", { gain: v.depth }, filter.frequency));
     for (const octave of octaves)
       for (let i = 0; i < count; i++) {
-        const o = tone(v.wave ?? "sawtooth", hz(pitch + octave), at, (v.pluck ?? length) + 0.5, gain);
+        const o = tone(v.wave ?? "sawtooth", hz(pitch + octave), at, last, gain);
         o.detune.value = count > 1 ? v.detune * ((2 * i) / (count - 1) - 1) : 0;
+        // frequency modulation: a sine at v.ratio times the pitch bends it by v.index times its own frequency, and fades first
+        if (v.index) {
+          const freq = hz(pitch + octave) * v.ratio;
+          tone("sine", freq, at, last, env(at, freq * v.index * (vel / 100), (v.pluck ?? length) * 0.5, o.frequency));
+        }
         // v.bend is the distance in semitones that the pitch starts from
         if (v.bend) {
           o.frequency.setValueAtTime(hz(pitch + octave + v.bend), at);
@@ -244,8 +266,9 @@ function play(tech, fromBar, loop, onEnd) {
       if (at > soon) return;
       if (tech.muted?.has(e.name)) { i++; continue; } // a layer of a sketch can be switched off while it plays
       const v = tech.voices[e.name];
-      const hit = drum[v.sound ?? e.name];
-      if (hit) hit(at, (e.note[3] / 127) ** 1.5, bus(e.name, v).input, e.note[2], e.note[1] * step);
+      const sound = v.sound ?? (e.name === "roll" ? "snare" : e.name), hit = drum[sound], loud = (e.note[3] / 127) ** 1.5;
+      if (sampled.kit?.[sound]) sampled(sound, at, loud, bus(e.name, v).input, e.note[2], v);
+      else if (hit) hit(at, loud, bus(e.name, v).input, e.note[2], e.note[1] * step, v);
       else if (v.mono || v.sound === "acid" || v.sound === "reese" || v.sound === "saw" && v.oscillators === 1) playMono(e.name, v, e, at);
       else playPoly(e.name, v, e.note, at);
       i++;
