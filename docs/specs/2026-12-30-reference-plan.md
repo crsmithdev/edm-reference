@@ -202,7 +202,7 @@ Added by the user at the review:
      rewritten. The longest runs that remain are names, dates and lists.
    - `bun build/links.ts` checks the links and the quotes. It runs by hand, not on every build, because it loads other
      people's servers.
-   - Not done from section 5: the ids of step 1 and the second reader of step 6.
+   - Not done from section 5: the ids of step 1. Milestone 6 records the second reader of step 6.
 4. **Recipes with live values, and Concepts.** Dials on recipe lines, the filter curve, and the first concepts:
    about twelve, chosen from the struggles that the research ranks first (arrangement, kick and bass, loudness,
    swing, filters, delay, sidechain).
@@ -232,7 +232,10 @@ Added by the user at the review:
    - 278 genres have events, people, labels, places or production facts from their own article. The other 479 have no article of
      their own among the saved sources, and their Make and History fields stay short.
    - Eight sounds joined, 19 in all. The player gained frequency modulation and a moving filter for chords.
-   - A script checked that each quote stands in its source. The second reader of section 5, step 6, did not run.
+   - A script checked that each quote stands in its source.
+   - The second reader of section 5, step 6, read 90 random facts of the 3,418 with a quote, beside the source and not
+     blind to the claim. The source supported 83. The other 7 said more than the source and were corrected. The sample
+     left out Bandcamp, YouTube and the Free Music Archive. The user has not set the pass mark.
 
 ## 7. Risks
 
