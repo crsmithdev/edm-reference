@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Reference plan: mock screens</title>
+<link rel="stylesheet" href="core.css">
+<style>
+body{display:block;overflow:auto;background:var(--page)}
+main{max-width:860px;margin:0 auto;padding:34px 26px 60px}
+h1{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1}h1+p{font-size:17px;margin:10px 0 0;max-width:62ch}
+h2{font-size:19px;font-weight:800;margin:34px 0 8px}
+.go{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:9px 22px}.go a{font-weight:700}.go dd{color:var(--soft)}
+.marks{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;align-items:baseline}.marks dd{color:var(--soft)}
+kbd{margin-right:2px}.keys{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--soft)}
+#miss{background:var(--lift);border-radius:12px;padding:12px 16px;margin-top:18px}
+@media(max-width:700px){.go{grid-template-columns:1fr;gap:2px}.go dd{margin-bottom:10px}main{padding:20px 16px 40px}}
+</style>
+</head>
+<body>
+<main>
+<h1>An atlas you can play</h1>
+<p>Mock screens for the plan in <code>docs/specs/2026-12-30-reference-plan.md</code>. They run on the real data of the repository: 760 genres, 154 patterns, 57 instruments and the 939 names of Suno’s wheel.</p>
+<p id="miss" hidden><b>The data file is missing.</b> Run <code>bun docs/mocks/reference/build.ts</code> from the repository root. It writes <code>data.js</code> and the font next to this page.</p>
+
+<h2>Screens</h2>
+<dl class="go">
+<dt><a href="app.html#entry=Acid%20house">Find and read</a></dt><dd>The list with tempo on one scale, a groove print per genre and filters. The entry has one line of facts and four lenses.</dd>
+<dt><a href="app.html#entry=Acid%20house&lens=make">Make lens and sketch</a></dt><dd>The toolkit of a genre played together in its tempo and key. Switch a layer off, choose another pattern, take the MIDI. Then seven steps from tempo to loudness.</dd>
+<dt><a href="app.html#entry=Acid%20house&lens=history">History lens</a></dt><dd>Dated events with the words of the source behind each number, next to the years that the data already holds.</dd>
+<dt><a href="app.html#entry=Acid%20house&lens=relations">Relations lens</a></dt><dd>Lineage both ways, the genres to compare with, and the entries that name this one.</dd>
+<dt><a href="app.html#entry=Dubstep&lens=make&wide">A genre with no sample content</a></dt><dd>Dubstep at full width. It shows what every one of the 760 entries gets from the data alone, and where a planned field is still empty.</dd>
+<dt><a href="app.html#entry=303%20acid%20line">Recipe with live values</a></dt><dd>Each number of a recipe is a control. The sentence, the filter curve and the sound follow it. Try “Sweep the cutoff”.</dd>
+<dt><a href="compare.html#Acid%20house|Acid%20techno|Acid%20trance">Compare</a></dt><dd>What three genres share is said once. What differs is drawn on one scale. Keys 1 to 3 switch the clip.</dd>
+<dt><a href="map.html#Acid%20house">Map</a></dt><dd>Every genre by year and tempo. A click draws where a genre came from and what it led to.</dd>
+<dt><a href="app.html#entry=Swing">Concept: swing</a></dt><dd>A new kind of entry: one figure to try, what to listen for, and what the sources say.</dd>
+<dt><a href="app.html#entry=Cutoff%20and%20resonance">Concept: cutoff and resonance</a></dt><dd>The same, for the filter. It also shows two sources that disagree.</dd>
+<dt><a href="app.html#entry=Chicago%2C%201979%20to%201988">Scene: Chicago</a></dt><dd>A new kind of entry: a place and a period, with its events, people, labels, clubs and machines.</dd>
+<dt><a href="app.html#entry=Acid%20house&bench">Workbench</a></dt><dd>The blend bar opened: the prompt, the blend as a playable sketch, and delay times and pitches at its tempo and key.</dd>
+</dl>
+
+<h2>What is real</h2>
+<dl class="marks">
+<dt><span class="tag">Repository data</span></dt><dd>Every list, entry, pattern, clip, prompt and source number. The tempo band, the groove print, the year and “led to” are derived from that data by rules that the screens name.</dd>
+<dt><span class="tag">Sample content</span></dt><dd>The history of acid house, three concepts, two scenes and the measured sections and loudness. Each fact was read on its source on 2026-12-30, and its number opens the page at the supporting words.</dd>
+<dt><span class="tag">Template</span></dt><dd>Written for this reference and not sourced, as on the present page: bar counts, steps, most groove and palette lines, and the sketch.</dd>
+<dt><span class="tag plan">Planned</span></dt><dd>A dashed outline marks a field that the plan adds and that holds nothing yet.</dd>
+</dl>
+
+<h2>Keys on the list screen</h2>
+<p class="keys"><span><kbd>/</kbd> search</span><span><kbd>↑</kbd><kbd>↓</kbd> next entry</span><span><kbd>1</kbd> to <kbd>4</kbd> lens</span><span><kbd>Space</kbd> play</span><span><kbd>s</kbd> sketch</span><span><kbd>a</kbd> add to blend</span><span>type “acid house vs techno” to compare</span></p>
+
+<h2>Clips</h2>
+<p class="note">The clips stay out of the repository. The screens look for them in <code>site/clips/</code>, three folders up. One constant, <code>CLIPS</code> in <code>core.js</code>, holds that path. Patterns and sketches need no files.</p>
+</main>
+<script>try{document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark')}catch{document.documentElement.dataset.theme='dark'}</script>
+<script src="data.js" onerror="document.getElementById('miss').hidden=false"></script>
+</body>
+</html>

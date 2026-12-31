@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Reference: find and read</title>
+<link rel="stylesheet" href="core.css">
+<style>
+.verdict{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}.verdict .btn[aria-pressed=true]{background:var(--acc);color:var(--onacc)}
+.swing{display:block;width:100%;max-width:520px;margin-top:8px}.swing rect{fill:var(--l,var(--acc))}.swing .was{fill:none;stroke:var(--mute);stroke-width:1;opacity:.8}.swing text{font-size:11px;fill:var(--soft)}.swing line{stroke:var(--line)}
+:root:not([data-theme=dark]) .swing rect:not(.was){fill:oklch(from var(--l,var(--acc)) .6 calc(c*1.3) h)}
+.vs{display:grid;grid-template-columns:32px 23px minmax(0,1fr) auto;gap:0 8px;align-items:center;height:40px;padding:0 10px 0 6px;font-weight:700;text-decoration:none;background:color-mix(in srgb,var(--acc) 14%,var(--page))}.vs:hover{background:color-mix(in srgb,var(--acc) 24%,var(--page));color:inherit}.vs .i{margin:auto}
+.who2{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:5px 16px}.who2 dt{font-weight:700}
+@media(max-width:900px){.tempo{display:block}.tempo .rule{display:none}.who2{grid-template-columns:1fr;gap:0}.who2 dd{margin-bottom:8px}#tomap{order:2}}
+</style>
+</head>
+<body class="app">
+<header id="deck" aria-label="Player"></header>
+<div id="bar">
+<nav id="tabs" aria-label="Sections"></nav>
+<a class="btn sm" id="tomap" href="map.html" title="All genres by year and tempo"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="5" cy="14" r="1.6"/><circle cx="10" cy="6" r="1.6"/><circle cx="15.5" cy="11" r="1.6"/><path d="M6 12.6l3-5.2M11.4 7l2.9 2.9"/></svg>Map</a>
+<label class="field search"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5"/><path d="M13 13l4 4"/></svg><input id="q" type="search" placeholder="Search everything" aria-label="Search" autocomplete="off"><kbd>/</kbd></label>
+</div>
+<nav id="groups" aria-label="Groups"></nav>
+<section id="table" aria-label="Results"></section>
+<main id="entry" tabindex="-1"></main>
+<section id="blend" aria-label="Blend and workbench"></section>
+<script>try{document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark')}catch{document.documentElement.dataset.theme='dark'}</script>
+<script src="data.js"></script>
+<script src="extra.js"></script>
+<script src="core.js"></script>
+<script>
+// The list and the entry. It follows build/app.js; the lenses, the sketch, the dials, the filters and the two new sections are new.
+const PAGE={open:n=>open(n)};
+
+/* ---------- the list ---------- */
+function results(group=S.group){
+ const q=key(S.q),words=q.split(/\s+/).filter(Boolean),found=all.filter(x=>(!S.lo||x.bpm>=S.lo)&&(!S.hi||x.bpm&&x.bpm<=S.hi)&&words.every(w=>x.hay.includes(w)));
+ S.found=found;
+ const tab=words.length?S.scope:S.tab,genre=x=>x.tab!='genres'||(!S.heard||x.clip)&&(!S.feel||x.feel==S.feel)&&(!S.era||era(x.year)==S.era);
+ const r=found.filter(x=>(!tab||x.tab==tab)&&(!group||x.g==group)&&genre(x));
+ const name=(a,b)=>a.n.localeCompare(b.n),num=y=>+(String(y).match(/\d{4}/)||[9999])[0];
+ const by={name,bpm:(a,b)=>(a.bpm||999)-(b.bpm||999)||name(a,b),key:(a,b)=>(a.k||'~').localeCompare(b.k||'~')||a.bpm-b.bpm,group:(a,b)=>a.g.localeCompare(b.g)||a.bpm-b.bpm,feel:(a,b)=>(a.feel||'~').localeCompare(b.feel||'~')||a.bpm-b.bpm,year:(a,b)=>num(a.year??a.tech?.year??a.scene?.years[0])-num(b.year??b.tech?.year??b.scene?.years[0])||name(a,b)};
+ if(S.sort){r.sort(by[S.sort]);if(S.desc)r.reverse()}
+ else if(words.length){const rank=x=>(key(x.n)==q?8:0)+(key(x.n).startsWith(q)?4:0)+(key(x.n).includes(q)?2:0)+(x.tab!='wheel'?1:0);r.sort((a,b)=>rank(b)-rank(a))}
+ else if(['genres','wheel'].includes(tab))r.sort(name);
+ return r}
+const COL={ // the parts of a row: [heading, sort key, class, cell]
+ play:['','','',x=>playBtn(x)],bul:['','','',bullet],name:['Name','name','',x=>`<b>${esc(x.n)}</b>`],bpm:['BPM','bpm','num',x=>`<span class="num">${x.bpm||''}</span>`],key:['Key','key','lg',x=>`<span class="lg">${x.k}</span>`],
+ tempo:['BPM','bpm','',x=>`<span class="tempo"><i>${x.bpm}</i>${ruler(x)}</span>`],beat:['Groove','feel','lg',x=>`<span class="pre lg ${x.lent?'borrowed':''}" style="--l:${mark(x)[1]}" title="${x.beat?esc(`${x.feel}: ${x.beat.name}${x.lent?', common in the family':''}`):''}">${x.beat?fingerprint(x.beat):''}</span>`],since:['Since','year','lg num',x=>`<span class="lg num">${x.year||''}</span>`],
+ group:['Family','group','lg',x=>`<span class="lg">${esc(x.tech||x.concept||x.scene?TAB[x.tab][1]:x.g)}</span>`],art:['','','lg',x=>`<span class="pre lg" style="--l:${mark(x)[1]}">${thumb(x)}</span>`],
+ prompt:['Prompt','','lg',x=>`<span class="lg">${esc(x.p)}</span>`],roman:['Chords','','lg',x=>`<span class="lg">${x.tech.harmony.list.map(c=>esc(c[0])).join(' ')}</span>`],by:['Maker','','lg',x=>`<span class="lg">${esc(x.tech.by)}</span>`],year:['Year','year','lg',x=>`<span class="lg">${esc(x.tech.year)}</span>`],
+ kind:['About','','lg',x=>`<span class="lg">${esc(x.concept.summary)}</span>`],place:['Place','','lg',x=>`<span class="lg">${esc(x.scene.place)}</span>`],years:['Years','year','',x=>`<span>${x.scene.years.join(' to ')}</span>`],add:['','','',x=>x.p?addBtn(x):'<span></span>']};
+const PATTERN=['play name bpm art add','32px minmax(0,1fr) 44px 150px 32px'];
+const VIEW={genres:['play bul name tempo beat since add','32px 23px minmax(96px,1fr) 100px 86px 40px 32px'],wheel:['bul name bpm prompt add','23px minmax(0,1fr) 40px minmax(0,1.1fr) 32px'],structures:PATTERN,basslines:PATTERN,drums:PATTERN,sounds:PATTERN,
+ chords:['play name roman key bpm add','32px minmax(0,1fr) minmax(0,1fr) 36px 40px 32px'],instruments:['play name by year add','32px minmax(0,1.4fr) minmax(0,1fr) 112px 32px'],concepts:['name kind add','minmax(0,1fr) minmax(0,1.4fr) 32px'],scenes:['name place years','minmax(0,1fr) minmax(0,1.2fr) 96px'],'':['play bul name bpm key group add','32px 23px minmax(0,1fr) 40px 40px 120px 32px']};
+const SMALL={play:'38px',bul:'23px',name:'minmax(0,1fr)',bpm:'36px',tempo:'36px',years:'96px',add:'38px'};
+const FEELS=['Four-on-the-floor','Broken beat','Half-time'],ERAS=['1970s','1980s','1990s','2000s','2010s','2020s'];
+const tabNow=()=>key(S.q)?S.scope:S.tab,grouped=()=>!key(S.q)&&!S.sort&&!['genres','wheel'].includes(S.tab);
+/** A search of the form "a vs b" offers the comparison of the two genres it names best. */
+function versus(){
+ const m=S.q.match(/^(.+?)\s+vs\.?\s+(.+)$/i),best=s=>genres.filter(x=>key(x.n).includes(key(s))).sort((a,b)=>a.n.length-b.n.length)[0],pair=m&&[best(m[1]),best(m[2])];
+ return pair?.[0]&&pair[1]?`<a class="vs" href="compare.html#${pair.map(x=>encodeURIComponent(x.n)).join('|')}">${ICON.pair}${bullet(pair[0])}<span>Compare ${esc(pair[0].n)} and ${esc(pair[1].n)}</span><span class="note">Enter</span></a>`:''}
+function drawRows(){
+ const tab=tabNow(),names=VIEW[tab][0].split(' '),on=S.lo||S.hi||S.heard||S.feel||S.era;
+ S.rows=results();
+ const row=x=>`<div class="tr ${x.n==S.cur?'at':''}" data-row="${esc(x.n)}">${names.map(c=>COL[c][3](x)).join('')}</div>`;
+ $('#rows').innerHTML=versus()+((grouped()?[...Map.groupBy(S.rows,x=>x.g)].map(([g,xs])=>`<h3 class="group">${esc(g)}<small>${xs.length}</small></h3>${xs.map(row).join('')}`):S.rows.map(row)).join('')||'<div class="empty">Nothing matches. <button class="link" data-reset>Clear the search and filters</button></div>');
+ const count=$('.count');if(count)count.innerHTML=`${S.rows.length} ${S.rows.length==1?'genre':'genres'}${on?'<button class="link" data-reset>Clear filters</button>':''}`;
+ const head=$('.hd [data-sort=name]');if(head)head.firstChild.textContent=`Name (${S.rows.length})`;
+ for(const c of $$('.filt .chip'))c.classList.toggle('on',!!(c.dataset.f=='bpm'?S.lo||S.hi:S[c.dataset.f]))}
+function drawGroups(){
+ const q=key(S.q),tab=tabNow(),every=results(''),sets=[...Map.groupBy(every,x=>x.g)];if(q||['genres','wheel'].includes(tab))sets.sort((a,b)=>b[1].length-a[1].length);
+ drawTabs(tab,q&&Object.fromEntries(TABS.map(([id])=>[id,S.found.filter(x=>x.tab==id).length])));
+ $('#groups').innerHTML=`<button class="plain" data-group="" aria-pressed="${!S.group}"><span>All</span><small>${every.length}</small></button>`+sets.map(([g,xs])=>{const fam=xs[0].full||xs[0].u||q;return `<button data-group="${esc(g)}" aria-pressed="${S.group==g}">${fam?bullet(xs[0]):''}<span ${fam?'':'style="padding-left:8px"'}>${esc(g)}</span><small>${xs.length}</small></button>`}).join('')}
+function list(){
+ const q=key(S.q),tab=tabNow(),[cols,widths]=VIEW[tab],names=cols.split(' '),filt=tab=='genres'&&!q;
+ const opt=(a,v)=>`<option value="">Any</option>${a.map(o=>`<option ${o==v?'selected':''}>${o}</option>`).join('')}`;
+ const head=names.map(c=>{const [l,s,cl]=COL[c];return s?`<button class="${cl}" data-sort="${s}" aria-pressed="${S.sort==s}">${l}${S.sort==s?ICON.up.replace('"i"',`"i ${S.desc?'dn':''}"`):''}</button>`:`<span class="${cl}">${l}</span>`}).join('');
+ $('#table').style.cssText=`--cols:${widths};--small:${names.filter(c=>SMALL[c]).map(c=>SMALL[c]).join(' ')};--top:${filt?38:0}px`;
+ $('#table').innerHTML=`${filt?`<div class="filt"><span class="count"></span>
+ <label class="chip" data-f="bpm"><input id="lo" inputmode="numeric" placeholder="60" aria-label="Lowest BPM" maxlength="3" value="${S.lo||''}">to<input id="hi" inputmode="numeric" placeholder="200" aria-label="Highest BPM" maxlength="3" value="${S.hi||''}">BPM</label>
+ <label class="chip" data-f="feel">Groove<select id="feel" aria-label="Groove">${opt(FEELS,S.feel)}</select></label>
+ <label class="chip" data-f="era">Since<select id="era" aria-label="Decade of origin">${opt(ERAS,S.era)}</select></label>
+ <label class="chip" data-f="heard"><input id="heard" type="checkbox" ${S.heard?'checked':''}>Clip</label></div>`:''}<div class="tr hd">${head}</div><div id="rows"></div>`;
+ drawGroups();drawRows()}
+
+/* ---------- sources ---------- */
+const src=id=>X.sources[id]?{title:X.sources[id][0],url:X.sources[id][1]}:D.sources[id];
+/** A source gets its number at its first use. A use can open the page at the words that support the fact. */
+function citer(){
+ const ids=[];
+ return [ids,(s,words)=>{const ss=[].concat(s||[]);return ss.length?`<cite>${ss.map(s=>{if(!ids.includes(s))ids.push(s);return `<a href="${esc(src(s).url+(words?'#:~:text='+encodeURIComponent(words).replace(/-/g,'%2D'):''))}" target="_blank" rel="noopener" title="${esc(src(s).title)}">${ids.indexOf(s)+1}</a>`}).join('')}</cite>`:''}]}
+const sourced=(ids,r)=>ids.length?[...r,['Sources',`<ol>${ids.map(s=>`<li>${out(src(s).url,src(s).title)}</li>`).join('')}</ol>`]]:r;
+const facts=(a,cite,bare='')=>a.map(([t,s])=>`<p>${esc(t)}${s.length?cite(s):bare}</p>`).join(''),TEMPLATE=' <span class="tag">Template</span>';
+const said=(a,cite)=>bullets(a.map(([t,s,w])=>esc(t)+cite(s,w))),who=(a,cite)=>`<dl class="who2">${a.map(([n,t,s,w])=>`<dt>${byName.has(n)?link(n):esc(n)}</dt><dd>${esc(t)}${cite(s,w)}</dd>`).join('')}</dl>`;
+const planned=t=>`<p class="planned"><b>Planned.</b> ${t}</p>`;
+const events=(a,cite)=>`<ol class="tl">${a.map(([y,t,s,w,own])=>`<li class="${own?'own':''}"><time>${y}</time><span>${own?t:esc(t)+cite(s,w)}</span></li>`).join('')}</ol>`;
+
+/* ---------- a genre, read four ways ---------- */
+const LENS=[['sound','Sound'],['make','Make'],['history','History'],['relations','Relations']];
+function soundLens(x,cite){
+ const e=x.full,c=clips.get(e.clip),onWheel=D.wheel.filter(w=>items(w.p).some(t=>fullByKey.get(key(t))==e.name)),heard=(store('heard')||{})[e.clip];
+ return [['What it is',facts(e.definition,cite)],
+  ['Suno prompt',`<p class="prompt">${esc(e.prompt)} <span class="tag">${e.tested?'Tested':'Untested'} prompt</span></p>${onWheel.length?note(`Named in the prompts of Suno’s wheel: ${onWheel.map(w=>link(w.n)).join(', ')}`):''}`],
+  ['Character',kv([['Tempo',facts(e.tempo,cite)],['Groove',facts(e.groove,cite,TEMPLATE)],['Palette',facts(e.palette,cite,TEMPLATE)]])],
+  ['Listen',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}. ${esc(c.evidence)}`)}
+   <div class="verdict" data-heard="${c.id}"><span class="tag">${heard?`Heard: ${heard=='fits'?'it fits':'it does not fit'}`:'Unheard'}</span><button class="btn sm" data-verdict="fits" aria-pressed="${heard=='fits'}">Fits the genre</button><button class="btn sm" data-verdict="off" aria-pressed="${heard=='off'}">Does not fit</button><span class="note">Your verdict stays in this browser.</span></div>`:note(esc(e.clipNote||'No clip is saved for this genre.'))],
+  ['Reference tracks',bullets(e.references.map(t=>`<b>${out(t.url,`${t.artist}: ${t.title}`)}</b>${t.year?`, ${t.year}`:''}${t.origin?' <span class="tag">Landmark</span>':''}<br>${esc(t.why)}${cite(t.cite)}`))+note(`Copyrighted records, linked and not copied. Each link opens at the start. ${esc(e.refNote||'')}`)]]}
+// a genre with no measured row of its own takes the row of its family's main style, and says so
+const measured=(table,x)=>table[x.n]?[table[x.n],'']:table[x.g]?[table[x.g],x.g]:null;
+function makeLens(x,cite){
+ const e=x.full,sk=sketchOf(x),form=measured(X.measured,x),loud=measured(X.loud,x),craft=X.genres[x.n]?.craft;
+ const rows=tab=>{const own=e.techniques.map(i=>techs.get(i)).filter(t=>t.tab==tab),more=own.length>1?[]:staples(e.family,tab).filter(t=>!own.includes(t)&&fits(t,x.bpm)).slice(0,3-own.length),draw=a=>a.map(t=>kitRow(byName.get(t.name),about(t))).join('');
+  return draw(own)+(more.length?note(`Common in ${esc(e.family)}`)+draw(more):'')};
+ const kit=(...tabs)=>tabs.map(rows).join('')||note('No pattern is linked to this genre yet.');
+ const bars=([mid,lo,hi],unit='bars')=>`${mid} ${unit}<small> ${lo} to ${hi}</small>`;
+ return [['',`${sketchView(sk,Object.fromEntries(LAYERS.map(([tab])=>[tab,offers(x,tab)])),'Sketch')}${note('A template: one pattern per layer, played in the tempo and key of the prompt. No source says that these parts belong to one record.')}`],
+  ['1. Tempo and key',`<p>${x.bpm} BPM${x.k?`, ${keyName(sk.pc,x.k.endsWith('m'))}`:''}. <span class="tag">From the prompt</span></p>${numbers(x.bpm,sk.pc)}${note(`A quarter note lasts 60,000 / BPM ms.${cite('x-sos-delay','ms = 60,000')} The pitches are equal temperament with A4 at 440 Hz.`)}`],
+  ['2. Drums',kit('drums')],['3. Bass',kit('basslines')],['4. Chords',kit('chords')],['5. Sounds and instruments',`${craft?`${said(craft,cite)}<h4>In the toolkit</h4>`:''}${kit('sounds','instruments')}`],
+  ['6. Arrangement',`<ol class="form">${e.structure.map(([n,b,w])=>`<li style="--b:${b}"><i></i><b>${esc(n)}</b><span>${b} bars</span><p>${esc(w)}</p></li>`).join('')}</ol>${note(`<span class="tag">Template</span> ${esc(e.structureNote)}`)}
+   ${form?`<h4>Measured on released tracks${form[1]?` <span class="note">of ${esc(form[1])}, the main style of its family</span>`:''}</h4><dl class="nums">${[['Intro','intro'],['Build-up','build'],['First drop at bar','dropAt'],['First drop','drop'],['Breakdown','breakdown'],['Outro','outro'],['Whole track','track']].map(([l,k])=>`<div><dt>${l}</dt><dd>${k=='dropAt'?bars(form[0][k],''):bars(form[0][k])}</dd></div>`).join('')}<div><dt>Tempo</dt><dd>${bars(form[0].bpm,'BPM')}</dd></div></dl>
+   ${note(`Median and middle half of ${form[0].n} tracks in the Raveform dataset.${cite('x-raveform')} The tracks come from DJ mixes, and “drop” there means the main section of a track.`)}`:planned('Measured section lengths. The open Raveform dataset covers ten store genres, and this genre has no row yet.')}`],
+  ['7. Mix and loudness',`${loud?`<p>Median loudness of ${loud[0][1]} store previews tagged ${esc(loud[0][2])}: <b>${loud[0][0].toFixed(1)} LUFS</b>.${cite('x-mixgraph')}${loud[1]?` <span class="tag">From ${esc(loud[1])}</span>`:''}</p>${note('A preview is the loud part of a track at 96 kbps. Read the number as a rough level of releases, not as a target.')}`:''}
+   ${planned('Kick and bass, space and stereo notes from sources that name this genre. A field stays empty until a source is read.')}`]]}
+function historyLens(x,cite){
+ const e=x.full,g=X.genres[x.n],by=n=>byName.get(n);
+ // dated facts that the data already holds about this genre and the genres next to it
+ const own=[...(x.year?[[x.year,`<b>${esc(x.n)}</b> begins, by its origin text.`]]:[]),...x.parents.map(by).filter(p=>p?.year&&p.year<=(x.year||9999)).map(p=>[p.year,`${link(p.n)}, which it came from`]),
+  ...x.kids.map(by).filter(k=>k?.year>=x.year).sort((a,b)=>a.year-b.year).slice(0,8).map(k=>[k.year,`${link(k.n)} follows`]),...e.references.filter(r=>r.origin).map(r=>[r.year,`Landmark record: ${esc(r.artist)}, “${esc(r.title)}”`])].map(([y,t])=>[y,t,,,true]);
+ const rows=[...(g?.events||[]),...own].sort((a,b)=>a[0]-b[0]);
+ return [['Origin',facts(e.origin,cite)],
+  ['Timeline',rows.length?`${events(rows,cite)}${note('Grey rows come from the entries of this reference: the year that a script read in each origin text, and the landmark records. Nobody has checked those years, and a row whose year contradicts the lineage is left out.')}${g?'':planned('Dated events from the sources of this genre: first records, clubs, press and bans.')}`:planned('No year is in the data for this genre.')],
+  ['People, labels and places',g?`<h4>People</h4>${who(g.people,cite)}<h4>Labels</h4>${who(g.labels,cite)}<h4>Places</h4>${who(g.places,cite)}`:planned('Names with a source for each: who made the first records, which labels released them and where they were played. Discogs and Wikidata can supply candidates; a source decides.')],
+  ['Scenes',g?.scenes?`<ul class="list">${g.scenes.map(n=>`<li>${node(n)} <span class="note">${esc(by(n).scene.summary)}</span></li>`).join('')}</ul>`:planned('The places and periods where this genre formed or changed.')]]}
+/** The genres to compare a genre with: its parents, what it led to, those that share a parent, and its family within 6 BPM. */
+function nearby(x){
+ const sib=new Set(x.parents.flatMap(p=>[...(kidsOf.get(p)||[])])),tie=o=>x.parents.includes(o.n)?'parent':x.kids.includes(o.n)?'child':sib.has(o.n)?'shares a parent':o.g==x.g&&Math.abs(o.bpm-x.bpm)<=6?'same family':'';
+ return genres.filter(o=>o!=x&&tie(o)).map(o=>[({parent:4,child:4,'shares a parent':2,'same family':1})[tie(o)]+(o.g==x.g?1:0)-Math.abs(o.bpm-x.bpm)/20,o,tie(o)]).sort((a,b)=>b[0]-a[0]).slice(0,6)}
+const NAMED={everynoise:'Every Noise at Once',ishkur:'Ishkur’s Guide',lsa:'London Sound Academy',musicbrainz:'MusicBrainz',wikidata:'Wikidata','wikipedia-category':'Wikipedia categories','wikipedia-list':'Wikipedia’s list',edmprod:'EDMProd',melodigging:'Melodigging'};
+function relationsLens(x,cite){
+ const e=x.full,cap=S.more?999:7,byYear=a=>[...a].sort((p,q)=>(byName.get(p)?.year||9999)-(byName.get(q)?.year||9999));
+ const col=(label,names)=>`<h4>${label}</h4><ul>${names.length?byYear(names).slice(0,cap).map(n=>`<li>${node(n)}</li>`).join(''):'<li class="note">None listed in the sources</li>'}${names.length>cap?`<li><button class="link" data-more>and ${names.length-cap} more</button></li>`:''}</ul>`;
+ const names=[x.n,...e.synonyms].filter(s=>s.length>4).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')),re=new RegExp(`\\b(${names.join('|')})\\b`,'i');
+ const named=names.length?genres.filter(o=>o!=x&&!x.parents.includes(o.n)&&!x.kids.includes(o.n)&&re.test(FIELDS.flatMap(k=>o.full[k].map(f=>f[0])).join(' '))):[];
+ const onWheel=D.wheel.filter(w=>items(w.p).some(t=>fullByKey.get(key(t))==e.name)),lists=D.named[x.n]||[];
+ return [['Lineage',`<div class="lin">${col('Came from',x.parents)}<div class="me">${ICON.flow}<b>${esc(x.n)}</b>${ICON.flow}</div>${col('Led to, or includes',x.kids)}</div>${note(`Source${cite(e.lineageCite)}. “Led to” also lists each genre whose own entry names this one as a parent. A name without a bullet has no entry here. <a class="link" href="map.html#${encodeURIComponent(x.n)}">Show it on the map</a>`)}`],
+  ['Close to',`<div class="near">${nearby(x).map(([,o,tie])=>`${node(o.n,true)}<span class="pre ${o.lent?'borrowed':''}" style="--l:${mark(o)[1]}">${o.beat?fingerprint(o.beat):''}</span><span class="num">${tie}, ${o.bpm==x.bpm?'same tempo':`${o.bpm>x.bpm?'+':'−'}${Math.abs(o.bpm-x.bpm)} BPM`}</span><a class="btn sm" href="compare.html#${encodeURIComponent(x.n)}|${encodeURIComponent(o.n)}">Compare</a>`).join('')}</div>${note('Chosen by a rule: lineage first, then the same family at a tempo within 6 BPM.')}`],
+  ...(named.length?[['Named in other entries',`${flow(named.slice(0,14).map(o=>link(o.n)))}${note(`${named.length} ${named.length==1?'entry names':'entries name'} this genre in ${named.length==1?'its':'their'} text without a lineage link.`)}`]]:[]),
+  ['Names',`<p>${e.synonyms.length?`Also written ${e.synonyms.map(esc).join(', ')}.`:'No other name is recorded.'}</p>${lists.length?note(`${lists.length} of the source lists name it: ${lists.map(s=>NAMED[s]||s).join(', ')}.`):''}${onWheel.length?note(`Suno’s wheel names it in ${onWheel.length} ${onWheel.length==1?'prompt':'prompts'}: ${onWheel.map(w=>link(w.n)).join(', ')}`):''}`]]}
+const GENRE={sound:soundLens,make:makeLens,history:historyLens,relations:relationsLens};
+
+/* ---------- a wheel genre ---------- */
+const STAT={real:'Real genre',coin:'Suno coinage',unsure:'Unverified'},alias=new Map(Object.entries(D.mock.genres).flatMap(([k,g])=>[k,...g.also].map(a=>[key(a),k])));
+const side=a=>a.length?a.map(genre).join(', '):'<em>None listed in the source</em>',line=(from,to)=>`<dl class="kv"><dt>Came from</dt><dd>${side(from)}</dd><dt>Led to, or includes</dt><dd>${side(to)}</dd></dl>`;
+// lineage of a real genre that a wheel prompt names, summarised from Wikipedia
+const lineage=k=>{const g=D.mock.genres[k];return `<p>${esc(g.def)}</p><p>${esc(g.when)}</p>${line(g.from,g.to)}${note(`Source: ${out(`https://en.wikipedia.org/wiki/${encodeURIComponent(g.page.replace(/ /g,'_'))}`,'Wikipedia')}`)}`};
+function wheelParts(x){
+ const mine=new Set(items(x.p).map(key)),near=all.filter(o=>o.u&&o!=x).map(o=>[items(o.p).filter(t=>mine.has(key(t))).length+(o.g==x.g?.1:0),o]).filter(a=>a[0]>=1).sort((a,b)=>b[0]-a[0]).slice(0,10);
+ const m=D.mock.notes[x.n],s=D.soundNotes[x.n],named=[...new Set(items(x.p).map(t=>alias.get(key(t))).filter(Boolean))],reading=note('Claude’s reading of the prompt, not a sourced fact.');
+ return [['Listen on Suno',flow(x.u.map((u,i)=>out(`https://suno.com/song/${u}`,`Sample ${i+1}`)))],
+  ...(m||s?[['How it sounds',`<p><b>${m?STAT[m.status]:STAT.coin}.</b> ${m?esc(m.why):'No source in the genre inventory uses this name.'}</p>${m?kv([['Overall','sound'],['Tempo','bpm'],['Groove','groove'],['Sounds','kit'],['Mood','mood'],['Try it with','with']].map(([l,k])=>[l,esc(m[k])])):`<p>${esc(s)}</p>`}${reading}`]]:[]),
+  ['Words in the prompt',flow(items(x.p).map(genre))],...named.map(k=>[k,lineage(k)]),...(near.length?[['Shares words with',flow(near.map(a=>link(a[1].n)))]]:[])]}
+
+/* ---------- a technique, with its recipe as controls ---------- */
+// a control per value that a recipe names: [label, lowest, highest, unit, true for a scale by ratio]
+const DIAL={cutoff:['Cutoff',80,8000,'Hz',1],resonance:['Resonance',0,24,'dB'],resonancePercent:['Resonance',0,100,'%'],envmod:['Envelope depth',0,5000,'Hz'],decay:['Envelope decay',.03,1,'s'],glide:['Glide',0,.3,'s'],detune:['Detune',0,60,'cents'],oscillators:['Voices',1,9,''],wobble:['LFO length',1,8,'sixteenths'],depth:['LFO depth',0,1500,'Hz'],semitones:['Detune',0,1,'semitones'],pluck:['Decay',.05,2,'s'],delay:['Delay',1,6,'sixteenths'],feedback:['Feedback',0,.9,''],bendTime:['Bend time',.01,.5,'s'],bpm:['Tempo',60,200,'BPM']};
+const ORIG={},valueOf=(t,id)=>{const [a,b]=id.split('.');return b?t.voices[a][b]:t[a]},shown=(v,unit)=>`${v<10&&v%1?v.toFixed(2):Math.round(v*10)/10}${unit?' '+unit:''}`;
+const fillIn=(t,s)=>s.replace(/\{(\w+)(?:\.(\w+))?\}/g,(m,a,b)=>b?t.voices[a][b]:a=='accent'?ACCENT:t[a]);
+function dial(t,id){
+ const [a,b]=id.split('.'),[label,lo,hi,unit,ratio]=DIAL[b||a],v=valueOf(t,id),span=hi-lo;
+ return `<div class="dial"><label for="d-${id}">${label}</label><input id="d-${id}" type="range" data-dial="${id}" ${ratio?`min="0" max="1000" value="${Math.round(Math.log(v/lo)/Math.log(hi/lo)*1000)}"`:`min="${lo}" max="${hi}" step="${span<=1?.01:span<=10?.5:span<=300?1:50}" value="${v}"`}><output>${shown(v,unit)}</output></div>`}
+/** The dials of the values that a recipe line names. A value that is not a number, or has no range here, gets none. */
+const dials=(t,text)=>[...text.matchAll(/\{(\w+)(?:\.(\w+))?\}/g)].map(m=>m[2]?`${m[1]}.${m[2]}`:m[1]).filter(id=>DIAL[id.split('.').pop()]&&typeof valueOf(t,id)=='number').map(id=>dial(t,id)).join('');
+const recipe=t=>`<dl class="kv" data-of="${t.id}">${t.recipe.map(([l,v],i)=>`<dt>${esc(l)}</dt><dd><span data-say="${i}">${esc(fillIn(t,v))}</span>${t.parts?dials(t,v):''}</dd>`).join('')}</dl>`;
+// the voices that keep one filter for the whole pattern, as the player decides it
+const mono=v=>v.mono||v.sound=='acid'||v.sound=='reese'||v.sound=='saw'&&v.oscillators===1;
+// a change is heard at the next note when the player reads the value per note; otherwise the pattern starts its bar again
+const live=(v,param)=>mono(v)?!!v.envmod&&['cutoff','envmod','decay','glide'].includes(param):!['drive','delay','feedback'].includes(param);
+const off=new OfflineAudioContext(1,1,44100),HZ=Float32Array.from({length:110},(_,i)=>20*1000**(i/109));
+/** The filter of a voice as a curve from 20 Hz to 20 kHz. A dashed curve shows how far its envelope or its LFO opens it. */
+function curve(t,part){
+ const v=t.voices[part],q=v.resonance??(v.resonancePercent??0)*.2,open=v.envmod?v.cutoff+v.envmod:v.wobble?v.cutoff+v.depth:0,W=520,H=118;
+ const db=cut=>{const mag=new Float32Array(110),ph=new Float32Array(110),f=off.createBiquadFilter();f.frequency.value=Math.min(20000,cut);f.Q.value=q;f.getFrequencyResponse(HZ,mag,ph);
+  const one=[...mag];if(mono(v)){f.Q.value=0;f.getFrequencyResponse(HZ,mag,ph)}return one.map((m,i)=>20*Math.log10(m*(mono(v)?mag[i]:1)))};
+ const px=i=>30+i/109*(W-36),py=d=>8+(24-Math.max(-48,Math.min(24,d)))/72*(H-26),path=cut=>db(cut).map((d,i)=>`${i?'L':'M'}${px(i).toFixed(1)} ${py(d).toFixed(1)}`).join('');
+ return `<svg class="curve" data-curve="${part}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Low-pass filter at ${v.cutoff} Hz with ${shown(q,'dB')} of resonance">${[0,-24].map(d=>`<line x1="30" x2="${W-6}" y1="${py(d)}" y2="${py(d)}"/><text x="0" y="${py(d)+4}">${d} dB</text>`).join('')}${[[100,'100 Hz'],[1000,'1 kHz'],[10000,'10 kHz']].map(([f,l])=>`<text x="${px(Math.log(f/20)/Math.log(1000)*109)-14}" y="${H-2}">${l}</text>`).join('')}${open?`<path class="open" d="${path(open)}"/>`:''}<path d="${path(v.cutoff)}"/></svg>`}
+const filtered=t=>Object.keys(t.voices).find(n=>t.voices[n].cutoff&&!DRUMS[n]&&(t.voices[n].resonance||t.voices[n].resonancePercent||t.voices[n].envmod||t.voices[n].wobble));
+const figure=(t,part)=>`<div data-of="${t.id}">${curve(t,part)}${note(`The filter of the ${part}${t.voices[part].envmod?'. The dashed curve is how far the envelope opens it on each note':t.voices[part].wobble?'. The dashed curve is how far the LFO opens it':''}.`)}<div class="acts" style="margin-top:8px">${live(t.voices[part],'cutoff')?`<button class="btn sm" data-sweep="${part}">Sweep the cutoff over 8 bars</button>`:''}<button class="btn sm" data-restore>Reset the values</button></div></div>`;
+const drawing=(steps,left,w,W,H,label,body)=>`<div class="roll" data-steps="${steps}" data-left="${left}" data-w="${w}"><svg width="${W}" height="${H}" role="img" aria-label="${esc(label)}">${body}<line class="head" y1="0" y2="${H}" visibility="hidden"/></svg></div>`;
+// the width in px that a drawing has next to its labels
+const room=()=>Math.max(280,Math.min(740,$('#entry').clientWidth-(innerWidth>900?106:86)));
+/** A grid for one part, with a lane per pitch. Louder notes are more solid, and a bar that runs into the next one is a slide. */
+function rollView(name,notes,steps){
+ const drum=DRUMS[name],pitches=[...new Set(notes.map(n=>n[2]))].sort((a,b)=>b-a),left=52,w=Math.max(4.5,Math.min(30,room()/steps)),h=drum?17:14,W=left+steps*w,H=pitches.length*h;
+ let s='';for(let i=0;i<=steps;i+=steps>64?16:4)s+=`<line x1="${left+i*w}" x2="${left+i*w}" y1="0" y2="${H}" opacity="${i%16?.25:.7}"/>`;
+ pitches.forEach((p,i)=>s+=`<text x="0" y="${i*h+h/2+4}">${drum?i?'':esc(name):pitchName(p)}</text>`);
+ for(const [start,dur,p,vel] of notes)s+=`<rect x="${left+start*w+1}" y="${pitches.indexOf(p)*h+1.5}" width="${Math.max(dur*w-2,2)}" height="${h-3}" rx="2" opacity="${(.3+.7*(vel/127)**2).toFixed(2)}"><title>${drum?esc(name):pitchName(p)}, step ${start+1}, velocity ${vel}</title></rect>`;
+ return drawing(steps,left,w,W,H,`${name}: ${notes.length} notes`,s)}
+/** The arrangement to scale: a lane per part. A click on a section plays from there. */
+function formView(t){
+ const names=Object.keys(t.parts),bars=notesOf(t).bars,left=52,w=Math.max(1.5,room()/bars),h=15,top=18,H=top+names.length*h;let at=0,s='';
+ names.forEach((n,i)=>s+=`<text x="0" y="${top+i*h+11}">${esc(n)}</text>`);
+ for(const [name,len,on] of t.sections){
+  const x=left+at*w,W=len*w;s+=`<line x1="${x}" x2="${x}" y1="0" y2="${H}" opacity=".5"/>`+(W>name.length*6.2+6?`<text x="${x+4}" y="12">${esc(name)}</text>`:'');
+  for(const n of on)s+=`<rect x="${x+1}" y="${top+names.indexOf(n)*h+1.5}" width="${W-2}" height="${h-3}" rx="2" opacity=".85"/>`;
+  s+=`<rect class="hitbox" data-from="${at}" x="${x}" y="0" width="${W}" height="${H}"><title>${esc(name)}, bars ${at+1} to ${at+len}</title></rect>`;at+=len}
+ return drawing(bars*16,left,w/16,left+bars*w,H,`Arrangement, ${bars} bars`,s)}
+function harmonyView(t){
+ const {key:k,mode,list}=t.harmony,names=spell(k%12,mode);
+ return `<ol class="harm form">${list.map(([roman,up,suffix,b])=>`<li style="--b:${b}"><b>${names[(k+up)%12]}${esc(suffix)}</b><span>${esc(roman)}${b==1?'':`, ${b} bars`}</span></li>`).join('')}</ol>
+ <div class="keys" role="group" aria-label="Key">${Array.from({length:12},(_,i)=>`<button data-key="${i}" aria-pressed="${i==k%12}">${spell(i,mode)[i]}${mode=='minor'?'m':''}</button>`).join('')}</div>`}
+function techParts(t,cite){
+ const used=usedIn(t),demo=techs.get(t.demo),r=[],part=t.parts&&filtered(t);
+ if(t.parts){
+  const v=tuned(t),names=Object.keys(v.parts),loop=n=>Math.ceil(Math.max(...v.parts[n].map(x=>x[0]+x[1]))/16)*16;
+  if(t.harmony)r.push(['Chords',harmonyView(v)]);
+  let at=0;
+  if(t.sections)r.push(['Arrangement',formView(t)+note('Click a section to play from it.')+kv(t.sections.map(([n,len,on])=>{const from=at;at+=len;return [n,`<button class="link" data-from="${from}">Bars ${from+1} to ${at}</button> ${esc(on.join(', '))}`]}))]);
+  r.push([t.sections?'Loops':'Pattern',names.map(n=>rollView(n,v.parts[n],t.sections?loop(n):t.bars*16)).join('')])}
+ if(demo)r.push(['Hear the sound',kitRow(byName.get(demo.name),demo.summary)]);
+ const told=['Background',bullets(t.facts.map(([f,s])=>esc(f)+cite(s)))],how=[t.parts?'Recipe':'Get the sound',`${recipe(t)}${part?figure(t,part):''}${t.parts&&/\{\w+\.\w+\}/.test(t.recipe.flat().join(''))?note('Move a value and the sentence, the curve and the sound change together. A change that the player cannot make in flight starts the bar again.'):''}`];
+ r.push(...(t.parts?[how,told]:[told,how]));
+ if(t.heard?.length)r.push(['On record',bullets(t.heard.map(([a,n,s])=>`${esc(a)}: <b>${esc(n)}</b>${cite(s)}`))]);
+ if(used.length)r.push(['Used in',flow(used.map(e=>link(e.name)))]);
+ const like=t.similar.length?t.similar.map(([id,why])=>[techs.get(id),why]):D.techniques.filter(o=>o.tab==t.tab&&o.kind==t.kind&&o!=t).map(o=>[o,o.year]);
+ if(like.length)r.push(['Similar',like.map(([o,why])=>kitRow(byName.get(o.name),why||about(o))).join('')]);
+ const heard=[...new Map(used.filter(e=>e.clip).map(e=>[e.clip,e])).values()].slice(0,4);
+ if(heard.length)r.push(['Clips of these genres',note('Nobody has listened for the technique yet, so no timestamp is marked.')+heard.map(e=>kitRow(byName.get(e.name),`${clips.get(e.clip).title} by ${clips.get(e.clip).artist}`)).join('')]);
+ return r}
+
+/* ---------- new: a concept, with one figure to try ---------- */
+// every second sixteenth of a part but the kick, moved to a share of its pair: 50 is straight, 66.7 a triplet
+const swung=(t,share)=>({...t,id:'fig:swing',parts:Object.fromEntries(Object.entries(t.parts).map(([n,notes])=>[n,n=='kick'?notes:notes.map(([s,d,p,v])=>Math.floor(s)%2?[Math.floor(s)+(share-50)/50,d,p,v]:[s,d,p,v])]))});
+function swingFigure(c){
+ const t=sketches['fig:swing']=swung(techs.get(c.tech),S.swing??=60),names=Object.keys(t.parts).reverse(),w=30,left=44,h=20,H=names.length*h+16;
+ let s='';for(let i=0;i<=16;i++)s+=`<line x1="${left+i*w}" x2="${left+i*w}" y1="0" y2="${H-16}" opacity="${i%4?.45:1}"/>`;
+ names.forEach((n,r)=>{s+=`<text x="0" y="${r*h+14}">${esc(n)}</text>`;for(const [st,,,v] of t.parts[n])if(st<16){
+  if(Math.floor(st)%2&&n!='kick')s+=`<rect class="was" x="${left+Math.floor(st)*w+1.5}" y="${r*h+3.5}" width="11" height="${h-7}" rx="2"/>`;
+  s+=`<rect x="${left+st*w+1}" y="${r*h+3}" width="12" height="${h-6}" rx="2" opacity="${v<70?.5:1}"/>`}});
+ [1,2,3,4].forEach(b=>s+=`<text x="${left+(b-1)*4*w+3}" y="${H-3}">${b}</text>`);
+ return `<div data-fig><svg class="swing" viewBox="0 0 ${left+16*w+4} ${H}" role="img" aria-label="One bar of ${esc(t.name)} at ${S.swing}% swing">${s}</svg>
+ <div class="dial"><label for="sw">Swing</label><input id="sw" type="range" data-swing min="50" max="75" step="1" value="${S.swing}"><output>${S.swing}%${S.swing==50?', straight':S.swing>=66&&S.swing<=67?', triplet':''}</output></div>
+ <div class="acts" style="margin-top:8px"><button class="btn sm main" data-sketch="fig:swing">${ICON.play}Play the beat</button>${[50,54,62,66].map(v=>`<button class="btn sm" data-setswing="${v}">${v}%</button>`).join('')}</div></div>`}
+function delayFigure(c){
+ const t=techs.get(c.tech),v=t.voices.chord,ms=6e4/t.bpm/4*v.delay;
+ return `<div data-of="${t.id}"><p><b>${v.delay} sixteenths at ${t.bpm} BPM is ${Math.round(ms)} ms.</b> The page plays its dub chord with that echo.</p>${dial(t,'bpm')}${dial(t,'chord.delay')}${dial(t,'chord.feedback')}
+ <div class="acts" style="margin:8px 0 12px"><button class="btn sm main" data-tech="${t.id}">${ICON.play}Play the chord</button><button class="btn sm" data-restore>Reset the values</button></div>${numbers(t.bpm,9)}</div>`}
+function filterFigure(c){
+ const t=techs.get(c.tech);
+ return `<div data-of="${t.id}">${dial(t,'bass.cutoff')}${dial(t,'bass.resonance')}</div>${figure(t,'bass')}<div class="acts" style="margin-top:8px"><button class="btn sm main" data-tech="${t.id}">${ICON.play}Play the 303 line</button></div>`}
+const FIGURE={swing:swingFigure,filter:filterFigure,delay:delayFigure};
+function conceptParts(c,cite){
+ const seen=c.see.map(n=>byName.get(n)).filter(Boolean),pats=seen.filter(x=>x.tech),gens=seen.filter(x=>x.full);
+ return [['Try it',`${FIGURE[c.figure](c)}${note(`<b>Listen for.</b> ${esc(c.listen)}`)}`],['What the sources say',`${said(c.facts,cite)}${note(esc(c.silent))}`],
+  ...(pats.length?[['Hear it in',pats.map(x=>kitRow(x,x.tech.parts?about(x.tech):x.tech.year)).join('')]]:[]),...(gens.length?[['Genres that lean on it',flow(gens.map(x=>link(x.n)))+note('Linked by hand for this mock. The plan links a concept from the entries that name it.')]]:[])]}
+function sceneParts(c,cite){
+ return [['Timeline',events(c.events,cite)],['Genres',`<ul class="list">${c.genres.map(n=>`<li>${node(n)}</li>`).join('')}</ul>`],['People',who(c.people,cite)],...(c.labels.length?[['Labels',who(c.labels,cite)]]:[]),['Places',who(c.places,cite)],
+  ['Sound and gear',`<p>${esc(c.gearNote[0])}${cite(c.gearNote[1],c.gearNote[2])}</p>${c.gear.map(n=>kitRow(byName.get(n),byName.get(n).tech.year)).join('')}`]]}
+
+/* ---------- the entry ---------- */
+const back=`<button class="back" data-back>${ICON.left}List</button>`;
+const secs=r=>r.map(([h,b],i)=>`<section class="sec" id="s${i}">${h?`<h3>${esc(h)}</h3>`:''}${b}</section>`).join('');
+const toc=r=>`<nav class="toc" aria-label="In this entry">${r.map(([h],i)=>`<button data-jump="${i}">${esc(h)}</button>`).join('')}</nav>`;
+function drawLens(){
+ const x=byName.get(S.cur),[ids,cite]=citer();
+ $('#lens').innerHTML=secs(sourced(ids,GENRE[S.lens](x,cite)));
+ for(const b of $$('.lens button'))b.setAttribute('aria-selected',b.dataset.lens==S.lens);
+ drawPlayer()}
+function drawGenre(x){
+ const e=x.full,ev=evidence(e),n=s=>ev.filter(a=>a[1]==s).length;
+ sketchOf(x);
+ $('#entry').innerHTML=`${back}<h2>${esc(x.n)}</h2><p class="sub">${esc(x.g)}${e.synonyms.length?`. Also written ${e.synonyms.map(esc).join(', ')}`:''}</p>${vitals(x)}
+ <div class="acts">${x.clip?`<button class="btn main" data-clip="${esc(x.n)}" data-label>${ICON.play}<span>Play clip</span></button>`:''}<button class="btn ${x.clip?'':'main'}" data-sketch="sketch:${esc(x.n)}" data-label>${ICON.play}<span>Play sketch</span></button>${addBtn(x,1)}</div>
+ <p class="note" style="margin-top:10px">${meter(e)}${n('sourced')} of 5 sound fields sourced${n('template')?`, ${n('template')} written as ${n('template')==1?'a template':'templates'}`:''}${n('silent')?`, ${n('silent')} with no source`:''}. ${x.clip?'Clip unheard. ':''}Prompt ${e.tested?'tested':'untested'}.</p>
+ <nav class="lens" role="tablist" aria-label="Ways to read this genre">${LENS.map(([id,label],i)=>`<button role="tab" data-lens="${id}">${label}<kbd>${i+1}</kbd></button>`).join('')}</nav><div id="lens"></div>`;
+ drawLens()}
+function drawEntry(x){
+ const t=x.tech,c=x.concept||x.scene,[,l]=mark(x);
+ $('#entry').style.setProperty('--l',l);
+ if(x.full)return drawGenre(x);
+ const [ids,cite]=citer(),r=sourced(ids,t?techParts(t,cite):x.concept?conceptParts(c,cite):x.scene?sceneParts(c,cite):wheelParts(x));
+ const kind=t?`${TAB[x.tab][1]}: ${x.g}`:x.u?`${x.g}, from Suno’s wheel`:x.scene?c.place:`${TAB[x.tab][1]}: ${x.g}`;
+ $('#entry').innerHTML=`${back}<h2>${esc(x.n)}</h2><p class="sub">${x.bpm||x.k?`<b>${[x.bpm?`${x.bpm} BPM`:'',x.k].filter(Boolean).join(', ')}</b> `:''}${t?.by?`<b>${esc(t.by)}, ${esc(t.year)}</b> `:t?.year?`<b>${esc(t.year)}</b> `:''}${esc(kind)}</p>${(t||c)?.summary?`<p class="prompt">${esc((t||c).summary)}</p>`:''}
+ ${x.p?`<p class="prompt">${esc(x.p)}${x.u?'':` <span class="tag">${(t||c).tested?'Tested':'Untested'} prompt words</span>`}</p>`:''}
+ <div class="acts">${t?.parts?`<button class="btn main" data-tech="${t.id}" data-label>${ICON.play}<span>Play pattern</span></button>`:''}${x.p?addBtn(x,1):''}${t?.parts?`<button class="btn" data-midi="${t.id}">${ICON.down}Download MIDI</button>`:''}${c?'<span class="tag plan">Sample entry of a planned section</span>':''}</div>
+ ${toc(r)}${secs(r)}`}
+function drawTag(t){
+ const on=D.wheel.filter(w=>items(w.p).some(i=>key(i)==key(t))),k=alias.get(key(t));
+ $('#entry').innerHTML=`${back}<h2>${esc(k||t)}</h2>${secs([...(k?[['Lineage',lineage(k)]]:[['About',`<p>No page for “${esc(t)}” yet. It may be a genre, an instrument or a production term.</p>`]]),['On Suno’s wheel',`${note(`${on.length} ${on.length==1?'genre uses':'genres use'} it in the prompt.`)}${flow(on.map(w=>link(w.n)))}`]])}`}
+
+/* ---------- moving around ---------- */
+const refresh=()=>{list();drawPlayer()},home=()=>$('#table .at')?.scrollIntoView({block:'nearest'});
+// the address holds what is open: #entry=Name&lens=make, #tab=drums or #tag=word; "wide" and "bench" open those views
+function route(){
+ const h=Object.fromEntries(location.hash.slice(1).split('&').filter(Boolean).map(s=>s.split('=')).map(([k,v=1])=>[k,v===1?1:decodeURIComponent(v)])),x=byName.get(h.entry);
+ document.body.classList.toggle('reading',!!(h.entry||h.tag));
+ if(h.wide)document.body.classList.add('wide');if(h.bench)document.body.classList.add('tall');
+ if(LENS.some(l=>l[0]==h.lens))S.lens=h.lens;
+ if(h.tab&&TAB[h.tab]&&!x){reset();S.tab=h.tab;list();S.cur=S.rows[0]?.n||S.cur}
+ if(h.tag){S.cur='';drawTag(h.tag)}
+ else{
+  if(x)S.cur=x.n;const item=byName.get(S.cur)||byName.get('Acid house');S.cur=item.n;drawEntry(item);
+  if(!S.rows.includes(item)){S.q=$('#q').value='';S.scope=S.group=S.sort='';S.tab=item.tab;S.rows=results();if(!S.rows.includes(item))reset();list()}}
+ for(const r of $$('#table [data-row]'))r.classList.toggle('at',r.dataset.row==S.cur);
+ $('#entry').scrollTop=0;home();drawPlayer()}
+function open(n,replace){const h='#entry='+encodeURIComponent(n);if(location.hash==h)return route();if(replace){history.replaceState(null,'',h);route()}else location.hash=h}
+function reset(){S.q=S.scope=S.group=S.sort=S.feel=S.era='';S.lo=S.hi=0;S.heard=false;$('#q').value=''}
+/** Starts the bar again when a change needs new parts or new filters. */
+const again=id=>{if(P.tech?.id==id)playTech(techOf(id),Math.floor(P.tech.position()/16))};
+function setDial(el,done){
+ const t=techs.get(el.closest('[data-of]').dataset.of),id=el.dataset.dial,[a,b]=id.split('.'),[,lo,hi,unit,ratio]=DIAL[b||a],v=ratio?Math.round(lo*(hi/lo)**(el.value/1000)/10)*10:+el.value;
+ ORIG[t.id]??=structuredClone({voices:t.voices,bpm:t.bpm});
+ if(b)t.voices[a][b]=v;else t[a]=v;
+ // every control and sentence of this technique on the page follows, wherever it is drawn
+ for(const d of $$(`[data-of="${t.id}"] [data-dial="${id}"]`)){if(d!=el)d.value=el.value;d.nextElementSibling.textContent=shown(v,unit)}
+ for(const s of $$(`[data-of="${t.id}"] [data-say]`))s.textContent=fillIn(t,t.recipe[s.dataset.say][1]);
+ for(const c of $$(`[data-of="${t.id}"] [data-curve]`))c.outerHTML=curve(t,c.dataset.curve);
+ if(done&&(!b||!live(t.voices[a],b)))again(t.id);
+ if(done&&byName.get(S.cur)?.concept?.figure=='delay'){const y=$('#entry').scrollTop;drawEntry(byName.get(S.cur));$('#entry').scrollTop=y;drawPlayer()}}
+/** Opens the filter of a playing line over 8 bars and closes it again. */
+function sweep(b){
+ const t=techs.get(b.closest('[data-of]').dataset.of),v=t.voices[b.dataset.sweep],from=v.cutoff,to=Math.min(6000,from*8),t0=performance.now(),ms=8*240/t.bpm*1000,el=$(`[data-of="${t.id}"] [data-dial$=".cutoff"]`);
+ if(P.tech?.id!=t.id)playTech(techOf(t.id));
+ b.disabled=true;
+ const step=now=>{const f=Math.min(1,(now-t0)/ms);v.cutoff=Math.round(from*(to/from)**f);
+  if(el?.isConnected){el.value=Math.round(Math.log(v.cutoff/80)/Math.log(100)*1000);setDial(el)}
+  if(f<1&&P.tech?.id==t.id)return requestAnimationFrame(step);
+  v.cutoff=from;if(el?.isConnected){el.value=Math.round(Math.log(from/80)/Math.log(100)*1000);setDial(el)}b.disabled=false};
+ requestAnimationFrame(step)}
+function setSwing(v){S.swing=v;const y=$('#entry').scrollTop;$('[data-fig]').outerHTML=swingFigure(byName.get(S.cur).concept);$('#entry').scrollTop=y;again('fig:swing');drawPlayer()}
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button,[data-row],.hitbox');if(!b||e.target.closest('.seek'))return;const d=b.dataset;
+ if(d.row&&!e.target.closest('button'))open(d.row);else if(d.tag)location.hash='tag='+encodeURIComponent(d.tag);
+ else if(d.from)playTech(techOf(byName.get(S.cur).tech.id),+d.from);
+ else if(d.key){S.key=+d.key;const t=byName.get(S.cur).tech,bar=P.tech?.id==t.id?Math.floor(P.tech.position()/16):null,y=$('#entry').scrollTop;drawEntry(byName.get(S.cur));$('#entry').scrollTop=y;bar==null?drawPlayer():playTech(techOf(t.id),bar);$(`[data-key="${d.key}"]`).focus()}
+ else if(d.midi)download(tuned(techs.get(d.midi)));
+ else if(d.lens){S.lens=d.lens;drawLens();$('#entry').scrollTop=Math.min($('#entry').scrollTop,$('.lens').offsetTop-8)}
+ else if(d.jump)$('#s'+d.jump).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+ else if('more' in d){S.more=!S.more;drawLens()}
+ else if(d.verdict){const id=b.closest('[data-heard]').dataset.heard,all=store('heard')||{};all[id]==d.verdict?delete all[id]:all[id]=d.verdict;store('heard',all);const y=$('#entry').scrollTop;drawLens();$('#entry').scrollTop=y}
+ else if(d.sweep)sweep(b);
+ else if('restore' in d){const t=techs.get(b.closest('[data-of]').dataset.of);if(ORIG[t.id]){Object.assign(t,structuredClone(ORIG[t.id]));const y=$('#entry').scrollTop;drawEntry(byName.get(S.cur));$('#entry').scrollTop=y;again(t.id);drawPlayer()}}
+ else if(d.setswing)setSwing(+d.setswing);
+ else if('group' in d){S.group=d.group;drawGroups();drawRows();$('#table').scrollTop=0}
+ else if(d.sort){S.desc=S.sort==d.sort&&!S.desc;S.sort=d.sort;refresh()}
+ else if('wide' in d)document.body.classList.toggle('wide');
+ else if('back' in d)location.hash='';
+ else if('reset' in d){reset();refresh()}});
+// in a search a section narrows the matches, and a second click shows all of them again
+$('#tabs').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const id=a.dataset.tab;S.group=S.sort='';if(S.q)S.scope=S.scope==id?'':id;else S.tab=id;refresh();$('#table').scrollTop=0;if(document.body.classList.contains('reading')&&innerWidth<=900)location.hash=''});
+document.addEventListener('input',e=>{const el=e.target;
+ if(el.dataset.dial)setDial(el);else if('swing' in el.dataset){S.swing=+el.value;el.nextElementSibling.textContent=`${S.swing}%${S.swing==50?', straight':S.swing>=66&&S.swing<=67?', triplet':''}`}
+ else if(el.id=='q'){S.q=el.value;S.scope=S.group='';refresh();$('#table').scrollTop=0}
+ else if(el.id=='lo'||el.id=='hi'){S[el.id]=+el.value||0;drawGroups();drawRows()}});
+document.addEventListener('change',e=>{const el=e.target;
+ if(el.dataset.dial)setDial(el,true);else if('swing' in el.dataset)setSwing(+el.value);
+ else if(el.id=='feel'||el.id=='era'){S[el.id]=el.value;drawGroups();drawRows()}
+ else if(el.id=='heard'){S.heard=el.checked;drawGroups();drawRows()}
+ else if(el.dataset.pick){ // another pattern for a layer of the sketch
+  const old=sketches[el.closest('.sk').dataset.sk],sk=sketches[old.id]=Object.assign(stack(old.of,old.bpm,old.pc,{...old.picks,[el.dataset.pick]:techs.get(el.value)}));
+  for(const l of Object.keys(old.layer))if(old.layer[l].every(n=>old.muted.has(n)))for(const n of sk.layer[l]||[])sk.muted.add(n);
+  const y=$('#entry').scrollTop;drawLens();$('#entry').scrollTop=y;again(sk.id)}});
+addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.target.matches('input,select')){if(e.key=='Escape')e.target.blur();if(e.key=='Enter'&&e.target.id=='q'){const go=$('.vs')||$('#rows .tr');go?.click()}return}
+ const row=S.rows.findIndex(x=>x.n==S.cur),step=n=>{const x=S.rows[Math.max(0,Math.min(S.rows.length-1,row+n))];if(x){e.preventDefault();open(x.n,true)}},x=byName.get(S.cur);
+ if(e.key=='/'){e.preventDefault();$('#q').focus()}else if(e.key=='ArrowDown')step(1);else if(e.key=='ArrowUp')step(-1);
+ else if(e.key=='a'&&x?.p)toggle(S.cur);
+ else if(x?.full&&'1234'.includes(e.key)){S.lens=LENS[e.key-1][0];drawLens()}
+ else if(x?.full&&e.key=='s')$('#entry [data-sketch]').click()});
+addEventListener('hashchange',route);
+drawBlend();list();route();
+</script>
+</body>
+</html>
