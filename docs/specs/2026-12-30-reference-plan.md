@@ -235,7 +235,9 @@ Added by the user at the review:
    - A script checked that each quote stands in its source.
    - The second reader of section 5, step 6, read 90 random facts of the 3,418 with a quote, beside the source and not
      blind to the claim. The source supported 83. The other 7 said more than the source and were corrected. The sample
-     left out Bandcamp, YouTube and the Free Music Archive. The user has not set the pass mark.
+     left out Bandcamp, YouTube and the Free Music Archive.
+   - The user set the pass mark at 90%. The facts from genre histories passed with 48 of 50. The scene facts and the entry
+     facts were then read in full, except the 9 whose source refuses scripts: 21 were reworded and 4 got a better source.
 
 ## 7. Risks
 
