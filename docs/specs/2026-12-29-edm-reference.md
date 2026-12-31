@@ -18,7 +18,7 @@ Turn the approved mock (`mock/`) into a comprehensive EDM reference. Words are d
 ## Settled at the sample review
 
 11. Techniques link to similar techniques, each link with its reason (same rhythm, same sound source, a harder or simpler variant). The links work both ways.
-12. Example tracks, both clips and reference tracks, are the newest that fit the genre well. Fit comes before date. Each shows its year. At most one older track stays per genre, marked "Landmark" (field `origin`).
+12. A genre leads with one or two defining records, marked "Landmark" (field `origin`), each backed by a source that names it. Newer tracks that fit the genre follow. Each shows its year and plays on the page through YouTube's player, without a download. The first rule took the newest tracks and at most one landmark, which left Trance and Techno without one. On 2026-12-31, 23 common genres got theirs; the others still follow the first rule. A clip is the newest free recording that fits, and it comes after the records.
 13. "Place + genre" names become synonyms unless a source describes a distinct sound. Every name in the raw lists gets judged.
 14. A blend keeps only the first genre's tempo and key.
 15. Electronic wheel genres that Suno coined keep Suno's prompt and get short sound notes, marked as coinages.

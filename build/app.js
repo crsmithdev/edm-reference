@@ -346,8 +346,8 @@ function soundLens(x,cite){
  return [['What it is',facts(e.definition,cite)],
   ['Prompt',`${guess(e,'prompt',`<p class="prompt">${esc(e.prompt)}${tested(e)?' <span class="tag">Tested prompt</span>':''}</p>${judge('prompt:'+e.name,'I heard a take: it fits','A take does not fit')}`)}${(e.prompts||[]).map(o=>`<h4>Shorter prompt${o.n==e.name?'':`, as ${esc(o.n)}`}</h4><p>${esc(o.p)}. ${samples(o.u)}</p>`).join('')}${named.length?note(`Named in the prompts of ${named.map(w=>link(w.n)).join(', ')}`):''}`],
   ['Character',kv([['Tempo',guessed(e,'tempo',cite,`<p>The prompt uses ${x.bpm} BPM.</p>`)],['Groove',guessed(e,'groove',cite)],['Palette',guessed(e,'palette',cite)]])],
-  ['Listen',guess(e,'clip',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}. ${c.licenseNote?esc(c.licenseNote)+' ':''}${esc(c.evidence)} ${c.tempoEstimate?`A script estimated ${c.tempoEstimate} BPM. `:''}${verdict('clip:'+c.id)?'':'Nobody has checked this clip by ear.'}${e.clipNote?` ${esc(e.clipNote)}`:''}`)}${judge('clip:'+c.id,'The clip fits the genre','It does not fit')}`:note(esc(e.clipNote||'No clip is saved for this genre.')))],
-  ['Reference tracks',bullets(e.references.map(t=>`<b>${out(t.url,`${t.artist}: ${t.title}`)}</b>${t.year?`, ${t.year}`:''}${t.origin?' <span class="tag">Landmark</span>':''}<br>${esc(t.why)}${cite(t.cite)}`))+note(`Copyrighted records, linked and not copied. Each link opens at the start. ${esc(e.refNote||'')}`)]]}
+  ['Reference tracks',bullets(e.references.map(t=>`<b>${out(t.url,`${t.artist}: ${t.title}`)}</b>${t.year?`, ${t.year}`:''}${t.origin?' <span class="tag">Landmark</span>':''}<br>${esc(t.why)}${cite(t.cite)}<br><button class="btn sm" data-embed="${esc(new URL(t.url).searchParams.get('v'))}" aria-label="${esc(`Play ${t.artist}: ${t.title} here`)}">Play here</button>`))+note(`Copyrighted records, linked or played from YouTube and not copied. Each one starts at the beginning. ${esc(e.refNote||'')}`)],
+  ['Listen',guess(e,'clip',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}. ${c.licenseNote?esc(c.licenseNote)+' ':''}${esc(c.evidence)} ${c.tempoEstimate?`A script estimated ${c.tempoEstimate} BPM. `:''}${verdict('clip:'+c.id)?'':'Nobody has checked this clip by ear.'}${e.clipNote?` ${esc(e.clipNote)}`:''}`)}${judge('clip:'+c.id,'The clip fits the genre','It does not fit')}`:note(esc(e.clipNote||'No clip is saved for this genre.')))]]}
 /** The measured numbers of a genre, else those of a style that its entry names as a parent: [numbers, that parent]. */
 const measured=(table,x)=>{const n=[x.n,...x.parents].find(n=>table[n]);return n?[table[n],n==x.n?'':n]:null};
 const middle=([mid,lo,hi],unit='')=>`${mid}${unit}<small>${lo} to ${hi}</small>`;
@@ -557,6 +557,8 @@ document.addEventListener('click',e=>{
  else if('about' in d)location.hash='about';else if('none' in d)location.hash='map';
  else if(d.drop)location.hash=compareAt(S.pair.filter((n,i)=>i!=d.drop));
  else if(d.verdict){const id=b.closest('[data-of]').dataset.of;kept[id]=verdict(id)==d.verdict?'':d.verdict;try{localStorage.verdicts=JSON.stringify(kept)}catch{}keep(()=>drawEntry(byName.get(S.cur)))}
+ // the player loads on a click, so that opening a genre asks nothing of YouTube
+ else if(d.embed){stopTech();audio.pause();drawPlayer();b.outerHTML=`<iframe class="embed" src="https://www.youtube-nocookie.com/embed/${esc(d.embed)}?autoplay=1" title="${b.getAttribute('aria-label')}" allow="autoplay; encrypted-media; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>`}
  else if(d.better)askBetter(d.better);
  else if('resend' in d)sendAll().then(()=>keep(drawAbout));
  else if('examples' in d)save(new Blob([JSON.stringify(given,null,1)+'\n'],{type:'application/json'}),'better-examples.json');

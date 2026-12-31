@@ -226,6 +226,29 @@
   "prompt": "jungle, 168 BPM, F minor, chopped Amen-style breakbeats with ghost snares and stutter fills, deep sine sub bass, detuned Reese bass, ragga vocal samples, dub sirens, echoing reggae stabs, dark early nineties rave atmosphere",
   "references": [
    {
+    "artist": "Shy FX and UK Apache",
+    "title": "Original Nuttah",
+    "year": 1994,
+    "url": "https://www.youtube.com/watch?v=3QMiCBJ7yRM",
+    "why": "Time Out calls it arguably the original jungle anthem.",
+    "origin": true,
+    "cite": [
+     "timeout-jungle",
+     "wp-ragga-jungle"
+    ]
+   },
+   {
+    "artist": "M-Beat feat. General Levy",
+    "title": "Incredible",
+    "year": 1994,
+    "url": "https://www.youtube.com/watch?v=_YGbDEUVibE",
+    "why": "A popular ragga jungle track of 1994 and 1995.",
+    "origin": true,
+    "cite": [
+     "wp-ragga-jungle"
+    ]
+   },
+   {
     "artist": "Tim Reaper",
     "title": "Farlands",
     "year": 2026,
@@ -370,6 +393,28 @@
   ],
   "prompt": "trance, 136 BPM, A minor, instrumental, uplifting arpeggiated supersaw hook, four-on-the-floor kick, offbeat bass and open hats, wide pads, long beatless breakdown, rising snare roll, euphoric drop, large reverb",
   "references": [
+   {
+    "artist": "Paul van Dyk",
+    "title": "For an Angel",
+    "year": 1998,
+    "url": "https://www.youtube.com/watch?v=--3eIRSg2RY",
+    "why": "His signature track; the 1998 version reached number 13 in the UK.",
+    "origin": true,
+    "cite": [
+     "djtips-trance"
+    ]
+   },
+   {
+    "artist": "Veracocha",
+    "title": "Carte Blanche",
+    "year": 1999,
+    "url": "https://www.youtube.com/watch?v=L0KokdO6WR4",
+    "why": "Ferry Corsten and Vincent de Moor, with a distinctive acid line.",
+    "origin": true,
+    "cite": [
+     "djtips-trance"
+    ]
+   },
    {
     "artist": "Armin van Buuren, Richard Durand and Dicosis",
     "title": "Always You (A State of Trance 2026 ELEVATION Anthem)",
@@ -526,6 +571,28 @@
   ],
   "prompt": "house, 124 BPM, F minor, four-on-the-floor kick, clap on two and four, offbeat open hats, warm groovy bassline, bright piano chord stabs, soulful vocal hook, filtered disco sample texture, club mix, uplifting",
   "references": [
+   {
+    "artist": "Marshall Jefferson",
+    "title": "Move Your Body (The House Music Anthem)",
+    "year": 1986,
+    "url": "https://www.youtube.com/watch?v=RhKMMh4qOL8",
+    "why": "A Trax Records release that Wikipedia calls a house classic.",
+    "origin": true,
+    "cite": [
+     "wp-house-music"
+    ]
+   },
+   {
+    "artist": "Frankie Knuckles",
+    "title": "Your Love",
+    "year": 1986,
+    "url": "https://www.youtube.com/watch?v=ottFhv0zD_8",
+    "why": "Made with Jamie Principle; one of the early original Chicago house recordings.",
+    "origin": true,
+    "cite": [
+     "wp-chicago-house"
+    ]
+   },
    {
     "artist": "ANOTR and 54 Ultra",
     "title": "Talk To You",
@@ -802,6 +869,28 @@
   "prompt": "tech house, 124 BPM, G minor, punchy rolling bassline, tight four-on-the-floor kick, crisp claps, shuffled percussion, chopped spoken vocal hook, dry synth stabs, short filter build and drop, club energy",
   "references": [
    {
+    "artist": "Terry Francis and Giddy Jackson",
+    "title": "Blue Wig",
+    "year": 1999,
+    "url": "https://www.youtube.com/watch?v=WC-RKrqNoSA",
+    "why": "Mixmag opens its list of tracks that invented the style with it: a simple loop, a bouncy bassline and drums added and removed slowly.",
+    "origin": true,
+    "cite": [
+     "mixmag-tech-house"
+    ]
+   },
+   {
+    "artist": "M.A.N.D.Y. vs Booka Shade",
+    "title": "Body Language",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=VaQXQdh3698",
+    "why": "Mixmag says its effect on tech house was huge: a singable main riff over plodding drums.",
+    "origin": true,
+    "cite": [
+     "mixmag-tech-house"
+    ]
+   },
+   {
     "artist": "Papa Nugs and DJ ADHD",
     "title": "The Voices",
     "year": 2026,
@@ -938,6 +1027,17 @@
   ],
   "prompt": "progressive house, 124 BPM, A minor, instrumental, deep driving bassline, rolling percussion, evolving plucked arpeggio, wide atmospheric pads, long filtered breakdown, patient build, emotive lead, hypnotic",
   "references": [
+   {
+    "artist": "Leftfield",
+    "title": "Not Forgotten",
+    "year": 1990,
+    "url": "https://www.youtube.com/watch?v=Pwvxtg1_zAs",
+    "why": "Gabriel & Dresden call it possibly the first progressive house production.",
+    "origin": true,
+    "cite": [
+     "wp-progressive-house"
+    ]
+   },
    {
     "artist": "Ezequiel Arias",
     "title": "Psychodelia",
@@ -1362,6 +1462,28 @@
   ],
   "prompt": "techno, 132 BPM, E minor, instrumental, driving four-on-the-floor kick, rumbling sub bass, offbeat 909 hats, repetitive synth motif, metallic percussion, slow filter movement, dark warehouse atmosphere, hypnotic",
   "references": [
+   {
+    "artist": "Rhythim Is Rhythim",
+    "title": "Strings of Life",
+    "year": 1987,
+    "url": "https://www.youtube.com/watch?v=vGFw2qeUp0s",
+    "why": "Derrick May's hit, considered a classic in both house and techno.",
+    "origin": true,
+    "cite": [
+     "wp-detroit-techno"
+    ]
+   },
+   {
+    "artist": "Jeff Mills",
+    "title": "The Bells",
+    "year": 1997,
+    "url": "https://www.youtube.com/watch?v=S-BlgAQ7uRQ",
+    "why": "Attack Magazine finds it hard to name a more praised techno track.",
+    "origin": true,
+    "cite": [
+     "attack-the-bells"
+    ]
+   },
    {
     "artist": "Amelie Lens",
     "title": "4am at RSO",
@@ -1914,6 +2036,30 @@
   "prompt": "drum and bass, 174 BPM, F minor, two-step breakbeat, punchy snare on two and four, deep sub bass, detuned Reese bass, rolling ghost notes, rave synth stabs, short vocal hook, rising build, hard-hitting drop, festival energy",
   "references": [
    {
+    "artist": "Goldie",
+    "title": "Inner City Life",
+    "year": 1994,
+    "url": "https://www.youtube.com/watch?v=XXg_mjsV_bk",
+    "why": "Magnetic's number one drum and bass track, for its songwriting, atmosphere and club pressure.",
+    "origin": true,
+    "cite": [
+     "magnetic-dnb",
+     "kmag-calibre"
+    ]
+   },
+   {
+    "artist": "Roni Size and Reprazent",
+    "title": "Brown Paper Bag",
+    "year": 1997,
+    "url": "https://www.youtube.com/watch?v=UVTGs7dYLDY",
+    "why": "In Magnetic's top five of the genre.",
+    "origin": true,
+    "cite": [
+     "magnetic-dnb",
+     "yt-brown-paper-bag"
+    ]
+   },
+   {
     "artist": "Kanine",
     "title": "Power",
     "year": 2026,
@@ -2045,6 +2191,28 @@
   ],
   "prompt": "liquid drum and bass, 172 BPM, E minor, smooth rolling breakbeat, warm sub bass, Rhodes electric piano chords, lush string pads, soulful female vocal, jazzy guitar licks, airy reverb, emotional melodic, late night",
   "references": [
+   {
+    "artist": "Calibre and High Contrast",
+    "title": "Mr Majestic",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=XJKYS_RgZaE",
+    "why": "Kmag calls it a classic: an old Amen break under a comforting, rolling bassline.",
+    "origin": true,
+    "cite": [
+     "kmag-calibre"
+    ]
+   },
+   {
+    "artist": "High Contrast",
+    "title": "If We Ever",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=Pz1W1OLkw14",
+    "why": "Mixmag calls it a classic: Diane Charlemagne sings over shaking breaks and orchestral synths.",
+    "origin": true,
+    "cite": [
+     "mixmag-liquid"
+    ]
+   },
    {
     "artist": "Gabriella Bongo ft. Shayla Marie",
     "title": "Lights Out",
@@ -3434,6 +3602,28 @@
   "prompt": "uplifting trance, 138 BPM, A major, instrumental, soaring supersaw lead, emotional chord progression, offbeat bassline, four-on-the-floor kick, sidechain pumping string pads, plucked arpeggios, long orchestral breakdown, snare roll build, euphoric festival drop",
   "references": [
    {
+    "artist": "Rank 1",
+    "title": "Airwave",
+    "year": 1999,
+    "url": "https://www.youtube.com/watch?v=lRFr244QLFM",
+    "why": "Number 10 in the UK. Digital DJ Tips says it caught the euphoria of late 1990s trance.",
+    "origin": true,
+    "cite": [
+     "djtips-trance"
+    ]
+   },
+   {
+    "artist": "Push",
+    "title": "Universal Nation",
+    "year": 1998,
+    "url": "https://www.youtube.com/watch?v=ZnBeTPpr98g",
+    "why": "Digital DJ Tips says both progressive and uplifting trance DJs favoured it.",
+    "origin": true,
+    "cite": [
+     "djtips-trance"
+    ]
+   },
+   {
     "artist": "Wavetraxx and HKL",
     "title": "Music (Extended Mix)",
     "year": 2026,
@@ -3574,6 +3764,18 @@
   ],
   "prompt": "hardstyle, 150 BPM, F minor, distorted pitched kick, reverse bass, euphoric supersaw melody, screech synth stabs, emotional breakdown with vocal, snare roll build, big festival drop, wide stadium reverb",
   "references": [
+   {
+    "artist": "Showtek",
+    "title": "FTS",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=3RTqJDH_sJo",
+    "why": "Hardnews calls it the duo's number one hardstyle track.",
+    "origin": true,
+    "cite": [
+     "hardnews-hardstyle",
+     "mb-fts"
+    ]
+   },
    {
     "artist": "Da Tweekaz",
     "title": "Losing Gravity",
@@ -6152,6 +6354,30 @@
   "prompt": "goa trance, 145 BPM, E phrygian dominant, deep sub-heavy kick, rolling 16th bassline, squelching resonant acid leads, layered eastern melodies, tabla percussion, evolving arpeggios, science fiction vocal sample, long hypnotic build, instrumental",
   "references": [
    {
+    "artist": "Astral Projection",
+    "title": "Mahadeva",
+    "year": 1995,
+    "url": "https://www.youtube.com/watch?v=onquKz5SYRs",
+    "why": "One guide says it is on every top list of the style.",
+    "origin": true,
+    "cite": [
+     "karangill-goa",
+     "yt-mahadeva"
+    ]
+   },
+   {
+    "artist": "Man With No Name",
+    "title": "Teleport",
+    "year": 1994,
+    "url": "https://www.youtube.com/watch?v=ct-KcEiKB8w",
+    "why": "One guide counts it among the most famous Goa trance tracks. It also entered the UK chart.",
+    "origin": true,
+    "cite": [
+     "karangill-goa",
+     "trancentral-mwnn"
+    ]
+   },
+   {
     "artist": "Afgin",
     "title": "Paramatma",
     "year": 2026,
@@ -6825,6 +7051,29 @@
   ],
   "prompt": "acid trance, 140 BPM, A minor, squelching TB-303 lead, resonant filter sweeps, driving four-on-the-floor kick, offbeat open hats, snare rolls, airy pad breakdown, hypnotic rave energy, instrumental",
   "references": [
+   {
+    "artist": "Union Jack",
+    "title": "Two Full Moons and a Trout",
+    "year": 1994,
+    "url": "https://www.youtube.com/watch?v=B631aGiDcqs",
+    "why": "The first single of a duo that NTS files under acid and tech trance; a club favourite of the early 1990s.",
+    "origin": true,
+    "cite": [
+     "wp-union-jack",
+     "nts-union-jack"
+    ]
+   },
+   {
+    "artist": "Emmanuel Top",
+    "title": "Acid Phase",
+    "year": 1994,
+    "url": "https://www.youtube.com/watch?v=1ZXR5761Gzc",
+    "why": "909originals calls it Top's best work: a pumping techno riff, then a haunting 303 and a long breakdown.",
+    "origin": true,
+    "cite": [
+     "909-acid-phase"
+    ]
+   },
    {
     "artist": "Arara",
     "title": "Satori Waves",
@@ -7662,6 +7911,18 @@
   "prompt": "tech trance, 140 BPM, F minor, loud driving kick, rolling bassline, distorted hi-hats, sharp claps, resonant synth riff, acid accents, short breakdown, snare roll build, peak time energy, instrumental",
   "references": [
    {
+    "artist": "Marco V",
+    "title": "Simulated",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=iPwigz9qy_I",
+    "why": "A Dutch Top 40 hit of 2002 by a producer whom Wikipedia calls a pioneer of tech trance.",
+    "origin": true,
+    "cite": [
+     "wp-marco-v",
+     "yt-simulated"
+    ]
+   },
+   {
     "artist": "Mark Sherry",
     "title": "Kill The Lights",
     "year": 2026,
@@ -7804,6 +8065,28 @@
   "prompt": "vocal trance, 138 BPM, B minor, soaring female vocal, offbeat bass, four-on-the-floor kick, supersaw chords, piano breakdown, lush pads, snare roll build, euphoric, emotional",
   "references": [
    {
+    "artist": "Motorcycle",
+    "title": "As the Rush Comes",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=FGH8rnraxoE",
+    "why": "Gabriel & Dresden with the singer JES; in Armada's list of 100 vocal trance classics.",
+    "origin": true,
+    "cite": [
+     "armada-vocal-100"
+    ]
+   },
+   {
+    "artist": "iiO",
+    "title": "Rapture",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=on8DJBt07eU",
+    "why": "An Ibiza club favourite sung by Nadia Ali. Armada's list picks the Armin van Buuren remix; this is the original.",
+    "origin": true,
+    "cite": [
+     "armada-vocal-100"
+    ]
+   },
+   {
     "artist": "Stargazers feat. Jess Morgan",
     "title": "Set Your Heaven Free",
     "year": 2026,
@@ -7939,6 +8222,17 @@
   ],
   "prompt": "breakcore, 180 BPM, E minor, frantic chopped amen breaks, stuttering drum edits, reese bass, hoover stabs, nostalgic atmospheric pads, pitched vocal samples, sudden stops, glitchy, chaotic",
   "references": [
+   {
+    "artist": "Venetian Snares",
+    "title": "Szamár Madár",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=RD9XSQaLV3I",
+    "why": "From an album that a Resident Advisor critic calls one of the most important in breakcore.",
+    "origin": true,
+    "cite": [
+     "wp-rossz-csillag"
+    ]
+   },
    {
     "artist": "Machine Girl",
     "title": "Psychofiller",
@@ -9535,6 +9829,18 @@
   "prompt": "UK hard house, 150 BPM, E minor, pounding four-on-the-floor kick, offbeat bass stabs, hoover synth riff, horn stabs, long string note break, drum roll drop, shouted vocal hook, peak-time energy",
   "references": [
    {
+    "artist": "Tony De Vit",
+    "title": "The Dawn",
+    "year": 2000,
+    "url": "https://www.youtube.com/watch?v=41byAsUpI20",
+    "why": "Released after his death; 909originals counts it among the hard house classics.",
+    "origin": true,
+    "cite": [
+     "909-de-vit",
+     "mb-the-dawn"
+    ]
+   },
+   {
     "artist": "Lisa Lashes",
     "title": "I Can't Wait",
     "year": 2026,
@@ -9696,6 +10002,18 @@
   ],
   "prompt": "jump up drum and bass, 175 BPM, F minor, two-step drum and bass beat, hard compressed snare, robotic talking bass, call and response riff, heavy sub, short vocal sample, drum fills, mostly instrumental",
   "references": [
+   {
+    "artist": "DJ Zinc",
+    "title": "Super Sharp Shooter",
+    "year": 1995,
+    "url": "https://www.youtube.com/watch?v=ByqSxjMo_5A",
+    "why": "Wikipedia lists it among the popular tracks of early jump-up. It fuses hip hop and jungle.",
+    "origin": true,
+    "cite": [
+     "wp-ragga-jungle",
+     "wp-dj-zinc"
+    ]
+   },
    {
     "artist": "Serum",
     "title": "Stonkers Inc",
@@ -11807,6 +12125,28 @@
   "prompt": "fidget house, 128 BPM, G minor, pitch-bent dirty bassline, glitchy four-on-the-floor beat, chopped vocal snippets, rave synth stabs, stutter edits, swung percussion, late 2000s club energy",
   "references": [
    {
+    "artist": "Switch",
+    "title": "A Bit Patchy",
+    "year": 2006,
+    "url": "https://www.youtube.com/watch?v=vqBeK-ewrOI",
+    "why": "An underground anthem from the producer most tied to the style.",
+    "origin": true,
+    "cite": [
+     "linenoise-fidget"
+    ]
+   },
+   {
+    "artist": "Kid Cudi",
+    "title": "Day 'n' Nite (Crookers Remix)",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=P_mggKfaVmc",
+    "why": "6AM credits this remix with much of the rise of the genre.",
+    "origin": true,
+    "cite": [
+     "6am-fidget"
+    ]
+   },
+   {
     "artist": "Mad Mick",
     "title": "CAN'T SIT STILL",
     "year": 2026,
@@ -11956,6 +12296,17 @@
   ],
   "prompt": "french house, french touch, 123 BPM, E minor, filtered disco loop, phaser sweeps, heavy sidechain pumping, funk bassline, four-on-the-floor kick, claps, vocoder vocal phrase, late 1990s Paris club feel",
   "references": [
+   {
+    "artist": "Stardust",
+    "title": "Music Sounds Better With You",
+    "year": 1998,
+    "url": "https://www.youtube.com/watch?v=Hf244LCkkLc",
+    "why": "A defining French Touch record by Thomas Bangalter, Alan Braxe and Benjamin Diamond.",
+    "origin": true,
+    "cite": [
+     "routenote-french-touch"
+    ]
+   },
    {
     "artist": "Les Loups",
     "title": "That Feeling",
@@ -12269,6 +12620,17 @@
   ],
   "prompt": "future house, 126 BPM, F minor, metallic elastic FM bassline, four-on-the-floor kick, offbeat hi-hats, organ chords, chopped vocal hook, snare roll build, punchy drop, clean modern mix",
   "references": [
+   {
+    "artist": "Tchami",
+    "title": "Promesses",
+    "year": 2013,
+    "url": "https://www.youtube.com/watch?v=iPioLizQKuc",
+    "why": "The title track of the debut EP that helped set the darker French form of the style.",
+    "origin": true,
+    "cite": [
+     "wp-future-house"
+    ]
+   },
    {
     "artist": "Don Diablo and A$AP Ferg",
     "title": "Plain Jane",
@@ -16192,6 +16554,17 @@
   "prompt": "dark ambient, 60 BPM, D minor, beatless, deep evolving drones, sub rumble, cavernous reverb, metallic scrapes, distant ritual choir, field recordings, desolate mood, instrumental",
   "references": [
    {
+    "artist": "Lustmord",
+    "title": "Heresy, part 1",
+    "year": 1990,
+    "url": "https://www.youtube.com/watch?v=mW-ZbEHeICw",
+    "why": "From the album that Fact calls the crowning achievement of dark ambient.",
+    "origin": true,
+    "cite": [
+     "wp-heresy"
+    ]
+   },
+   {
     "artist": "Atrium Carceri",
     "title": "Somnarch (full album)",
     "year": 2026,
@@ -16822,6 +17195,17 @@
   "prompt": "darkwave, post-punk, 120 BPM, E minor, cold analog synths, driving eighth-note bass, drum machine, chorus guitar, deep baritone vocal, gated reverb snare, melancholic nocturnal mood",
   "references": [
    {
+    "artist": "Clan of Xymox",
+    "title": "A Day",
+    "year": 1985,
+    "url": "https://www.youtube.com/watch?v=aIvF1axgAxA",
+    "why": "The first single of a debut album that Wikipedia files under dark wave.",
+    "origin": true,
+    "cite": [
+     "wp-clan-of-xymox"
+    ]
+   },
+   {
     "artist": "Boy Harsher",
     "title": "Faulty",
     "year": 2026,
@@ -16949,6 +17333,17 @@
   ],
   "prompt": "electro-industrial, 125 BPM, C# minor, distorted sequenced synth bass, hard machine drums, metallic percussion, film dialogue samples, dissonant pads, processed raspy vocal, dark dense mix",
   "references": [
+   {
+    "artist": "Front Line Assembly",
+    "title": "Mindphaser",
+    "year": 1992,
+    "url": "https://www.youtube.com/watch?v=tfPn--fySm4",
+    "why": "The first single of their electro-industrial album Tactical Neural Implant.",
+    "origin": true,
+    "cite": [
+     "wp-tactical-neural"
+    ]
+   },
    {
     "artist": "Front Line Assembly x ULTRA SUNN",
     "title": "Mechvirus (remix)",
