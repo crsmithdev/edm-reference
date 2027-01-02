@@ -1,0 +1,27 @@
+/* The dark theme of both layouts. The family colour moves from the ground to the ink: a deep tint behind, the full colour for the name and the sound. */
+[data-theme=dark]{color-scheme:dark;--k:#eceef0;--s:#a3a9b1;--hot:#fff}
+[data-theme=dark] ::selection{background:var(--c);color:#15171a}
+[data-theme=dark] .tpl{color:#e0a458}[data-theme=dark] .seek::after{background:#fff}
+[data-theme=dark] :is(.act,.pl){background:#eceef0;color:#15171a}[data-theme=dark] :is(.act,.pl):hover{background:#fff}
+[data-theme=dark] :is(.stops button,.harm b){color:#15171a}
+
+[data-theme=dark] .full{--w:#17191c;--f:#23262a;--r:#2f3338;background:var(--w);color:var(--k)}
+[data-theme=dark] .full #top{background:#0f1012}[data-theme=dark] .full #tabs button[aria-pressed=true]{background:#eceef0;color:#15171a}[data-theme=dark] .full #tabs [aria-pressed=true] small{color:#4f5352}
+[data-theme=dark] .full :is(#tabs button:hover,#top input:focus){background:#23262a}
+[data-theme=dark] .full #list .at,[data-theme=dark] .full #list .at small{color:#15171a}
+[data-theme=dark] .full #head{background:color-mix(in oklab,var(--c) 20%,#17191c)}[data-theme=dark] .full #head h1{color:var(--c)}
+[data-theme=dark] .full #head .pl{background:var(--c);color:#15171a}[data-theme=dark] .full #head .wave,[data-theme=dark] .full #head .roll svg{fill:var(--c)}
+[data-theme=dark] .full #head .form u{background:var(--c)}[data-theme=dark] .full #head .form u.no{background:#ffffff14}
+[data-theme=dark] .full #head .roll .seek{background:#0000003d}[data-theme=dark] .full #head .bt{fill:#ffffff24}[data-theme=dark] .full .bt{fill:#434951}
+[data-theme=dark] .full .go:hover{color:#15171a}[data-theme=dark] .full .hd .go:hover{color:inherit;background:none}[data-theme=dark] .full .out:hover{background:var(--f);color:var(--s)}
+[data-theme=dark] .full .mix{border-color:var(--r)}
+
+[data-theme=dark] .session{--g:#0c0d0e;--p:#24272a;--w:#1b1d20;background:var(--g);color:var(--k)}
+[data-theme=dark] .session #top .pl{background:var(--c);color:#15171a}[data-theme=dark] .session #top .wave{fill:var(--c)}
+[data-theme=dark] .session #tabs button:hover{background:#33373b}[data-theme=dark] .session #tabs button[aria-pressed=true]{background:#eceef0;color:#15171a}[data-theme=dark] .session #tabs [aria-pressed=true] small{color:#4f5352}
+[data-theme=dark] .session .col{background:#141618}[data-theme=dark] .session .col h4,[data-theme=dark] .session .col h4 small{color:#15171a}
+[data-theme=dark] .session .cell{background:color-mix(in oklab,var(--c) 24%,#1b1d20)}[data-theme=dark] .session .cell::before{border-left-color:var(--c)}[data-theme=dark] .session .cell.mute::before{box-shadow:inset 0 0 0 1px #fff7}
+[data-theme=dark] .session .cell:hover{background:color-mix(in oklab,var(--c) 42%,#1b1d20)}
+[data-theme=dark] .session .cell.at,[data-theme=dark] .session .cell.at small{background:var(--c);color:#15171a}[data-theme=dark] .session .cell.at::before{border-left-color:#15171a}
+[data-theme=dark] .session #chain h3{background:#33373b;color:var(--k)}[data-theme=dark] .session .go{background:color-mix(in oklab,var(--c) 28%,#1b1d20)}[data-theme=dark] .session .go:hover{background:color-mix(in oklab,var(--c) 45%,#1b1d20)}[data-theme=dark] .session .out{background:var(--p)}
+[data-theme=dark] .session .bt{fill:#454b50}

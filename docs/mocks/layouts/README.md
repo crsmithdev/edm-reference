@@ -13,6 +13,7 @@ The request: "keep trying, something a little more conventional but not like the
 - **The sound is the widest thing in the head.** A genre shows the waveform of its clip, and a pattern shows its notes. A click in either one plays from there.
 - **Full page sorts by name, Session sorts by tempo or year.** One is for a name you know, the other is for comparison.
 - **Patterns play through the page's own player.** `build.js` copies it out of the built page, so the mock has no second version.
+- **The dark theme moves the family colour from the ground to the ink.** The user asked what a dark version looks like. A full colour band glares on a dark page, so the head is a deep tint, and the name and the sound take the full colour. The chosen row keeps the solid colour. `dark.css` holds it, and the button at the top right changes the theme.
 
 ## Make the data
 

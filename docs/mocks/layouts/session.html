@@ -19,7 +19,7 @@ button,input{font:inherit;color:inherit;background:none;border:0;cursor:pointer;
 body:has(#dock-host) .mix{padding-right:108px}#dock-host{flex-direction:row-reverse!important;right:8px!important;bottom:1px!important}
 @media(max-width:1100px){#top{grid-template-columns:auto 180px minmax(0,1fr) auto 150px}#top dl{display:none}}
 @media(max-width:800px){#top{grid-template-columns:auto minmax(0,1fr) auto 90px}#top .now{display:none}.col{flex-basis:150px}#chain>.wide{flex-basis:60%}.mix p{display:none}.stops{flex:1;overflow:auto}}
-</style></head><body><header id="top"><div id="go"></div><div class="nm"></div><div class="now"></div><dl></dl><div id="add"></div><input id="q" type="search" placeholder="Search" aria-label="Search" autocomplete="off"></header><nav id="tabs"></nav><nav id="grid" aria-label="Items"></nav><main id="chain"></main><div id="foot"></div>
+</style><link rel="stylesheet" href="dark.css"><script>document.documentElement.dataset.theme=localStorage.layoutTheme||'dark'</script></head><body class="session"><header id="top"><div id="go"></div><div class="nm"></div><div class="now"></div><dl></dl><div id="add"></div><input id="q" type="search" placeholder="Search" aria-label="Search" autocomplete="off"></header><nav id="tabs"></nav><nav id="grid" aria-label="Items"></nav><main id="chain"></main><div id="foot"></div>
 <script src="data.js"></script><script src="core.js"></script><script>
 order=(a,b)=>(a.bpm||0)-(b.bpm||0)||(parseInt(a.when)||0)-(parseInt(b.when)||0);let listed='',shown='';
 function draw(move){const x=by.get(S.cur),id=soundOf(x);document.documentElement.style.setProperty('--c',hue(x));$('#tabs').innerHTML=tabs();
