@@ -1,7 +1,7 @@
 /* The dark theme of both layouts. The family colour moves from the ground to the ink: a deep tint behind, the full colour for the name and the sound. */
 [data-theme=dark]{color-scheme:dark;--k:#eceef0;--s:#a3a9b1;--hot:#fff}
 [data-theme=dark] ::selection{background:var(--c);color:#15171a}
-[data-theme=dark] .tpl{color:#e0a458}[data-theme=dark] .seek::after{background:#fff}
+[data-theme=dark] .tpl{color:#ff9a80}[data-theme=dark] .seek::after{background:#fff}
 [data-theme=dark] :is(.act,.pl){background:#eceef0;color:#15171a}[data-theme=dark] :is(.act,.pl):hover{background:#fff}
 [data-theme=dark] :is(.stops button,.harm b){color:#15171a}
 

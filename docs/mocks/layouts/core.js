@@ -2,7 +2,11 @@
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),key=s=>s.trim().toLowerCase();
 const SECTIONS=[['genres','Genres'],['drums','Drums'],['basslines','Bass'],['chords','Chords'],['structures','Structures'],['sounds','Sounds'],['instruments','Instruments'],['concepts','Concepts'],['scenes','Scenes'],['short','Short entries']];
-const HUES=['#ffcb6b','#ff7088','#82aaff','#c792ea','#c3e88d','#f78c6c','#5fe0c7','#ff9cda','#89ddff','#d9a066'];
+// No yellow, amber or lime: blue leads, and the warm end stops at coral.
+const HUES=['#74a9ff','#ff7186','#56d3a0','#cf8fff','#3dd3d0','#ff9a80','#a79dff','#ff92cb','#86d6ff','#b6c1d3'];
+Object.assign(FAMS,{'House':'#74a9ff','Techno':'#ff7186','Trance':'#a79dff','Bass':'#cf8fff','Breakbeat and drum and bass':'#56d3a0','Hard dance and hardcore':'#ff9a80','Disco and synth':'#ff92cb','Electro and breaks':'#3dd3d0','Ambient and downtempo':'#86d6ff','Electronica':'#b6c1d3',
+ 'Latin and Brazilian club':'#f0837a','African club':'#e0a3a0','Asian club':'#f5b3d6','Industrial and noise':'#8f9bb8','Experimental':'#c9bdf5','Pop and wave':'#8b8cff','Phonk and internet':'#e07fe8','Game and chip':'#8fe3c4',
+ 'Other electronic':'#86d6ff','Rock':'#ff9a80','Latin, African and Caribbean':'#ff92cb','Hip-hop':'#74a9ff','Pop':'#a79dff','R&B, soul and gospel':'#cf8fff','Folk and country':'#56d3a0','Classical, score and world':'#c9bdf5','Metal':'#ff7186','Traditional':'#b6c1d3','Jazz':'#3dd3d0'});
 const techs=new Map(D.techniques.map(t=>[t.id,t])),clips=new Map(D.clips.map(c=>[c.id,c]));
 const bpmIn=p=>+(p.match(/(\d+)[^,]*bpm/i)||[])[1]||0;
 const ITEMS=[
