@@ -17,7 +17,7 @@ name of that list that matches a full entry or its synonym gives the full entry 
 _Avoid_: wheel genre, blend genre
 
 **Lens**:
-One of the four views of a full entry: Sound, Make, History, Relations.
+One of the four parts of a full entry, one below the other on its page: Sound, Make, History, Relations.
 
 **Evidence**:
 The kind of support of a statement. _Sourced_: a source that was opened says it. _Measured_: counted from a named dataset.

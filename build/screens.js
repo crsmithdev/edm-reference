@@ -2,7 +2,7 @@
 // They run with app.js in one script and use its helpers.
 
 /* ---------- compare ---------- */
-const LET='ABC',FEEL={'Four-on-the-floor':'#ffcb6b','Broken beat':'#82aaff','Half-time':'#c3e88d','':'#676e95'};
+const LET='ABC',FEEL={'Four-on-the-floor':'#74a9ff','Broken beat':'#ff7186','Half-time':'#56d3a0','':'#8a919a'};
 const compareAt=names=>'#compare='+names.map(encodeURIComponent).join('|');
 /** How two genres are tied in the lineage data, as a sentence. */
 function tieOf(a,b){
@@ -54,7 +54,7 @@ function drawPlot(){
   const gx=Math.round((x.year?fx(x.year):W-28)/cell),gy=Math.round(fy(x.bpm)/cell);
   search:for(let r=0;r<40;r++)for(let dx=-r;dx<=r;dx++)for(const dy of r?[-(r-Math.abs(dx)),r-Math.abs(dx)]:[0]){
    const k=`${gx+dx},${gy+dy}`;if(taken.has(k))continue;taken.add(k);spots.set(x.n,[(gx+dx)*cell,(gy+dy)*cell]);break search}}
- const cur=byName.get(M.at),kin=cur?new Set([...cur.parents,...cur.kids]):new Set,shown=x=>!M.family||x.g==M.family,tint=x=>M.hue=='feel'?FEEL[x.feel]:FAMS[x.g][1];
+ const cur=byName.get(M.at),kin=cur?new Set([...cur.parents,...cur.kids]):new Set,shown=x=>!M.family||x.g==M.family,tint=x=>M.hue=='feel'?FEEL[x.feel]:x.l;
  const edge=(a,b,c)=>{const p=spots.get(a),q=spots.get(b);return p&&q?`<path class="${c}" d="M${p[0]} ${p[1]}C${(p[0]+q[0])/2} ${p[1]},${(p[0]+q[0])/2} ${q[1]},${q[0]} ${q[1]}"/>`:''};
  // names: the chosen genre and its lineage, or the genres with the most links when none is chosen
  const ties=x=>x.parents.length+x.kids.length,year=n=>byName.get(n).year||0,boxes=[];
@@ -72,7 +72,7 @@ function drawSide(){
  const x=byName.get(M.at),side=$('#side');
  if(!x){side.innerHTML=`<h2>All genres</h2>${note(`Across: the year a genre began, or the middle of the years that its source gives. Up: the tempo of the prompt. ${genres.filter(g=>!g.year).length} genres with no year stand at the right. Dots that share a place sit side by side.`)}${note('The names are the genres with the most lineage links.')}`;return}
  const kin=a=>a.length?`<ul>${a.slice(0,10).map(n=>`<li>${node(n)}</li>`).join('')}${a.length>10?`<li class="note">and ${a.length-10} more</li>`:''}</ul>`:note('None listed in the sources'),parent=x.parents.find(p=>byName.get(p)?.full);
- sketchOf(x);side.style.setProperty('--l',mark(x)[1]);side.scrollTop=0;
+ sketchOf(x);side.style.setProperty('--l',x.l);side.scrollTop=0;
  side.innerHTML=`<h2>${esc(x.n)}</h2>${note(esc(x.g))}${vitals(x)}
  <div class="acts">${x.clip?`<button class="btn sm main" data-clip="${esc(x.n)}" data-label>${ICON.play}<span>Play clip</span></button>`:''}<button class="btn sm ${x.clip?'':'main'}" data-sketch="sketch:${esc(x.n)}" data-label>${ICON.play}<span>Play sketch</span></button>${addBtn(x)}</div>
  <p>${esc(x.full.definition[0][0])}</p><p class="flow"><a class="link" href="${address(x.n)}">Open the entry</a>${parent?`<a class="link" href="${compareAt([x.n,parent])}">Compare with ${esc(parent)}</a>`:''}</p>
@@ -100,5 +100,6 @@ function drawAbout(){
  ['Your verdicts',`<p>${ruled.length?`Judged: ${flat}.`:'None yet. An entry asks for one under its clip, its prompt and its patterns.'}</p>${ruled.length?`<div class="acts"><button class="btn" data-export>${ICON.down}Save review.json</button></div>${note('The verdicts stay in this browser. Put the saved file in the data folder of the project and build the page again to keep them.')}${bullets(ruled.map(([id,v])=>`${esc(title(id))}: <b>${v=='fits'?'fits':'does not fit'}</b>`))}`:''}`],
  ['Guesses',`<p>A tinted box with a dashed edge marks a part that no source backs, or that nobody has checked by ear. Its button takes a better example.</p>${kv(Object.entries(PARTS).map(([part,label])=>[label,`${genres.filter(x=>guessOf(x.full,part)).length} of ${genres.length}`]))}`],
  ...(given.length?[['Your better examples',`${bullets(given.map(g=>`${PARTS[split(g.id)[0]]}, ${esc(split(g.id)[1])}: ${esc(g.link||g.text)}. <b>${g.sent?'Sent':'Not sent'}</b>`))}<div class="acts">${given.some(g=>!g.sent)?'<button class="btn" data-resend>Send the rest</button>':''}<button class="btn" data-examples>${ICON.down}Save better-examples.json</button></div>`]]:[]),
- ['Keys',kv([['/','Search. “acid house vs acid techno” compares two genres.'],['Up, Down','Move through the list'],['1 to 4','Change the way to read a genre. On the compare screen, 1 to 3 play the clips.'],['Space','Play or stop'],['S','Play the sketch'],['A','Add to the blend']])]];
- $('#entry').innerHTML=`${back}<h2>About the evidence</h2><p class="prompt">Each statement of this reference is sourced, measured, computed by a named rule, or marked as a template.</p>${secs(sourced(ids,parts))}`}
+ ['Keys',kv([['/','Search. “acid house vs acid techno” compares two genres.'],['Up, Down','Move through the list'],['1 to 4','Move to a part of a genre. On the compare screen, 1 to 3 play the clips.'],['Space','Play or stop'],['S','Play the sketch'],['A','Add to the blend']])]];
+ head('About the evidence','Each statement of this reference is sourced, measured, computed by a named rule, or marked as a template.');
+ $('#entry').innerHTML=sheet(sourced(ids,parts))}

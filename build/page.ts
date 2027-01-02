@@ -177,7 +177,7 @@ const parts: Record<string, string> = {
   "/*BETTER*/": await text("build/better.js"),
   "/*FIGURES*/": await text("build/figures.js"),
   "/*APP*/": await text("build/app.js"),
-  "/*FONT*/": Buffer.from(await Bun.file("build/overpass.woff2").arrayBuffer()).toString("base64"),
+  "/*FONT*/": Buffer.from(await Bun.file("build/familjen.woff2").arrayBuffer()).toString("base64"),
 };
 const page = (await text("build/page.html")).replace(/\/\*(?:DATA|PLAYER|SCREENS|BETTER|FIGURES|APP|FONT)\*\//g, (slot) => parts[slot]);
 await Bun.write("site/index.html", page);

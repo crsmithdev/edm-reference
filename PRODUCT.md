@@ -30,8 +30,10 @@ A desktop browser beside a DAW, often in a short window (about 1280 by 613 CSS p
 
 - Static page: one `index.html` with its data, plus local clips. `bun build/page.ts` builds it. It works with no server, and
   `bun serve.ts` serves it with the shelf around it.
-- 568 local clips, Web Audio playback of patterns and sketches, MIDI download, one search over all things, light and dark
-  modes.
+- 568 local clips, Web Audio playback of patterns and sketches, MIDI download, one search over all things, and a dark
+  mode with a switch to a light one.
+- Ten sections run along the top, the items of one stand in a list by family or kind, and the chosen item fills the rest. Its parts
+  flow into as many columns as the window holds, with no tabs inside (`docs/mocks/layouts/README.md`).
 - The blend rule stays: one item from each in turn, repeats skipped, only the first tempo and key kept, 1,000 characters.
 - Two or three genres compare on one screen, and a map places the 757 full entries by year and tempo.
 - Section lengths, tempo, minor keys and loudness come from open datasets, for the styles that those cover.
