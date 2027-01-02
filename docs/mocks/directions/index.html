@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Three directions: EDM reference</title><style>
+@font-face{font-family:Familjen;src:url(familjen-grotesk-wght.woff2);font-weight:400 700}
+*{box-sizing:border-box;margin:0}html,body{height:100%}body{display:grid;grid-template-rows:42px minmax(0,1fr);background:#26272b;color:#fff;font:500 15px/1 Familjen,sans-serif}nav{display:flex;gap:4px;align-items:center;padding:0 12px}a{color:#c9cad0;text-decoration:none;padding:8px 14px;border-radius:16px}a:hover{color:#fff}a[aria-current=true]{background:#fff;color:#1b1c1f}/* the shelf adds its note buttons to the framed page too, and those can reach it */
+#dock-host{display:none!important}iframe{width:100%;height:100%;border:0;display:block}
+</style></head><body><nav><a href="label.html" target="view" aria-current="true">1 White label</a><a href="signal.html" target="view">2 Signal field</a><a href="machine.html" target="view">3 Groove machine</a></nav><iframe name="view" src="label.html" title="The direction" allow="autoplay; clipboard-write"></iframe>
+<script>document.querySelector('nav').onclick=e=>{if(e.target.matches('a'))for(const a of document.querySelectorAll('nav a'))a.setAttribute('aria-current',a==e.target)}</script></body></html>

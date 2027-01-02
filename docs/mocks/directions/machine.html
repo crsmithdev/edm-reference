@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Groove machine: EDM reference</title><style>
+@font-face{font-family:Archivo;src:url(archivo-wdth.woff2);font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box;margin:0;padding:0}:root{--case:#cfd2cd;--deep:#b9bdb7;--k:#1d1f1e;--s:#4b504c;--red:#d8392b;--or:#ef8a1d;--ye:#f2cf3a;--wh:#f7f6f0;--lcd:#232a24;--glow:#d7f0a5}
+html,body{height:100%}body{background:var(--case);color:var(--k);font:500 14px/1.4 Archivo,sans-serif;display:grid;grid:auto minmax(0,1fr) auto/268px minmax(0,1fr);overflow:hidden}
+button,input{font:inherit;color:inherit;background:none;border:0;cursor:pointer}:focus-visible{outline:3px solid var(--k);outline-offset:2px}::selection{background:var(--or)}
+header{grid-column:1/-1;display:grid;grid-template-columns:268px minmax(0,1fr) auto;align-items:stretch;border-bottom:2px solid var(--k)}
+.brand{padding:14px 20px;font-weight:900;font-stretch:125%;font-size:17px;letter-spacing:-.02em;align-self:center}
+.lcd{background:var(--lcd);color:var(--glow);padding:12px 20px;display:flex;gap:26px;align-items:center;min-width:0}.lcd h1{font-weight:700;font-stretch:112%;font-size:30px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}.lcd b{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums}.lcd small{font-size:13px;opacity:.85}
+.run{width:150px;background:var(--red);color:#fff;font-weight:800;font-size:17px;border-left:2px solid var(--k)}.run:hover{background:#bb2d20}.run.on{background:var(--k)}
+#bank{border-right:2px solid var(--k);display:flex;flex-direction:column;min-height:0}#bank input{height:42px;padding:0 20px;border-bottom:2px solid var(--k);outline:0;cursor:text}#bank input::placeholder{color:var(--s)}#bank input:focus{background:var(--wh)}#rows{overflow:auto;flex:1;scrollbar-width:thin;scrollbar-color:var(--s) transparent}
+#rows button{display:grid;grid-template-columns:38px minmax(0,1fr) 52px;gap:8px;align-items:center;width:100%;height:32px;padding:0 14px 0 20px;text-align:left;font-weight:600;content-visibility:auto;contain-intrinsic-size:auto 32px}#rows span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#rows i{font-style:normal;font-weight:500;color:var(--s);font-variant-numeric:tabular-nums}#rows svg{height:16px;width:52px}#rows button:hover{background:var(--deep)}#rows .at{background:var(--k);color:var(--wh)}#rows .at i{color:inherit}
+main{padding:18px 26px 14px;display:flex;flex-direction:column;min-height:0;gap:14px;overflow:auto}
+/* three voices of sixteen keys, in the four colours of the step keys on a rhythm composer */
+#grid{flex:1;display:grid;grid-template-columns:76px repeat(16,minmax(0,1fr));grid-template-rows:repeat(3,minmax(54px,1fr)) 16px;gap:8px}#grid .v{align-self:center;font-weight:800;font-size:15px}#grid .v small{display:block;font-weight:500;font-size:13px;color:var(--s)}
+.key{border-radius:5px;background:var(--deep);position:relative;transition:background-color .12s}.key::after{content:"";position:absolute;left:50%;top:10px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#0003}.key:hover{background:#a8ada6}.key.on{background:var(--h)}.key.soft{background:color-mix(in srgb,var(--h) 52%,var(--deep))}.key.on::after{background:var(--k)}.key.b{margin-left:7px}.key.now{translate:0 3px}.key.now::after{background:var(--red);box-shadow:0 2px 6px #d8392b88}.key.on.now{background:var(--k)}
+#grid .t{font-size:13px;text-align:center;color:var(--s);font-variant-numeric:tabular-nums;line-height:16px}#grid .t.b{margin-left:7px}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:6px 34px}.info p{max-width:60ch}.info .p{font-weight:600}.info .f{color:var(--s);margin-top:4px}
+footer{grid-column:1/-1;border-top:2px solid var(--k);display:flex;gap:10px;align-items:center;padding:9px 20px;min-width:0}footer button{height:34px;padding:0 14px;border-radius:5px;background:var(--wh);font-weight:700;white-space:nowrap}footer button:hover{background:#fff}footer .go{background:var(--or)}footer .go:hover{background:#f79c3b}footer button:disabled{opacity:.45}#mix{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:800px){body{grid:auto minmax(0,1fr) 210px auto/1fr}header{grid-template-columns:1fr auto}.brand{display:none}.run{width:88px}.lcd{padding:10px 14px;gap:12px}.lcd h1{font-size:20px}.lcd b{font-size:20px}.lcd small{display:none}#bank{order:3;border:0;border-top:2px solid var(--k)}main{order:2;padding:12px}#grid{flex:none;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:none;gap:5px}#grid .v{grid-column:1/-1}#grid .v small{display:inline;margin-left:6px}#grid .t{display:none}.key{height:38px}.key.b{margin-left:0}.info{grid-template-columns:1fr}footer{order:4;padding:8px 12px;gap:6px}footer button{padding:0 10px;font-size:13px}#mix{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="brand">EDM reference</div><div class="lcd"><h1></h1><small id="feel"></small><b id="bpm"></b></div><button class="run" id="run">Start</button></header>
+<nav id="bank" aria-label="Genres by tempo"><input id="q" type="search" placeholder="Search 757 genres" aria-label="Search" autocomplete="off"><div id="rows"></div></nav>
+<main><div id="grid"></div><div class="info"></div></main><footer></footer>
+<script src="data.js"></script><script src="core.js"></script><script>
+const KEYS=['--red','--or','--ye','--wh'],VOICE=[['Hats','closed, open, ride'],['Snare','clap, rim'],['Kick','']];
+let beat=[],ctx,timer,step=0,next=0,tempo=124,lit=-1,shown='',listed;
+const print=x=>x.beat?`<svg viewBox="0 0 64 15" preserveAspectRatio="none" aria-hidden="true">${x.beat.map((l,r)=>l.map((v,i)=>v?`<rect x="${i*4}" y="${r*5}" width="3" height="4" fill="currentColor" opacity="${v<70?.45:1}"/>`:'').join('')).join('')}</svg>`:'';
+function noise(){if(!noise.b){const b=noise.b=ctx.createBuffer(1,ctx.sampleRate*.3,ctx.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}const s=ctx.createBufferSource();s.buffer=noise.b;return s}
+function hit(r,t,v){const g=ctx.createGain(),a=v/127;g.connect(ctx.destination);
+ if(r==2){const o=ctx.createOscillator();o.frequency.setValueAtTime(150,t);o.frequency.exponentialRampToValueAtTime(46,t+.09);g.gain.setValueAtTime(.75*a,t);g.gain.exponentialRampToValueAtTime(.001,t+.32);o.connect(g);o.start(t);o.stop(t+.34)}
+ else{const s=noise(),f=ctx.createBiquadFilter();f.type=r?'bandpass':'highpass';f.frequency.value=r?1700:7800;f.Q.value=.7;const len=r?.17:.05;g.gain.setValueAtTime((r?.5:.22)*a,t);g.gain.exponentialRampToValueAtTime(.001,t+len);s.connect(f);f.connect(g);s.start(t);s.stop(t+len+.02)}}
+// the tempo glides to the next genre, so a change of genre is a mix and not a cut
+function plan(){while(next<ctx.currentTime+.1){tempo+=(by.get(S.cur).bpm-tempo)*.18;beat.forEach((l,r)=>{if(l[step])hit(r,next,l[step])});const s=step,t=next;setTimeout(()=>{lit=s;light()},Math.max(0,(t-ctx.currentTime)*1000));next+=15/tempo;step=(step+1)%16}}
+function light(){for(const k of $$('.key'))k.classList.toggle('now',!!timer&&+k.dataset.i==lit);$('#bpm').textContent=Math.round(timer?tempo:by.get(S.cur).bpm)}
+function space(){if(timer){clearInterval(timer);timer=0;lit=-1}else{ctx??=new AudioContext;ctx.resume();audio.pause();step=0;tempo=by.get(S.cur).bpm;next=ctx.currentTime+.06;timer=setInterval(plan,25)}draw()}
+window.space=space;$('#run').onclick=space;
+const face=(k,v)=>{k.classList.toggle('on',v>=70);k.classList.toggle('soft',v>0&&v<70);k.setAttribute('aria-pressed',v>0)};
+function draw(){
+ const x=by.get(S.cur),row=found(),on=S.blend.includes(x.n);
+ if(shown!=x.n){shown=x.n;beat=x.beat?x.beat.map(l=>[...l]):[0,1,2].map(()=>Array(16).fill(0));
+  $('#grid').innerHTML=VOICE.map(([v,s],r)=>`<span class="v">${v}${s?`<small>${s}</small>`:''}</span>`+beat[r].map((a,i)=>`<button class="key ${i%4==0&&i?'b':''}" style="--h:var(${KEYS[i>>2]})" data-r="${r}" data-i="${i}" aria-label="${v}, step ${i+1}"></button>`).join('')).join('')+'<span></span>'+beat[0].map((_,i)=>`<span class="t ${i%4==0&&i?'b':''}">${i%4?'':i/4+1}</span>`).join('');
+  for(const k of $$('.key'))face(k,beat[k.dataset.r][k.dataset.i])}
+ $('h1').textContent=x.n;$('#feel').textContent=x.beat?`${x.beatName}${x.lent?', common in the family':''}`:'No beat in the sources';$('#run').textContent=timer?'Stop':'Start';$('#run').classList.toggle('on',!!timer);
+ $('.info').innerHTML=`<div><p>${esc(x.def)}</p><p class="f">${esc(x.g)}${x.when?`, from ${x.when}`:''}${x.where?`, ${esc(x.where)}`:''}</p></div><p class="p">${esc(x.p)}</p>`;
+ if(listed!=S.q){listed=S.q;$('#rows').innerHTML=row.map(y=>`<button data-open="${esc(y.n)}"><i>${y.bpm}</i><span>${esc(y.n)}</span>${print(y)}</button>`).join('')}
+ $('footer').innerHTML=`<button data-play ${x.clip?'':'disabled'}>${!x.clip?'No clip':live(x.n)?'Pause clip':'Play clip'}</button><button data-blend="">${on?'Remove from blend':'Add to blend'}</button><span id="mix">${esc(weave().map(w=>w[0]).join(', '))}</span><button class="go" data-copy ${S.blend.length?'':'disabled'}>Copy blend of ${S.blend.length}</button>`;
+ for(const b of $$('#rows .at'))b.classList.remove('at');const b=$(`#rows [data-open="${CSS.escape(x.n)}"]`);if(b){b.classList.add('at');const y=b.offsetTop-$('#rows').offsetTop,t=$('#rows').scrollTop,h=$('#rows').clientHeight;if(y<t||y>t+h-32)$('#rows').scrollTop=y-h/2}
+ light()}
+$('#grid').onclick=e=>{const k=e.target.closest('.key');if(!k)return;const {r,i}=k.dataset;beat[r][i]=beat[r][i]?0:110;face(k,beat[r][i])};
+audio.addEventListener('play',()=>{if(timer)space()});
+start();
+</script></body></html>
