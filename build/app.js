@@ -319,15 +319,15 @@ function drawGroups(){
  $('#groups').innerHTML=`<button class="plain" data-group="" aria-pressed="${!S.group}"><span>All</span><small>${every.length}</small></button>`+sets.map(([g,xs])=>{const fam=xs[0].tab=='genres'||q;return `<button data-group="${esc(g)}" aria-pressed="${S.group==g}">${fam?bullet(xs[0]):''}<span ${fam?'':'style="padding-left:8px"'}>${esc(g)}</span><small>${xs.length}</small></button>`}).join('')+`<button class="plain about" data-about><span>${Math.round(100*Object.values(D.status.coverage).reduce((n,c)=>n+c[0],0)/genres.length/FIELDS.length)}% of fields sourced</span></button>`}
 function list(){
  const q=key(S.q),tab=tabNow(),[cols,widths]=VIEW[tab],names=cols.split(' '),filt=tab=='genres'&&!q;
- const opt=(a,v)=>`<option value="">Any</option>${a.map(o=>`<option ${o==v?'selected':''}>${o}</option>`).join('')}`;
+ const opt=(all,a,v)=>`<option value="">${all}</option>${a.map(o=>`<option ${o==v?'selected':''}>${o}</option>`).join('')}`;
  const head=names.map(c=>{const [l,s,cl]=COL[c];return s?`<button class="${cl}" data-sort="${s}" aria-pressed="${S.sort==s}">${l}${S.sort==s?ICON.up.replace('"i"',`"i ${S.desc?'dn':''}"`):''}</button>`:`<span class="${cl}">${l}</span>`}).join('');
  $('#table').style.cssText=`--cols:${widths};--small:${names.filter(c=>SMALL[c]).map(c=>SMALL[c]).join(' ')};--top:${filt?38:0}px`;
  $('#table').innerHTML=`${filt?`<div class="filt"><span class="count"></span>
  <label class="chip" data-f="bpm"><input id="lo" inputmode="numeric" placeholder="60" aria-label="Lowest BPM" maxlength="3" value="${S.lo||''}">to<input id="hi" inputmode="numeric" placeholder="200" aria-label="Highest BPM" maxlength="3" value="${S.hi||''}">BPM</label>
- <label class="chip" data-f="feel">Groove<select id="feel" aria-label="Groove">${opt(FEELS,S.feel)}</select></label>
- <label class="chip" data-f="era">Began<select id="era" aria-label="Decade of origin">${opt(ERAS,S.era)}</select></label>
- <label class="chip" data-f="land">In<select id="land" aria-label="Country of origin">${opt(LANDS,S.land)}</select></label>
- <label class="chip" data-f="full" title="Only genres with researched facts, or those where a part is a guess">Facts<select id="full" aria-label="Researched facts">${opt(DEPTH,S.full)}</select></label><label class="chip" data-f="heard"><input id="heard" type="checkbox" ${S.heard?'checked':''}>Clip</label></div>`:''}<div class="tr hd">${head}</div><div id="rows"></div>`;
+ <label class="chip" data-f="feel"><select id="feel" aria-label="Groove">${opt('Groove',FEELS,S.feel)}</select></label>
+ <label class="chip" data-f="era"><select id="era" aria-label="Decade of origin">${opt('Began',ERAS,S.era)}</select></label>
+ <label class="chip" data-f="land"><select id="land" aria-label="Country of origin">${opt('Place',LANDS,S.land)}</select></label>
+ <label class="chip" data-f="full" title="Only genres with researched facts, or those where a part is a guess"><select id="full" aria-label="Researched facts">${opt('Facts',DEPTH,S.full)}</select></label><label class="chip" data-f="heard"><input id="heard" type="checkbox" ${S.heard?'checked':''}>Clip</label></div>`:''}<div class="tr hd">${head}</div><div id="rows"></div>`;
  drawGroups();drawRows()}
 
 /* ---------- sources ---------- */

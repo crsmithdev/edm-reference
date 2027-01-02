@@ -28,7 +28,8 @@ A desktop browser beside a DAW, often in a short window (about 1280 by 613 CSS p
 
 ## Capabilities and Constraints
 
-- Static page with no server: one `index.html` with its data, plus local clips. `bun build/page.ts` builds it.
+- Static page: one `index.html` with its data, plus local clips. `bun build/page.ts` builds it. It works with no server, and
+  `bun serve.ts` serves it with the shelf around it.
 - 568 local clips, Web Audio playback of patterns and sketches, MIDI download, one search over all things, light and dark
   modes.
 - The blend rule stays: one item from each in turn, repeats skipped, only the first tempo and key kept, 1,000 characters.

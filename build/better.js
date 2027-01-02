@@ -26,13 +26,12 @@ const guessed=(e,part,cite,more='')=>{
  const bare=e[part].filter(unsourced),backed=e[part].filter(f=>!unsourced(f));
  return facts(backed,cite)+(bare.length?guess(e,part,facts(bare,cite)+(backed.length?'':more),bare.some(f=>/^no source/i.test(f[0]))?'no source':'template'):'')};
 
-/** Hands an example to the project, or throws. This is the one place that knows the host: today the shelf, which wakes the session that waits. */
+/** Hands an example to the project, or throws. This is the one place that knows the host: the shelf that serve.ts puts around the page, which wakes the session that waits. */
 async function deliver(x){
- if(!location.pathname.startsWith('/shelf/i/'))throw new Error('open the page on the shelf to send');
  const [part,name]=split(x.id);
  const markdown=`Better example for the ${PARTS[part].toLowerCase()} of **${name}** (\`${x.id}\`), from the EDM reference.\n\n- Now: ${x.now}\n- Link or file: ${x.link||'none'}\n- Rights: ${x.rights}\n- Text: ${x.text||'none'}\n\nFollow \`docs/better-examples.md\` in the edm-reference repository.`;
- const res=await fetch('send',{method:'POST',body:JSON.stringify({markdown,ids:[]})});
- if(!res.ok)throw new Error(res.status==401?'pair this browser with the shelf: aleph ui pair':`the shelf answered ${res.status}`)}
+ const res=await fetch('send',{method:'POST',body:JSON.stringify({markdown,ids:[]})}).catch(()=>null);
+ if(!res?.ok)throw new Error(res?`no shelf took it (${res.status})`:'no shelf here')}
 const store=()=>{try{localStorage.examples=JSON.stringify(given)}catch{}};
 /** Sends each example that has not left this browser. */
 async function sendAll(){for(const x of given.filter(x=>!x.sent)){try{await deliver(x);x.sent=true;delete x.why}catch(err){x.why=err.message;break}}store()}

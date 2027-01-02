@@ -13,7 +13,7 @@ The page marks each guess and lets the user send something better for it. A send
 5. Record it in `data/examples.json`:
    `"groove:Jump-up": {"link": "...", "rights": "...", "did": "one sentence", "at": "2026-12-31"}`. The page then shows the part as
    the user's example and no longer as a guess. Record it also when a source now backs the field, so that no batch replaces it.
-6. Run `bun build/page.ts`, check the entry in a browser, land it, and publish the page again.
+6. Run `bun build/page.ts`, check the entry in a browser, and land it.
 
 | Example | Use |
 |---|---|
@@ -26,18 +26,15 @@ The page marks each guess and lets the user send something better for it. A send
 Rules for all batches: a part that `data/examples.json` names belongs to the user. Do not write over it. The repository is public, so
 `data/examples.json` and the clips list hold no personal details and no file path.
 
-## Publish the page on the shelf
+## Serve the page with the shelf around it
 
-The clips stay in one shelf item, and each new page points at it:
+`bun serve.ts` serves `site/` at http://127.0.0.1:4720/. A new build shows on reload, so nothing is published. The shelf comes from
+`~/aleph-tools`, and the notes and sends stay in `.margin/`, which git ignores. The guide is the item `guide`. From this repository:
 
-    out=$(mktemp -d)
-    sed "s#const CLIPS='clips/'#const CLIPS='/shelf/i/20261230-104852-rov0/clips/'#" site/index.html > "$out/index.html"
-    shelf put "$out/index.html" --title "EDM reference"
+    shelf wait guide
 
-Then run `shelf wait <id>` in the background. The page keeps unsent examples in the browser, and "About the evidence" sends or saves them.
+Run it in the background. It exits with the first note or example that the page sends. The page keeps unsent examples in the
+browser, and "About the evidence" sends or saves them.
 
-## Another host
-
-`deliver` in `build/better.js` is the only code that knows the shelf. A standalone page needs another body there.
-
-A browser must be paired with the shelf's host to send (`aleph ui pair`). An unpaired one keeps the example and says so.
+Without `~/aleph-tools`, the same command serves the page alone, and an example stays in the browser. `deliver` in `build/better.js`
+is the only code in the page that knows the shelf.
