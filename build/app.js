@@ -343,19 +343,18 @@ function stock(x,tab){
  const draw=a=>a.map(t=>`${kitRow(byName.get(t.name),about(t))}${t==first?pattern(t):''}`).join('');
  return draw(own)+(more.length?note(`Common in ${esc(x.g)}`)+draw(more):'')}
 const pattern=t=>`<div class="draw" style="--l:${byName.get(t.name).l};--bars:${Math.min(8,t.bars)}">${seekBar(`data-pattern="${t.id}"`,`Position in ${esc(t.name)}`,mini(t,128))}</div>`;
+/* Each part is a list of groups, and a group is the sections that share a column: the words, the patterns, the build and the records of a genre. */
 function soundLens(x,cite){
- const e=x.full,c=clips.get(e.clip),named=naming(e),craft=e.deep?.craft,cap=S.more?999:12,kit=(...tabs)=>tabs.map(t=>stock(x,t)).join('')||note('No pattern is linked to this genre yet.');
- const col=(label,names)=>`<h4>${label}</h4><ul>${names.length?[...names].sort((p,q)=>(byName.get(p)?.year||9999)-(byName.get(q)?.year||9999)).slice(0,cap).map(n=>`<li>${node(n)}</li>`).join(''):'<li class="note">None listed in the sources</li>'}${names.length>cap?`<li><button class="link" data-more>and ${names.length-cap} more</button></li>`:''}</ul>`;
- return [['',facts(e.definition,cite)],
-  ['Drums',kit('drums')],
-  ['Character',kv([['Tempo',guessed(e,'tempo',cite,`<p>The prompt uses ${x.bpm} BPM.</p>`)],['Groove',guessed(e,'groove',cite)],['Palette',guessed(e,'palette',cite)]])],
-  ['Bass',kit('basslines')],['Chords',kit('chords')],
-  ['Lineage',`<div class="lin">${col('Ancestors',x.parents)}${col('Descendants',x.kids)}</div>${note(`Source${cite(e.lineageCite)}. Descendants include each genre whose own entry names this one as an ancestor. A name without a square has no entry here. <a class="link" href="#map=${encodeURIComponent(x.n)}">Show it on the map</a>`)}`],
-  ['Arrangement',`<ol class="form">${e.structure.map(([n,b,w])=>`<li style="--b:${b}"><i></i><b>${esc(n)}</b> <span>${b} bars</span><p>${esc(w)}</p></li>`).join('')}</ol>`,'',flag(e,'form',e.structureNote)],
-  ['Sounds and instruments',`${craft?`${said(craft,cite)}<h4>In the toolkit</h4>`:''}${kit('sounds','instruments')}`],
-  ['Reference tracks',bullets(e.references.map(t=>`<b>${out(t.url,`${t.artist}: ${t.title}`)}</b>${t.year?`, ${t.year}`:''}${t.origin?' <span class="tag">Landmark</span>':''}<br>${esc(t.why)}${cite(t.cite)}<br><button class="btn sm" data-embed="${esc(new URL(t.url).searchParams.get('v'))}" aria-label="${esc(`Play ${t.artist}: ${t.title} here`)}">Play here</button>`))+note(`Copyrighted records, linked or played from YouTube and not copied. Each one starts at the beginning. ${esc(e.refNote||'')}`)],
-  ['Clip',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${c.made?'Generated audio, not a released record':`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}`}. ${c.licenseNote?esc(c.licenseNote)+' ':''}${esc(c.evidence)} ${c.tempoEstimate?`A script estimated ${c.tempoEstimate} BPM. `:''}${verdict('clip:'+c.id)?'':'Nobody has checked this clip by ear.'}${e.clipNote?` ${esc(e.clipNote)}`:''}`)}${judge('clip:'+c.id,'The clip fits the genre','It does not fit')}`:note(esc(e.clipNote||'No clip is saved for this genre.')),'',flag(e,'clip')],
-  ['Prompt',`<p class="prompt">${esc(e.prompt)}${tested(e)?' <span class="tag">Tested prompt</span>':''}</p>${judge('prompt:'+e.name,'I heard a take: it fits','A take does not fit')}${(e.prompts||[]).map(o=>`<h4>Shorter prompt${o.n==e.name?'':`, as ${esc(o.n)}`}</h4><p>${esc(o.p)}. ${samples(o.u)}</p>`).join('')}${named.length?note(`Named in the prompts of ${named.map(w=>link(w.n)).join(', ')}`):''}`,'',flag(e,'prompt')]]}
+ const e=x.full,c=clips.get(e.clip),named=naming(e),craft=e.deep?.craft,kit=(...tabs)=>tabs.map(t=>stock(x,t)).join('')||note('No pattern is linked to this genre yet.');
+ return [
+  [['',facts(e.definition,cite)],
+   ['Character',kv([['Tempo',guessed(e,'tempo',cite,`<p>The prompt uses ${x.bpm} BPM.</p>`)],['Groove',guessed(e,'groove',cite)],['Palette',guessed(e,'palette',cite)]])],
+   ['Prompt',`<p class="prompt">${esc(e.prompt)}${tested(e)?' <span class="tag">Tested prompt</span>':''}</p>${judge('prompt:'+e.name,'I heard a take: it fits','A take does not fit')}${(e.prompts||[]).map(o=>`<h4>Shorter prompt${o.n==e.name?'':`, as ${esc(o.n)}`}</h4><p>${esc(o.p)}. ${samples(o.u)}</p>`).join('')}${named.length?note(`Named in the prompts of ${named.map(w=>link(w.n)).join(', ')}`):''}`,'',flag(e,'prompt')]],
+  [['Drums',kit('drums')],['Bass',kit('basslines')],['Chords',kit('chords')]],
+  [['Sounds and instruments',`${craft?`${said(craft,cite)}<h4>In the toolkit</h4>`:''}${kit('sounds','instruments')}`],
+   ['Arrangement',`<ol class="form">${e.structure.map(([n,b,w])=>`<li style="--b:${b}"><i></i><b>${esc(n)}</b> <span>${b} bars</span><p>${esc(w)}</p></li>`).join('')}</ol>`,'',flag(e,'form',e.structureNote)]],
+  [['Reference tracks',bullets(e.references.map(t=>`<b>${out(t.url,`${t.artist}: ${t.title}`)}</b>${t.year?`, ${t.year}`:''}${t.origin?' <span class="tag">Landmark</span>':''}<br>${esc(t.why)}${cite(t.cite)}<br><button class="btn sm" data-embed="${esc(new URL(t.url).searchParams.get('v'))}" aria-label="${esc(`Play ${t.artist}: ${t.title} here`)}">Play here</button>`))+note(`Copyrighted records, linked or played from YouTube and not copied. Each one starts at the beginning. ${esc(e.refNote||'')}`)],
+   ['Clip',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${c.made?'Generated audio, not a released record':`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}`}. ${c.licenseNote?esc(c.licenseNote)+' ':''}${esc(c.evidence)} ${c.tempoEstimate?`A script estimated ${c.tempoEstimate} BPM. `:''}${verdict('clip:'+c.id)?'':'Nobody has checked this clip by ear.'}${e.clipNote?` ${esc(e.clipNote)}`:''}`)}${judge('clip:'+c.id,'The clip fits the genre','It does not fit')}`:note(esc(e.clipNote||'No clip is saved for this genre.')),'',flag(e,'clip')]]]}
 /** The measured numbers of a genre, else those of a style that its entry names as a parent: [numbers, that parent]. */
 const measured=(table,x)=>{const n=[x.n,...x.parents].find(n=>table[n]);return n?[table[n],n==x.n?'':n]:null};
 const middle=([mid,lo,hi],unit='')=>`${mid}${unit}<small>${lo} to ${hi}</small>`;
@@ -365,34 +364,37 @@ function counted(x,cite){
  return `${m.tempo?`<p>Median ${m.tempo.bpm[0]} BPM, the middle half ${m.tempo.bpm[1]} to ${m.tempo.bpm[2]}, on ${m.tempo.n} tracks${m.tempo.set=='raveform'?` from DJ mixes.${cite('x-raveform')}`:`.${cite('x-gs-tempo')} Listeners had reported a wrong tempo in the shop for these tracks, so they are no fair sample.`}</p>`:''}${m.mode?`<p>${m.mode.minor}% of ${m.mode.n} tracks with a hand-labelled key are in minor.${cite('x-gs-key')}</p>`:''}`}
 function makeLens(x,cite){
  const e=x.full,sk=sketchOf(x),form=measured(Object.fromEntries(Object.entries(D.measured).filter(m=>m[1].form).map(([n,m])=>[n,m.form])),x),loud=measured(D.loudness,x),of=n=>n?` <span class="tag">${esc(n)}, a parent</span>`:'',count=counted(x,cite);
- return [['',`${sketchView(sk,Object.fromEntries(LAYERS.map(([tab])=>[tab,offers(x,tab)])),`Sketch ${flag(e,'sketch','One pattern per layer, in the tempo and key of the prompt. No source says that these parts belong to one record')}`)}`,'wide'],
-  ['Tempo and key',`<p>${x.bpm} BPM${x.k?`, ${keyName(sk.pc,x.k.endsWith('m'))}`:''}. <span class="tag">From the prompt</span></p>${numbers(x.bpm,sk.pc)}${note(`A quarter note lasts 60,000 / BPM ms.${cite('x-sos-delay','ms = 60,000')} The pitches are equal temperament with A4 at 440 Hz.`)}`,'wide'],
-  ...(count?[['Measured on released tracks',count]]:[]),
-  ...(form?[['Measured sections',`${of(form[1])}<dl class="nums">${[['Intro','intro'],['Build-up','build'],['First drop at bar','dropAt'],['First drop','drop'],['Breakdown','breakdown'],['Outro','outro'],['Whole track','track']].map(([l,k])=>`<div><dt>${l}</dt><dd>${middle(form[0][k],k=='dropAt'?'':' bars')}</dd></div>`).join('')}</dl>
-   ${note(`Median and middle half of ${form[0].n} tracks from DJ mixes.${cite('x-raveform')} “Drop” there means the main section of a track.`)}`]]:[]),
-  ...(loud?[['Loudness',`<dl class="nums"><div><dt>Median</dt><dd>${loud[0][0].toFixed(1)} LUFS<small>${loud[0][1].toFixed(1)} to ${loud[0][2].toFixed(1)}</small></dd></div></dl>${of(loud[1])}${note(`Integrated loudness of ${loud[0][3]} shop previews tagged ${esc(loud[0][4])}.${cite('x-mixgraph')} A preview is the loud part of a track. Read the number as the level of releases, not as a target.`)}`]]:[])]}
+ return [[['',`${sketchView(sk,Object.fromEntries(LAYERS.map(([tab])=>[tab,offers(x,tab)])),`Sketch ${flag(e,'sketch','One pattern per layer, in the tempo and key of the prompt. No source says that these parts belong to one record')}`)}`,'wide'],
+  ['Tempo and key',`<p>${x.bpm} BPM${x.k?`, ${keyName(sk.pc,x.k.endsWith('m'))}`:''}. <span class="tag">From the prompt</span></p>${numbers(x.bpm,sk.pc)}${note(`A quarter note lasts 60,000 / BPM ms.${cite('x-sos-delay','ms = 60,000')} The pitches are equal temperament with A4 at 440 Hz.`)}`,'wide']],
+  form?[['Measured sections',`${of(form[1])}<dl class="nums">${[['Intro','intro'],['Build-up','build'],['First drop at bar','dropAt'],['First drop','drop'],['Breakdown','breakdown'],['Outro','outro'],['Whole track','track']].map(([l,k])=>`<div><dt>${l}</dt><dd>${middle(form[0][k],k=='dropAt'?'':' bars')}</dd></div>`).join('')}</dl>
+   ${note(`Median and middle half of ${form[0].n} tracks from DJ mixes.${cite('x-raveform')} “Drop” there means the main section of a track.`)}`,'three']]:[],
+  [...(loud?[['Loudness',`<dl class="nums"><div><dt>Median</dt><dd>${loud[0][0].toFixed(1)} LUFS<small>${loud[0][1].toFixed(1)} to ${loud[0][2].toFixed(1)}</small></dd></div></dl>${of(loud[1])}${note(`Integrated loudness of ${loud[0][3]} shop previews tagged ${esc(loud[0][4])}.${cite('x-mixgraph')} A preview is the loud part of a track. Read the number as the level of releases, not as a target.`)}`]]:[]),...(count?[['Measured on released tracks',count]]:[])]]}
 function historyLens(x,cite){
  const e=x.full,g=e.deep,by=n=>byName.get(n);
  // dated facts that the data already holds about this genre and the genres next to it
  const own=[...(x.year?[[x.year,`<b>${esc(x.n)}</b> begins${e.began.from<e.began.to?`, between ${e.began.from} and ${e.began.to}`:''}.`]]:[]),...x.parents.map(by).filter(p=>p?.year&&p.year<=(x.year||9999)).map(p=>[p.year,`${link(p.n)}, which it came from`]),
   ...x.kids.map(by).filter(k=>k?.year>=x.year).sort((a,b)=>a.year-b.year).slice(0,8).map(k=>[k.year,`${link(k.n)} follows`]),...e.references.filter(r=>r.origin).map(r=>[r.year,`Landmark record: ${esc(r.artist)}, “${esc(r.title)}”`])].map(([y,t])=>[y,t,,,true]);
  const rows=[...(g?.events||[]),...own].sort((a,b)=>a[0]-b[0]);
- return [['Origin',`${e.began?`<p><b>${[span(e.began),e.began.where?.map(esc).join('; ')].filter(Boolean).join('. ')}.</b>${cite(e.began.cite,e.began.words)}</p>`:''}${guessed(e,'origin',cite)}`],
-  ['Timeline',rows.length?`${events(rows,cite)}${note('Grey rows come from the entries of this reference: the year each genre began, or the middle of its range, and the landmark records. A row whose year contradicts the lineage is left out.')}`:note('No year is recorded for this genre.')],
-  ...(g?[['People','people'],['Labels','labels'],['Places','places']].filter(a=>g[a[1]]?.length).map(([l,k])=>[l,who(g[k],cite)]):[]),...(scenesOf(x.n).length?[['Scenes',scenesOf(x.n).map(s=>kitRow(byName.get(s.name),s.place)).join('')]]:[])]}
+ const named=(l,k)=>g?.[k]?.length?[[l,who(g[k],cite)]]:[];
+ return [[['Origin',`${e.began?`<p><b>${[span(e.began),e.began.where?.map(esc).join('; ')].filter(Boolean).join('. ')}.</b>${cite(e.began.cite,e.began.words)}</p>`:''}${guessed(e,'origin',cite)}`],...named('Places','places'),...(scenesOf(x.n).length?[['Scenes',scenesOf(x.n).map(s=>kitRow(byName.get(s.name),s.place)).join('')]]:[])],
+  [['Timeline',rows.length?`${events(rows,cite)}${note('Grey rows come from the entries of this reference: the year each genre began, or the middle of its range, and the landmark records. A row whose year contradicts the lineage is left out.')}`:note('No year is recorded for this genre.'),'two']],
+  [...named('People','people'),...named('Labels','labels')]]}
 /** The genres close to one, best first, as [score, genre, reason]: its parents, what it led to, those that share a parent, and its family within 6 BPM. */
 function ties(x){
  const sib=new Set(x.parents.flatMap(p=>[...(kidsOf.get(p)||[])])),tie=o=>x.parents.includes(o.n)?'ancestor':x.kids.includes(o.n)?'descendant':sib.has(o.n)?'shares an ancestor':o.g==x.g&&Math.abs(o.bpm-x.bpm)<=6?'same family':'';
  return genres.filter(o=>o!=x&&tie(o)).map(o=>[({ancestor:4,descendant:4,'shares an ancestor':2,'same family':1})[tie(o)]+(o.g==x.g?1:0)-Math.abs(o.bpm-x.bpm)/20,o,tie(o)]).sort((a,b)=>b[0]-a[0])}
 const NAMED={everynoise:'Every Noise at Once',ishkur:'Ishkur’s Guide',lsa:'London Sound Academy',musicbrainz:'MusicBrainz',wikidata:'Wikidata','wikipedia-category':'Wikipedia categories','wikipedia-list':'Wikipedia’s list',edmprod:'EDMProd',melodigging:'Melodigging'};
-function relationsLens(x){
- const e=x.full;
+function relationsLens(x,cite){
+ const e=x.full,cap=S.more?999:12;
+ const col=(label,names)=>`<h4>${label}</h4><ul>${names.length?[...names].sort((p,q)=>(byName.get(p)?.year||9999)-(byName.get(q)?.year||9999)).slice(0,cap).map(n=>`<li>${node(n)}</li>`).join(''):'<li class="note">None listed in the sources</li>'}${names.length>cap?`<li><button class="link" data-more>and ${names.length-cap} more</button></li>`:''}</ul>`;
  const names=[x.n,...e.synonyms].filter(s=>s.length>4).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')),re=new RegExp(`\\b(${names.join('|')})\\b`,'i');
  const named=names.length?genres.filter(o=>o!=x&&!x.parents.includes(o.n)&&!x.kids.includes(o.n)&&re.test(FIELDS.flatMap(k=>o.full[k].map(f=>f[0])).join(' '))):[];
  const byPrompt=naming(e),lists=e.lists;
- return [['Close to',`<div class="near">${ties(x).slice(0,6).map(([,o,tie])=>`${node(o.n,true)}<span class="num">${tie}, ${o.bpm==x.bpm?'same tempo':`${o.bpm>x.bpm?'+':'−'}${Math.abs(o.bpm-x.bpm)} BPM`}</span><a class="btn sm" href="${compareAt([x.n,o.n])}">Compare</a>`).join('')}</div>${note('Chosen by a rule: lineage first, then the same family at a tempo within 6 BPM.')}`],
-  ...(named.length?[['Named in other entries',`${flow(named.slice(0,14).map(o=>link(o.n)))}${note(`${named.length} ${named.length==1?'entry names':'entries name'} this genre in ${named.length==1?'its':'their'} text without a lineage link.`)}`]]:[]),
-  ['Names',`<p>${e.synonyms.length?`Also written ${e.synonyms.map(esc).join(', ')}.`:'No other name is recorded.'}</p>${lists.length?note(`${lists.length} of the source lists name it: ${lists.map(s=>NAMED[s]||s).join(', ')}.`):''}${byPrompt.length?note(`${byPrompt.length} short ${byPrompt.length==1?'entry names':'entries name'} it in the prompt: ${byPrompt.map(w=>link(w.n)).join(', ')}`):''}`]]}
+ return [[
+  ['Lineage',`<div class="lin">${col('Ancestors',x.parents)}${col('Descendants',x.kids)}</div>${note(`Source${cite(e.lineageCite)}. Descendants include each genre whose own entry names this one as an ancestor. A name without a square has no entry here. <a class="link" href="#map=${encodeURIComponent(x.n)}">Show it on the map</a>`)}`]],
+  [['Close to',`<div class="near">${ties(x).slice(0,6).map(([,o,tie])=>`${node(o.n,true)}<span class="num">${tie}, ${o.bpm==x.bpm?'same tempo':`${o.bpm>x.bpm?'+':'−'}${Math.abs(o.bpm-x.bpm)} BPM`}</span><a class="btn sm" href="${compareAt([x.n,o.n])}">Compare</a>`).join('')}</div>${note('Chosen by a rule: lineage first, then the same family at a tempo within 6 BPM.')}`]],
+  [...(named.length?[['Named in other entries',`${flow(named.slice(0,14).map(o=>link(o.n)))}${note(`${named.length} ${named.length==1?'entry names':'entries name'} this genre in ${named.length==1?'its':'their'} text without a lineage link.`)}`]]:[]),
+  ['Names',`<p>${e.synonyms.length?`Also written ${e.synonyms.map(esc).join(', ')}.`:'No other name is recorded.'}</p>${lists.length?note(`${lists.length} of the source lists name it: ${lists.map(s=>NAMED[s]||s).join(', ')}.`):''}${byPrompt.length?note(`${byPrompt.length} short ${byPrompt.length==1?'entry names':'entries name'} it in the prompt: ${byPrompt.map(w=>link(w.n)).join(', ')}`):''}`]]]}
 const GENRE={sound:soundLens,make:makeLens,history:historyLens,relations:relationsLens};
 
 /* ---------- a short entry ---------- */
@@ -463,11 +465,14 @@ function techParts(t,cite){
 /* ---------- the entry ---------- */
 const back=`<button class="back" data-back>${ICON.left}List</button>`;
 // a part is [title, html, class, flag]: `wide` runs across all columns, `long` may break between two
-const sheet=r=>`<div class="sheet">${r.map(([h,b,c='',mark=''])=>`<section class="sec ${c}">${h?`<h3>${esc(h)} ${mark}</h3>`:''}${b}</section>`).join('')}</div>`;
+const section=([h,b,c='',mark=''])=>`<section class="sec ${c}">${h?`<h3>${esc(h)} ${mark}</h3>`:''}${b}</section>`;
+const sheet=r=>`<div class="sheet">${r.map(section).join('')}</div>`;
+/** The groups of a genre's part, each in a column of its own or as wide as its first section says. */
+const groups=r=>`<div class="groups">${r.filter(g=>g.length).map(g=>`<div class="${g[0][2]||''}">${g.map(section).join('')}</div>`).join('')}</div>`;
 const head=(name,sub,facts='',sum='')=>$('#head').innerHTML=`${back}<div><h1>${esc(name)}</h1><p class="sub">${sub}</p>${sum&&`<p class="sum">${esc(sum)}</p>`}</div>${facts}`;
 function drawLens(){
  const x=byName.get(S.cur),[ids,cite]=citer();
- $('#entry').innerHTML=LENS.map(([id,label],i)=>{const r=GENRE[id](x,cite);return `<section class="part" id="p-${id}">${i?`<h2>${label}</h2>`:''}${sheet(i==LENS.length-1?sourced(ids,r):r)}</section>`}).join('');
+ $('#entry').innerHTML=LENS.map(([id,label],i)=>{const r=GENRE[id](x,cite);return `<section class="part" id="p-${id}">${i?`<h2>${label}</h2>`:''}${groups(i==LENS.length-1?[...r,sourced(ids,[])]:r)}</section>`}).join('');
  drawPlayer()}
 function drawEntry(x){
  if(x.full){

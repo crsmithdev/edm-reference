@@ -34,6 +34,7 @@ A desktop browser beside a DAW, often in a short window (about 1280 by 613 CSS p
   mode with a switch to a light one.
 - Nine sections and the Prompt tab run along the top, the items of one stand in a list by family or kind, and the chosen item fills the rest. Its parts
   flow into as many columns as the window holds, with no tabs inside (`docs/mocks/layouts/README.md`).
+  A genre is the exception: its parts have four fixed columns (words, patterns, sounds and form, records), two by two in a narrow window.
 - The Prompt tab mixes genres, by hand, by fit (lineage, family, tempo, shared patterns) or at random. The rule stays: one item
   from each in turn, repeats skipped, only the first tempo and key kept, 1,000 characters. The user can then move and remove
   words, drop repeats, arrange them, or clean up a prompt of their own.
