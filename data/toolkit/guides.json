@@ -550,6 +550,62 @@
    "see": ["acid-line", "tb-303", "psy-triplet"]
   },
   {
+   "id": "build-rubbery-bass",
+   "name": "Build a rubbery bass",
+   "kind": "Build a sound",
+   "sum": "A low-pass snaps open on each note and then sags shut, over a sub that skips the filter. The sag gives the stretch.",
+   "words": "rubbery bass, elastic synth bass, bouncy filtered bass, short glides between notes",
+   "listen": "Each note should open fast and close slowly enough to hear. The low end should stay still while the top moves.",
+   "knobs": [
+    ["Voice mode", "mono, legato on, glide 60 ms", "overlapped notes slide"],
+    ["Oscillator 1", "between triangle and saw, one voice, level 70%", "the part that stretches"],
+    ["Oscillator 2", "sine, one octave down, level 50%", "steady weight"],
+    ["Routing", "oscillator 1 into the filter, the sine past it", "keeps the lows solid"],
+    ["Start phase", "fixed on both, no random phase", "every note hits the same"],
+    ["Low-pass", "24 dB, cutoff 160 Hz, resonance 30%", "round resting tone"],
+    ["Filter drive", "a little", "thicker tone"],
+    ["Key tracking", "50%", "higher notes open a little more"],
+    ["Filter envelope amount", "about +30 semitones", "opens 160 Hz to about 1 kHz"],
+    ["Filter envelope", "A 5 ms, D 220 ms, S 8%, R 80 ms", "the snap and the sag"],
+    ["Amp envelope", "A 2 ms, D 400 ms, S 65%, R 80 ms", "holds the note while the filter closes"],
+    ["Effects", "light soft clip, then a gentle compressor", "density and even level"]
+   ],
+   "facts": [
+    ["The attack time decides how percussive a sound is.", "sos-gates", "The Attack time determines how percussive a sound is"],
+    ["Many large sound systems add the low frequencies of both channels together.", "sos-mixing-bass", "many PAs sum low frequencies to mono"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["slap-pluck", "tech-house-bounce", "deep-house-bass"]
+  },
+  {
+   "id": "shape-rubbery-bass",
+   "name": "Shape and fix a rubbery bass",
+   "kind": "Build a sound",
+   "sum": "The same patch turns plucky, vocal or squelchy with five controls: cutoff, peak, decay, resonance and glide.",
+   "words": "plucky rubber bass, bwow bass, squelchy elastic bass, octave slides",
+   "listen": "Change one control at a time on a looped line. Return to the rubbery setting when you lose the stretch.",
+   "knobs": [
+    ["Rubbery", "160 Hz to 1 kHz, D 220 ms, resonance 32%, glide 60 ms", "the starting patch"],
+    ["Plucky", "180 Hz to 1.4 kHz, D 100 ms, resonance 25%, glide 30 ms", "short and tight"],
+    ["Bwow", "130 to 900 Hz, D 400 ms, resonance 38%, glide 80 ms", "slow, vocal sag"],
+    ["Squelchy", "150 Hz to 2 kHz, D 240 ms, resonance 60%, glide 70 ms", "close to acid"],
+    ["Bend into each note", "pitch from -2 semitones to 0 in 40 ms", "more stretch at the front"],
+    ["Slides", "overlap two notes, best an octave apart", "only those notes glide"],
+    ["Velocity to cutoff", "a small amount", "accents snap, quiet notes stay round"],
+    ["Too plucky", "longer filter decay, or 5 to 10 ms more attack", "brings back the sag"],
+    ["Too dull", "raise the envelope amount before the cutoff", "brighter start, same resting tone"],
+    ["Too acidic", "lower the resonance, or use a transistor ladder filter", "removes the squelch"],
+    ["Thin low end", "lower the resonance, raise the sine", "restores the weight"],
+    ["Notes blur together", "shorter notes, or glide near 40 ms", "separates them"]
+   ],
+   "facts": [
+    ["The diode ladder filter is the source of the 303 squelch.", "am-acid-synthmaster", "source of the TB-303's distinctive squelch"],
+    ["The attack time decides how percussive a sound is.", "sos-gates", "The Attack time determines how percussive a sound is"]
+   ],
+   "silent": "The settings and fixes are starting points of this reference, not from a source.",
+   "see": ["acid-line", "slap-pluck", "tech-house-bounce"]
+  },
+  {
    "id": "build-pluck",
    "name": "Build a pluck",
    "kind": "Build a sound",

@@ -43,7 +43,7 @@ A desktop browser beside a DAW, often in a short window (about 1280 by 613 CSS p
 - The user can judge a clip or a prompt on the page and export the verdicts to `data/review.json`.
 - Every guess has a yellow sign: templates, silent fields, unheard clips and untested prompts. Each takes a better example, which the page
   sends to the session that waits on the shelf.
-- The values of a recipe move with sliders, and twelve concepts each have a figure to try. 49 more hold steps to set by hand: 28 on
+- The values of a recipe move with sliders, and twelve concepts each have a figure to try. 51 more hold steps to set by hand: 30 on
   synthesis and building a sound, 21 on rhythm, harmony, mixing and sampling. Their settings are starting points, not sourced facts.
 - 577 genres have a sourced year range and 516 a place. 510 have history or production facts: 278 read from their
   own article, 232 from pages about a related genre or scene.
