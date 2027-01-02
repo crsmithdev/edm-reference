@@ -182,6 +182,6 @@ function turn(id,values,key,done){
 function slide(el,done){const id=el.closest('[data-fig]').dataset.fig,k=el.dataset.turn;turn(id,{[k]:read(+el.value,FIGURES[id].dials.find(d=>d[0]==k).slice(1))},k,done)}
 function conceptParts(c,cite){
  const seen=c.see.map(id=>techs.get(id)),pats=seen.filter(t=>t.parts),gens=[...new Set(seen.flatMap(t=>usedIn(t)))].map(e=>byName.get(e.name)).sort((a,b)=>(b.clip?1:0)-(a.clip?1:0)||a.n.localeCompare(b.n));
- return [['Try it',figureView(c,cite),'wide'],['What the sources say',`${said(c.facts,cite)}${note(esc(c.silent))}`],
+ return [...(FIGURES[c.id]?[['Try it',figureView(c,cite),'wide']]:[]),...(c.knobs?[['Steps',`<ol class="knobs">${c.knobs.map(([k,v,why])=>`<li><b>${esc(k)}</b><span>${esc(v)}</span><small>${esc(why)}</small></li>`).join('')}</ol>${note(`<b>Listen for.</b> ${esc(c.listen)}<br>${esc(c.silent)}`)}`,'wide']]:[]),['What the sources say',`${said(c.facts,cite)}${c.knobs?'':note(esc(c.silent))}`],
   ['Hear it in',seen.map(t=>kitRow(byName.get(t.name),about(t))).join('')],
   ...(gens.length?[['Genres that use these patterns',`${flow(gens.slice(0,24).map(x=>link(x.n)))}${note(`${gens.length} genres link one of the patterns above${gens.length>24?', and 24 show here':''}. The link is between the genre and the pattern, and no source says that each genre leans on the idea.`)}`]]:[])]}

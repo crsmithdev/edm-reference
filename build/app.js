@@ -5,7 +5,7 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),key=s=>s.trim().toLowerCase(),items=p=>p.split(',').map(s=>s.trim()).filter(Boolean);
 
 // a section: [id, label, colour]
-const TABS=[['genres','Genres','#74a9ff'],['drums','Drums','#ff9a80'],['basslines','Bass','#cf8fff'],['chords','Chords','#a79dff'],['structures','Structures','#56d3a0'],['sounds','Sounds','#86d6ff'],['instruments','Instruments','#3dd3d0'],['concepts','Concepts','#3dd3d0'],['scenes','Scenes','#ff92cb'],['short','Short entries','#b6c1d3']];
+const TABS=[['genres','Genres','#74a9ff'],['drums','Drums','#ff9a80'],['basslines','Bass','#cf8fff'],['chords','Chords','#a79dff'],['structures','Structures','#56d3a0'],['sounds','Sounds','#86d6ff'],['instruments','Instruments','#3dd3d0'],['concepts','Concepts','#3dd3d0'],['scenes','Scenes','#ff92cb']];
 const TAB=Object.fromEntries(TABS.map(t=>[t[0],t]));
 // the colour of a family; the families of the full entries come first. None is yellow: blue leads, and the warm end stops at coral.
 const FAMS={House:'#74a9ff',Techno:'#ff7186',Trance:'#a79dff',Bass:'#cf8fff','Breakbeat and drum and bass':'#56d3a0','Hard dance and hardcore':'#ff9a80','Disco and synth':'#ff92cb','Electro and breaks':'#3dd3d0','Ambient and downtempo':'#86d6ff',Electronica:'#b6c1d3','Latin and Brazilian club':'#f0837a','African club':'#e0a3a0','Asian club':'#f5b3d6','Industrial and noise':'#8f9bb8',Experimental:'#c9bdf5','Pop and wave':'#8b8cff','Phonk and internet':'#e07fe8','Game and chip':'#8fe3c4',
@@ -60,11 +60,11 @@ const all=[
   hay:[e.name,...e.synonyms,e.family,...(e.began?.where||[]),e.prompt,...e.from,...e.to,...FIELDS.flatMap(k=>e[k].map(x=>x[0])),...e.references.map(r=>r.artist+' '+r.title),...e.techniques.map(i=>techs.get(i).name)]})),
  ...D.techniques.map(t=>({n:t.name,tab:t.tab,p:t.words,g:t.kind,tech:t,bpm:t.bpm||0,k:t.harmony?NOTE[t.harmony.key%12]+(t.harmony.mode=='minor'?'m':''):'',
   hay:[t.name,t.summary,t.words,t.kind,t.by||'',t.year||'',...t.facts.map(x=>x[0]),...(t.variations||[]).flatMap(v=>[v.name,v.sum]),...t.recipe.flat(),...(t.heard||[]).flatMap(h=>h.slice(0,2)),...usedIn(t).map(e=>e.name)]})),
- ...D.concepts.map(c=>({n:c.name,tab:'concepts',p:c.words,g:c.kind,concept:c,bpm:0,k:'',hay:[c.name,c.kind,c.sum,c.words,...c.facts.map(f=>f[0])]})),
+ ...D.concepts.map(c=>({n:c.name,tab:'concepts',p:c.words,g:c.kind,concept:c,bpm:0,k:'',hay:[c.name,c.kind,c.sum,c.words,...c.facts.map(f=>f[0]),...(c.knobs||[]).flat()]})),
  // a scene has no prompt and stays out of the blend. It plays the clip of its first genre that has one.
  ...D.scenes.map(s=>({n:s.name,tab:'scenes',p:'',g:s.region,scene:s,bpm:0,k:'',year:s.years[0],plays:s.genres.find(n=>D.entries.find(e=>e.name==n).clip),hay:[s.name,s.place,s.country,s.summary,...s.genres,...[...s.people,...s.labels,...s.places].flatMap(f=>f.slice(0,2)),...s.events.map(f=>f[1])]})),
  // a short entry has a prompt and sample songs, and no researched facts
- ...D.short.map(w=>({n:w.n,tab:'short',p:w.p,g:w.f,u:w.u,bpm:bpmOf(w.p),k:keyOf(w.p),hay:[w.n,w.p,w.f,D.soundNotes[w.n]||'',...Object.values(D.mock.notes[w.n]||{})]}))];
+ ...D.short.map(w=>({n:w.n,tab:'genres',p:w.p,g:w.f,u:w.u,bpm:bpmOf(w.p),k:keyOf(w.p),hay:[w.n,w.p,w.f,D.soundNotes[w.n]||'',...Object.values(D.mock.notes[w.n]||{})]}))];
 for(const x of all)x.hay=x.hay.join(' ').toLowerCase();
 // l is the colour of a thing: that of its family, else one for each kind of its section
 for(const xs of Map.groupBy(all,x=>x.tab).values()){const kinds=[...new Set(xs.map(x=>x.g))];for(const x of xs)x.l=FAMS[x.g]||HUES[kinds.indexOf(x.g)%HUES.length]}
@@ -72,7 +72,7 @@ const byName=new Map(all.map(x=>[x.n,x])),byKey=new Map([...D.short.map(w=>[key(
 const genres=all.filter(x=>x.full),kidsOf=new Map();
 for(const x of genres){
  const e=x.full,beat=offers(x,'drums')[0];
- Object.assign(x,{range:e.range,year:e.year,beat:beat?.[0],lent:beat&&!beat[1],feel:beat?feelOf(beat[0]):'',
+ Object.assign(x,{backed:evidence(e).filter(a=>a[1]=='sourced').length,range:e.range,year:e.year,beat:beat?.[0],lent:beat&&!beat[1],feel:beat?feelOf(beat[0]):'',
   parents:[...new Set(e.from.map(n=>byKey.get(key(n))||n))].filter(n=>n!=x.n)});
  for(const p of x.parents)if(byName.has(p))(kidsOf.get(p)||kidsOf.set(p,new Set).get(p)).add(x.n)}
 // what a genre led to: the genres its own source lists, and each genre that names it as a parent
@@ -83,7 +83,9 @@ const span=b=>!b?.from?'':b.from==b.to?`${b.from}`:`${b.from} to ${b.to}`,countr
 const scenesOf=n=>D.scenes.filter(s=>s.genres.includes(n));
 const era=y=>y?`${Math.floor(y/10)*10}s`:'';
 
-const S={tab:'genres',scope:'',q:'',group:'',lo:0,hi:0,heard:false,feel:'',era:'',land:'',full:'',sort:'',last:{},cur:'Acid house',lens:'sound',shown:{},picked:{},key:null,blend:['Acid house','303 acid line'],hue:{},rows:[]};
+// how much a genre must hold to stand in the list: a full entry, the short ones too, or so many of its five sound fields with a source
+const INFO=['Full entries','3 of 5 sourced','4 of 5 sourced','All 5 sourced','Short entries too'];
+const S={tab:'genres',scope:'',q:'',group:'',lo:0,hi:0,heard:false,feel:'',era:'',land:'',full:'',info:INFO[0],sort:'',last:{},cur:'Acid house',lens:'sound',shown:{},picked:{},key:null,blend:['Acid house','303 acid line'],hue:{},rows:[]};
 const colour=n=>S.hue[n]??=[byName.get(n).l,...HUES].find(h=>!S.blend.some(b=>S.hue[b]==h))||HUES[S.blend.indexOf(n)%HUES.length];
 
 // icons: one 20 px set, 1.75 stroke
@@ -94,10 +96,10 @@ const ICON={play:I('<path d="M6 4.2v11.6L15.6 10z" fill="currentColor"/>'),pause
 
 /* ---------- small drawings ---------- */
 const B64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_',long=id=>D.peaks[id]?.[0]||0;
-// peaks holds 160 loudness steps of each clip; the power makes quiet passages show
-function wave(id,n=160){
- const p=[...D.peaks[id]?.[1]||''].map(c=>B64.indexOf(c)/63),g=160/n;
- return `<svg class="wave" viewBox="0 0 ${n*3} 60" preserveAspectRatio="none" aria-hidden="true"><path d="${p.length?Array.from({length:n},(_,i)=>Math.max(...p.slice(i*g,(i+1)*g))**2.2).map((h,i)=>`M${i*3} ${(29-h*28).toFixed(1)}h2v${(h*56+2).toFixed(1)}h-2z`).join(''):''}"/></svg>`}
+// peaks holds 1,000 loudness steps of each clip, drawn as one shape; the power makes quiet passages show
+function wave(id){
+ const p=[...D.peaks[id]?.[1]||''].map(c=>(B64.indexOf(c)/63)**1.8*29+.5),side=(h,i)=>`${i} ${(30+h).toFixed(1)}`;
+ return `<svg class="wave" viewBox="0 0 ${Math.max(1,p.length)} 60" preserveAspectRatio="none" aria-hidden="true"><path d="${p.length?`M${p.map((h,i)=>side(-h,i)).join('L')}L${p.map(side).reverse().join('L')}z`:''}"/></svg>`}
 /** A pattern as a thumbnail: a lane per drum, notes by height, or a form whose blocks rise with the number of parts. */
 function mini(t,steps=32){
  let d='',W,H=24;
@@ -126,16 +128,18 @@ const link=(n,label=n)=>`<button class="link" data-open="${esc(n)}">${esc(label)
 const genre=t=>{const n=byKey.get(key(t));return n?link(n,t):`<button class="link" data-tag="${esc(t)}">${esc(t)}</button>`};
 const node=(n,bare)=>{const x=byName.get(n);return x?`<button class="node" data-open="${esc(n)}">${bullet(x)}<span>${esc(n)}</span>${x.year&&!bare?`<small>${x.year}</small>`:''}</button>`:`<span class="node out" title="No entry in this reference">${esc(n)}</span>`};
 const kv=rows=>`<dl class="kv">${rows.map(([l,v])=>`<dt>${esc(l)}</dt><dd>${v}</dd>`).join('')}</dl>`,flow=a=>`<p class="flow">${a.join('')}</p>`,note=t=>`<p class="note">${t}</p>`,bullets=a=>`<ul class="list">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
-const playBtn=x=>{if(x.scene)return x.plays?`<button class="pl" data-clip="${esc(x.plays)}" aria-label="Play ${esc(x.plays)}">${ICON.play}</button>`:'<span class="pl off"></span>';if(x.concept)return FIGURES[x.concept.id].tech?`<button class="pl" data-sketch="fig:${x.concept.id}" aria-label="Play ${esc(x.n)}">${ICON.play}</button>`:'<span class="pl off"></span>';const id=x.clip?'':x.tech?.demo||x.tech?.parts&&x.tech.id;return x.clip?`<button class="pl" data-clip="${esc(x.n)}" aria-label="Play ${esc(x.n)}">${ICON.play}</button>`:id?`<button class="pl" data-tech="${id}" aria-label="Play ${esc(techs.get(id).name)}">${ICON.play}</button>`:'<span class="pl off"></span>'};
-const addBtn=(x,label)=>{const on=S.blend.includes(x.n);return `<button class="add ${label?'btn':''} ${on?'in':''}" data-toggle="${esc(x.n)}" aria-label="${on?'Remove':'Add'} ${esc(x.n)}" ${label?'data-label':''} ${on?`style="--c:${colour(x.n)}"`:''}>${on?ICON.check:ICON.add}${label?`<span>${on?'In the blend':'Add to blend'}</span>`:''}</button>`};
-const about=t=>t.harmony?t.harmony.list.map(c=>c[0]).join(' '):t.tab=='instruments'?t.year:t.bpm+' BPM';
-const kitRow=(x,text)=>`<div class="kit">${playBtn(x)}<span>${link(x.n)}${text?`<small>${esc(text)}</small>`:''}</span>${x.scene?'':addBtn(x)}</div>`;
+const shows=c=>c.see.map(i=>techs.get(i)).find(t=>t.parts);
+const playBtn=x=>{if(x.scene)return x.plays?`<button class="pl" data-clip="${esc(x.plays)}" aria-label="Play ${esc(x.plays)}">${ICON.play}</button>`:'<span class="pl off"></span>';if(x.concept)return FIGURES[x.concept.id]?.tech?`<button class="pl" data-sketch="fig:${x.concept.id}" aria-label="Play ${esc(x.n)}">${ICON.play}</button>`:shows(x.concept)?`<button class="pl" data-tech="${shows(x.concept).id}" aria-label="Play ${esc(shows(x.concept).name)}">${ICON.play}</button>`:'<span class="pl off"></span>';const id=x.clip?'':x.tech?.demo||x.tech?.parts&&x.tech.id;return x.clip?`<button class="pl" data-clip="${esc(x.n)}" aria-label="Play ${esc(x.n)}">${ICON.play}</button>`:id?`<button class="pl" data-tech="${id}" aria-label="Play ${esc(techs.get(id).name)}">${ICON.play}</button>`:'<span class="pl off"></span>'};
+const addBtn=x=>{const on=S.blend.includes(x.n),say=`${on?'Remove from':'Add to'} the prompt`;return `<button class="add ${on?'in':''}" data-toggle="${esc(x.n)}" aria-label="${say}: ${esc(x.n)}" title="${say}" ${on?`style="--c:${colour(x.n)}"`:''}>${on?ICON.check:ICON.add}</button>`};
+const midiBtn=t=>`<button class="ib" data-midi="${t.id}" aria-label="Save ${esc(t.name)} as MIDI" title="Save as MIDI">${ICON.down}</button>`;
+const about=t=>t.harmony?t.harmony.list.map(c=>c[0]).join(' '):t.tab=='instruments'?t.year:t.bpm+'\u00a0BPM';
+const kitRow=(x,text)=>`<div class="kit">${playBtn(x)}<span>${link(x.n)}${text?`<small>${esc(text)}</small>`:''}</span><span class="ends">${x.tech?.parts?midiBtn(x.tech):''}${x.scene?'':addBtn(x)}</span></div>`;
 /** Two buttons for what the reader heard. A second click takes the verdict back. */
 const judge=(id,yes,no)=>`<div class="verdict" data-of="${esc(id)}">${[['fits',yes],['off',no]].map(([v,l])=>`<button class="btn sm" data-verdict="${v}" aria-pressed="${verdict(id)==v}">${l}</button>`).join('')}</div>`;
 const cell=(l,v,under='')=>`<div><dt>${l}</dt><dd>${v}${under&&`<small>${under}</small>`}</dd></div>`;
 /** The one-line facts of a genre. A value that no source gives says so. */
 function vitals(x){
- return `<dl class="vit">${cell('Tempo',x.range?`${x.range[0]} to ${x.range[1]}`:`<span class="hunch">${x.bpm} BPM</span>`,x.range?`prompt ${x.bpm}`:'a guess, from the prompt')}${!x.k?'':cell('Key',x.k,'prompt')}${cell('Groove',x.beat?`<span class="${x.lent?'borrowed':''}" title="${esc(x.beat.name)}${x.lent?', common in the family':''}">${fingerprint(x.beat)}</span>`:'<span class="none">None</span>',x.beat?x.feel:'no beat linked')}${cell('Began',span(x.full.began)||'<span class="none">Unknown</span>',esc(x.full.began?.where?.length?x.full.began.where.slice(0,2).join(', '):'no place in the sources'))}</dl>`}
+ return `<dl class="vit">${cell('Tempo',x.range?`${x.range[0]} to ${x.range[1]}`:`${x.bpm} BPM ${flag(x.full,'tempo','From the prompt')}`,x.range?`prompt ${x.bpm}`:'prompt')}${!x.k?'':cell('Key',x.k,'prompt')}${cell('Groove',x.beat?`<span class="${x.lent?'borrowed':''}" title="${esc(x.beat.name)}${x.lent?', common in the family':''}">${fingerprint(x.beat)}</span>`:'<span class="none">None</span>',x.beat?x.feel:'no beat linked')}${cell('Began',span(x.full.began)||'<span class="none">Unknown</span>',esc(x.full.began?.where?.length?x.full.began.where.slice(0,2).join(', '):'no place in the sources'))}</dl>`}
 
 /* ---------- the drums of the player: synthesized, or samples of a TR-808 ---------- */
 const kits={},hasDrums=t=>Object.keys(t.parts).some(n=>DRUMS[n]);
@@ -178,10 +182,12 @@ function sketchView(sk,choices,head){
   <select data-pick="${tab}" aria-label="${label} pattern">${opts.map(([o,own])=>{const all=family(o),name=esc(o.name)+(own?'':' (family)'),opt=(v,label)=>`<option value="${v.id}" ${v==t?'selected':''}>${label}</option>`;return all.length>1?`<optgroup label="${name}">${all.map((v,i)=>opt(v,i?`${esc(o.name)}: ${esc(o.variations[i-1].name)}`:esc(o.name))).join('')}</optgroup>`:opt(o,name)}).join('')}</select><span class="pre">${mini(t)}</span></div>`:`<div class="lay off"><span></span><span>${label}</span><span class="note">No pattern linked</span></div>`}).join('')}</div></div>`}
 
 /* ---------- the blend ---------- */
+// what fixes the tempo or the key of a prompt
+const pinned=t=>/\bbpm\b/i.test(t)?'tempo':/^[A-G](#|♯|b|♭| sharp| flat)? (major|minor)$/i.test(t)?'key':'';
 // one item from each in turn, skip repeats; only the first tempo and the first key stay, so the blend does not ask for two
 function weave(){
  const taken=new Set(),seen=new Set(),o=[];
- const lists=S.blend.map(n=>({n,v:items(byName.get(n).p).filter(t=>{const kind=/\bbpm\b/i.test(t)?'tempo':/^[A-G](#|♯|b|♭| sharp| flat)? (major|minor)$/i.test(t)?'key':'';if(!kind)return true;if(taken.has(kind))return false;taken.add(kind);return true})}));
+ const lists=S.blend.map(n=>({n,v:items(byName.get(n).p).filter(t=>{const kind=pinned(t);if(!kind)return true;if(taken.has(kind))return false;taken.add(kind);return true})}));
  for(let i=0;i<Math.max(0,...lists.map(l=>l.v.length));i++)for(const l of lists){const t=l.v[i];if(!t||seen.has(key(t)))continue;seen.add(key(t));o.push({t,n:l.n})}
  return o}
 /** The sketch of the blend. The first genre gives the tempo, the key and each layer that no pattern in the blend fills. */
@@ -191,29 +197,17 @@ function benchSketch(){
  // a variation that the user chose stays while its pattern does
  const pick=t=>{const own=t&&techs.get(S.picked[t.tab]);return own?.base==t?.base?own:t},picks=Object.fromEntries(LAYERS.map(([tab])=>[tab,pick(xs.find(x=>x.tab==tab&&layered(x.tech))?.tech||g&&offers(g,tab)[0]?.[0])]));
  const k=xs.find(x=>x.k)?.k;
- return Object.assign(stack('Blend',first.bpm,k?pcOf(k):9,picks),{minor:!k||k.endsWith('m')})}
+ return Object.assign(stack('Prompt',first.bpm,k?pcOf(k):9,picks),{minor:!k||k.endsWith('m')})}
 // tempo and pitch as numbers: a quarter note lasts 60,000 / BPM ms, and a MIDI note m sounds at 440 x 2^((m - 69) / 12) Hz
 const numbers=(bpm,pc)=>`<dl class="nums">${[['1/4',1],['1/8 dotted',.75],['1/8',.5],['1/16',.25]].map(([l,f])=>`<div><dt>${l} delay</dt><dd>${Math.round(6e4/bpm*f)} ms</dd></div>`).join('')}<div><dt>1 bar</dt><dd>${(240/bpm).toFixed(2)} s</dd></div><div><dt>16 bars</dt><dd>${Math.round(3840/bpm)} s</dd></div>${[24,36].map(o=>`<div><dt>${NOTE[pc]}${o/12-1}</dt><dd>${(440*2**((pc+o-69)/12)).toFixed(1)} Hz</dd></div>`).join('')}</dl>`;
-let bench=null;
-function drawBlend(){
- const w=weave(),size=w.map(o=>o.t).join(', ').length,over=size>MAX,words=w.map(o=>`<u style="--c:${colour(o.n)}">${esc(o.t)}</u>`).join(', ');
- const two=S.blend.filter(n=>byName.get(n).full);
- bench=benchSketch();if(bench)sketches[bench.id]=bench;
- $('#blend').innerHTML=`<div class="stops">${S.blend.map((n,i)=>`<span class="stop" style="--c:${colour(n)}"><button class="link" data-open="${esc(n)}">${esc(n)}</button><button data-move="${i},-1" aria-label="Move ${esc(n)} earlier" ${i?'':'disabled'}>${ICON.left}</button><button data-move="${i},1" aria-label="Move ${esc(n)} later" ${i<S.blend.length-1?'':'disabled'}>${ICON.right}</button><button data-toggle="${esc(n)}" aria-label="Remove ${esc(n)}">${ICON.x}</button></span>`).join('')}</div>
- <p class="words" tabindex="0">${words||'Add genres, chords, drums or instruments. Their words interleave here as one prompt.'}</p>
- <div class="acts"><span class="size ${over?'over':''}">${size} of 1,000${over?'. Remove one to fit the limit.':''}</span>${S.blend.length?'<button class="link" data-clear>Clear</button>':''}${two.length>1?`<a class="ib" href="${compareAt(two.slice(0,3))}" aria-label="Compare the genres of the blend" title="Compare the genres of the blend">${ICON.pair}</a>`:''}${bench?`<button class="ib" data-sketch="${bench.id}" aria-label="Play the blend as a sketch" title="Play the blend as a sketch">${ICON.play}</button>`:''}<button class="ib" data-tall aria-label="Open the workbench" title="Open the workbench: prompt, sketch and numbers">${ICON.up}</button><button class="btn main" data-copy ${w.length?'':'disabled'}>Copy prompt</button></div>
- <div class="bench"><section><h3>Prompt, coloured by where each word came from</h3><p class="full">${words}</p></section>
- <section><h3>Sketch: the patterns of the blend in one tempo and key</h3>${bench?sketchView(bench,Object.fromEntries(LAYERS.map(([tab])=>[tab,bench.picks[tab]?[[techs.get(bench.picks[tab].base),true]]:[]])),keyName(bench.pc,bench.minor)):note('Add a genre or a pattern to hear the blend.')}</section>
- <section><h3>Numbers at this tempo and key</h3>${bench?numbers(bench.bpm,bench.pc):''}</section></div>`}
-async function copy(b){
- try{await navigator.clipboard.writeText(weave().map(o=>o.t).join(', '));b.textContent='Copied'}
- catch{document.body.classList.add('tall');getSelection().selectAllChildren($('.full'));b.textContent='Selected. Press Ctrl+C'}
- setTimeout(()=>b.isConnected&&(b.textContent='Copy prompt'),1800)}
 function toggle(n){
- if(S.blend.includes(n)){S.blend=S.blend.filter(b=>b!=n);delete S.hue[n]}else S.blend.push(n);
+ mark();
+ // words that the user arranged stay as they are: only those of this thing come or go
+ if(S.blend.includes(n)){S.blend=S.blend.filter(b=>b!=n);delete S.hue[n];W.list&&=W.list.filter(w=>w.n!=n)}
+ else{S.blend.push(n);if(W.list){const has=new Set(W.list.map(w=>key(w.t)));W.list=[...W.list,...items(byName.get(n).p).filter(t=>!has.has(key(t))&&!(pinned(t)&&W.list.some(w=>pinned(w.t)==pinned(t)))).map(t=>({t,n}))]}}
  blendChanged()}
 // the entry stays as it is, so a clip or a pattern plays on
-function blendChanged(){for(const b of $$('.add'))b.outerHTML=addBtn(byName.get(b.dataset.toggle),b.dataset.label!=null);drawBlend();drawPlayer()}
+function blendChanged(){S.blend.forEach(colour);for(const b of $$('.add'))b.outerHTML=addBtn(byName.get(b.dataset.toggle));drawPrompt();drawPlayer()}
 
 /* ---------- the player ---------- */
 /** A progression in the chosen key: every part but the drums moves by the shorter way. */
@@ -239,13 +233,13 @@ const techOf=id=>sketches[id]||(id.startsWith('fig:')?figureTech(D.concepts.find
 const nameOf=t=>techs.get(t.base).name;
 /** What the deck shows: what sounds, else the open entry. */
 function nowPlaying(){
- const t=P.tech&&P.last;
+ const t=P.tech&&P.last||S.screen=='prompt'&&audio.paused&&bench;
  if(t?.figure)return {t,n:t.name,open:t.figure,sub:`Concept, ${t.bpm} BPM`,l:TAB.concepts[2]};
  if(t)return {t,n:t.sketch?t.name:t.name,open:t.sketch?byName.has(t.of)&&t.of:nameOf(t),sub:t.sketch?`${t.bpm} BPM, ${Object.keys(t.layer).map(l=>LAYERS.find(a=>a[0]==l)[1].toLowerCase()).join(', ')}`:`${t.kind}, ${t.bpm} BPM`,l:t.sketch?'':byName.get(nameOf(t)).l};
  const cur=byName.get(!audio.paused&&P.n||S.cur)||byName.get('Acid house'),x=byName.get(cur.plays)||cur,c=clips.get(x.clip);
- if(x.concept&&FIGURES[x.concept.id].tech){const t=techOf('fig:'+x.concept.id);return {t,n:t.name,open:x.n,sub:`Concept, ${t.bpm} BPM`,l:TAB.concepts[2]}}
+ if(x.concept&&FIGURES[x.concept.id]?.tech){const t=techOf('fig:'+x.concept.id);return {t,n:t.name,open:x.n,sub:`Concept, ${t.bpm} BPM`,l:TAB.concepts[2]}}
  if(x.full&&!c){const t=sketchOf(x);return {t,n:t.name,open:x.n,sub:`${t.bpm} BPM. No clip is saved for this genre`,l:x.l}}
- const tech=!c&&(x.tech?.parts?current(x.tech):techs.get(x.tech?.demo));
+ const tech=!c&&(x.concept?shows(x.concept):x.tech?.parts?current(x.tech):techs.get(x.tech?.demo));
  return {x,c,t:tech,n:tech?tech.name:x.n,open:tech?nameOf(tech):x.n,l:(tech?byName.get(nameOf(tech)):x).l,sub:P.fail==x.n?'The clip did not load. Check that its file is in the clips folder.':c?`${c.title} by ${c.artist}`:tech?`${tech.kind}, ${tech.bpm} BPM`:'Nothing to play for this one'}}
 function drawPlayer(){
  const {x,c,t,n,open,sub,l}=nowPlaying(),live=t?P.tech?.id==t.id:c&&sounding(x.n);
@@ -253,7 +247,7 @@ function drawPlayer(){
  const cur=!S.screen&&byName.get(S.cur),made=cur&&cur.tech?.parts&&current(cur.tech);
  $('#deck').innerHTML=`${t||c?`<button class="pl" ${t?t.sketch?`data-sketch="${esc(t.id)}"`:`data-tech="${t.id}"`:`data-clip="${esc(x.n)}"`} aria-label="${live?'Stop':'Play'} ${esc(n)}">${live?ICON.pause:ICON.play}</button>`:'<span class="pl off"></span>'}
  ${t?seekBar(`data-pattern="${esc(t.id)}"`,'Position in the pattern',mini(t,128)):c?seekBar(`data-seek="${x.clip}"`,'Position in the clip',wave(x.clip)):'<span></span>'}
- <div class="acts">${cur?.clip?`<button class="btn" data-sketch="sketch:${esc(cur.n)}" data-label>${ICON.play}<span>Play sketch</span></button>`:''}${made?`<button class="btn" data-midi="${made.id}">${ICON.down}MIDI</button>`:''}${cur?.p?addBtn(cur,1):''}</div>
+ <div class="acts">${cur?.clip?`<button class="btn" data-sketch="sketch:${esc(cur.n)}" data-label>${ICON.play}<span>Play sketch</span></button>`:''}${made?midiBtn(made):''}${cur?.p?addBtn(cur):''}</div>
  <p class="who">${open?link(open,n):`<b class="link">${esc(n)}</b>`}<span>${esc(sub)}</span><time></time></p>
  ${cur?.full?`<nav class="lens" aria-label="Parts of this entry">${LENS.map(([id,label],i)=>`<button class="link" data-lens="${id}" title="Key ${i+1}">${label}</button>`).join('')}</nav>`:''}`;
  for(const b of $$('[data-clip],[data-tech],[data-sketch]')){const {clip,tech,sketch,label}=b.dataset,on=clip?sounding(clip):P.tech?.id==(tech||sketch);b.classList.toggle('live',on);$('.i',b).outerHTML=on?ICON.pause:ICON.play;if(label!=null)$('span',b).textContent=(on?clip?'Pause ':'Stop ':'Play ')+(clip?'clip':sketch&&!sketch.startsWith('fig:')?'sketch':'pattern')}
@@ -282,18 +276,19 @@ function save(blob,name){
 /* ---------- the list ---------- */
 function results(group=S.group){
  const q=key(S.q),words=q.split(/\s+/).filter(Boolean),found=all.filter(x=>(!S.lo||x.bpm>=S.lo)&&(!S.hi||x.bpm&&x.bpm<=S.hi)&&words.every(w=>x.hay.includes(w)));
- S.found=found;
- const tab=words.length?S.scope:S.tab,genre=x=>x.tab!='genres'||(!S.full||guessOf(x.full,S.full.split(' ')[1]))&&(!S.heard||x.clip)&&(!S.feel||x.feel==S.feel)&&(!S.era||era(x.year)==S.era)&&(!S.land||x.full?.began?.where?.some(w=>country(w)==S.land));
+ 
+ const tab=words.length?S.scope:S.tab,genre=x=>x.tab!='genres'||(x.u?S.info==INFO[4]:x.backed>=(+(S.info.match(/\d/)||[0])[0]))&&(!S.full||guessOf(x.full,S.full.split(' ')[1]))&&(!S.heard||x.clip)&&(!S.feel||x.feel==S.feel)&&(!S.era||era(x.year)==S.era)&&(!S.land||x.full?.began?.where?.some(w=>country(w)==S.land));
  const r=found.filter(x=>(!tab||x.tab==tab)&&(!group||x.g==group)&&genre(x));
+ S.found=found.filter(genre);S.hidden=words.length?found.filter(x=>x.u&&!genre(x)).length:0;
  const name=(a,b)=>a.n.localeCompare(b.n),num=y=>+(String(y).match(/\d{4}/)||[9999])[0];
  const by={name,bpm:(a,b)=>(a.bpm||999)-(b.bpm||999)||name(a,b),key:(a,b)=>(a.k||'~').localeCompare(b.k||'~')||a.bpm-b.bpm,feel:(a,b)=>(a.feel||'~').localeCompare(b.feel||'~')||a.bpm-b.bpm,year:(a,b)=>num(a.year??a.tech?.year)-num(b.year??b.tech?.year)||name(a,b)};
  if(S.sort)r.sort(by[S.sort]);
  else if(words.length){const rank=x=>(key(x.n)==q?8:0)+(key(x.n).startsWith(q)?4:0)+(key(x.n).includes(q)?2:0)+(x.u?0:1);r.sort((a,b)=>rank(b)-rank(a))}
- else if(tab=='genres'||tab=='short')r.sort((a,b)=>ORDER.indexOf(a.g)-ORDER.indexOf(b.g)||name(a,b));
+ else if(tab=='genres')r.sort((a,b)=>ORDER.indexOf(a.g)-ORDER.indexOf(b.g)||name(a,b));
  return r}
 const ORDER=Object.keys(FAMS);
 // the orders that each section offers; without one the list stands in families or kinds
-const SORT={name:'Name',bpm:'Tempo',year:'Year',key:'Key',feel:'Groove'},SORTS={genres:'name bpm year key feel',short:'name bpm key',chords:'name bpm key',instruments:'name year',scenes:'name year',concepts:'name','':'name bpm year'};
+const SORT={name:'Name',bpm:'Tempo',year:'Year',key:'Key',feel:'Groove'},SORTS={genres:'name bpm year key feel',chords:'name bpm key',instruments:'name year',scenes:'name year',concepts:'name','':'name bpm year'};
 const DEPTH=['tempo','groove','palette','origin','clip'].map(p=>`Guessed ${p}`),FEELS=['Four-on-the-floor','Broken beat','Half-time'],ERAS=['1970s','1980s','1990s','2000s','2010s','2020s'];
 // the countries where at least four genres began, the most common first
 const LANDS=[...Map.groupBy(genres.flatMap(x=>[...new Set((x.full.began?.where||[]).map(country))]),w=>w)].filter(a=>a[1].length>3).sort((a,b)=>b[1].length-a[1].length).map(a=>a[0]);
@@ -305,24 +300,24 @@ function versus(){
 // the value at the end of a row is the one that the list is sorted by, else the tempo or the year
 const figure=x=>S.sort=='key'?x.k:S.sort!='year'&&x.bpm||(String(x.year||x.tech?.year||'').match(/\d{4}/)||[''])[0];
 function drawRows(){
- const on=S.lo||S.hi||S.heard||S.full||S.feel||S.era||S.land||S.group,pair=versus();
+ const on=S.lo||S.hi||S.heard||S.full||S.feel||S.era||S.land||S.group||S.info!=INFO[0],pair=versus();
  const by=key(S.q)?x=>TAB[x.tab][1]:!S.sort?x=>x.g:S.sort=='feel'?x=>x.feel||'No beat linked':()=>'',sets=[...Map.groupBy(results(),by)];
  S.rows=sets.flatMap(a=>a[1]);
  const row=x=>`<div class="tr ${x.n==S.cur?'at':''}" data-row="${esc(x.n)}" style="--l:${x.l}"><b>${esc(x.n)}</b><span>${figure(x)}</span>${playBtn(x)}${x.p?addBtn(x):''}</div>`;
- $('#rows').innerHTML=pair+(sets.map(([g,xs])=>`<section>${g?`<h3 class="group">${key(S.q)||S.sort?'':bullet(xs[0])}${esc(g)}<small>${xs.length}</small></h3>`:''}${xs.map(row).join('')}</section>`).join('')||pair&&' '||'<div class="empty">Nothing matches. <button class="link" data-reset>Clear the search and filters</button></div>');
+ $('#rows').innerHTML=pair+(sets.map(([g,xs])=>`<section>${g?`<h3 class="group">${key(S.q)||S.sort?'':bullet(xs[0])}${esc(g)}<small>${xs.length}</small></h3>`:''}${xs.map(row).join('')}</section>`).join('')||pair&&' '||`<div class="empty">Nothing matches. <button class="link" data-reset>Clear the search and filters</button></div>`)+(S.hidden?`<div class="empty"><button class="link" data-short>Show ${S.hidden} short ${S.hidden==1?'entry':'entries'}</button></div>`:'');
  $('.filt .count').textContent=`${S.rows.length.toLocaleString('en')} ${on?'match':S.rows.length==1?'item':'items'}`;
  $('.filt').classList.toggle('on',!!on);
  for(const c of $$('.filt .chip'))c.classList.toggle('on',!!(c.dataset.f=='bpm'?S.lo||S.hi:S[c.dataset.f]))}
 function drawGroups(){
  const q=key(S.q),tab=tabNow(),sets=[...Map.groupBy(results(''),x=>x.g)];
- $('#tabs').innerHTML=TABS.map(([id,label])=>`<button data-tab="${id}" aria-pressed="${id==tab}">${label}<small class="${q?'hit':''}">${(q?S.found:all).filter(x=>x.tab==id).length}</small></button>`).join('');
+ $('#tabs').innerHTML=TABS.map(([id,label])=>`<button data-tab="${id}" aria-pressed="${id==tab&&!S.screen}">${label}<small class="${q?'hit':''}">${(q?S.found:all).filter(x=>x.tab==id&&(q||!x.u)).length}</small></button>`).join('')+`<button id="own" data-own aria-pressed="${S.screen=='prompt'}">Prompt<small>${S.blend.length||''}</small></button>`;
  $('#group').innerHTML=`<option value="">All</option>${sets.map(([g,xs])=>`<option value="${esc(g)}" ${g==S.group?'selected':''}>${esc(g)} (${xs.length})</option>`).join('')}`}
 function list(){
  const q=key(S.q),tab=tabNow(),open=$('.filt')?.open;
  const opt=(all,a,v)=>`<option value="">${all}</option>${a.map(o=>`<option ${o==v?'selected':''}>${o}</option>`).join('')}`;
- const pick=(id,label,body)=>`<label class="chip" data-f="${id}">${label}<select id="${id}">${body}</select></label>`,family=tab=='genres'||tab=='short'||!tab?'Family':'Kind';
+ const pick=(id,label,body)=>`<label class="chip" data-f="${id}">${label}<select id="${id}">${body}</select></label>`,family=tab=='genres'||!tab?'Family':'Kind';
  $('#table').innerHTML=`<details class="filt" ${open?'open':''}><summary><span class="count"></span>Sort and filter</summary>
- ${pick('sort','Sort',`<option value="">${q?'Best match':family}</option>${SORTS[SORTS[tab]?tab:''].split(' ').map(k=>`<option value="${k}" ${k==S.sort?'selected':''}>${SORT[k]}</option>`).join('')}`)}${pick('group',family,'')}
+ ${tab=='genres'||!tab?pick('info','Show',INFO.map(o=>`<option ${o==S.info?'selected':''}>${o}</option>`).join('')):''}${pick('sort','Sort',`<option value="">${q?'Best match':family}</option>${SORTS[SORTS[tab]?tab:''].split(' ').map(k=>`<option value="${k}" ${k==S.sort?'selected':''}>${SORT[k]}</option>`).join('')}`)}${pick('group',family,'')}
  <label class="chip" data-f="bpm">BPM<span><input id="lo" inputmode="numeric" placeholder="60" aria-label="Lowest BPM" maxlength="3" value="${S.lo||''}">to<input id="hi" inputmode="numeric" placeholder="200" aria-label="Highest BPM" maxlength="3" value="${S.hi||''}"></span></label>
  ${tab=='genres'&&!q?`${pick('feel','Groove',opt('Any',FEELS,S.feel))}${pick('era','Began',opt('Any',ERAS,S.era))}${pick('land','Place',opt('Any',LANDS,S.land))}${pick('full','Guesses',opt('Any',DEPTH,S.full))}<label class="chip" data-f="heard">Has a clip<input id="heard" type="checkbox" ${S.heard?'checked':''}></label>`:''}
  <button class="link" data-reset>Clear</button></details><div id="rows"></div>`;
@@ -351,15 +346,16 @@ const pattern=t=>`<div class="draw" style="--l:${byName.get(t.name).l};--bars:${
 function soundLens(x,cite){
  const e=x.full,c=clips.get(e.clip),named=naming(e),craft=e.deep?.craft,cap=S.more?999:12,kit=(...tabs)=>tabs.map(t=>stock(x,t)).join('')||note('No pattern is linked to this genre yet.');
  const col=(label,names)=>`<h4>${label}</h4><ul>${names.length?[...names].sort((p,q)=>(byName.get(p)?.year||9999)-(byName.get(q)?.year||9999)).slice(0,cap).map(n=>`<li>${node(n)}</li>`).join(''):'<li class="note">None listed in the sources</li>'}${names.length>cap?`<li><button class="link" data-more>and ${names.length-cap} more</button></li>`:''}</ul>`;
- return [['What it is',facts(e.definition,cite)],
-  ['Prompt',`${guess(e,'prompt',`<p class="prompt">${esc(e.prompt)}${tested(e)?' <span class="tag">Tested prompt</span>':''}</p>${judge('prompt:'+e.name,'I heard a take: it fits','A take does not fit')}`)}${(e.prompts||[]).map(o=>`<h4>Shorter prompt${o.n==e.name?'':`, as ${esc(o.n)}`}</h4><p>${esc(o.p)}. ${samples(o.u)}</p>`).join('')}${named.length?note(`Named in the prompts of ${named.map(w=>link(w.n)).join(', ')}`):''}`],
-  ['Drums',kit('drums')],['Bass',kit('basslines')],['Chords',kit('chords')],
+ return [['',facts(e.definition,cite)],
+  ['Drums',kit('drums')],
   ['Character',kv([['Tempo',guessed(e,'tempo',cite,`<p>The prompt uses ${x.bpm} BPM.</p>`)],['Groove',guessed(e,'groove',cite)],['Palette',guessed(e,'palette',cite)]])],
-  ['Lineage',`<div class="lin">${col('Came from',x.parents)}${col('Led to, or includes',x.kids)}</div>${note(`Source${cite(e.lineageCite)}. “Led to” also lists each genre whose own entry names this one as a parent. A name without a square has no entry here. <a class="link" href="#map=${encodeURIComponent(x.n)}">Show it on the map</a>`)}`],
-  ['Arrangement',guess(e,'form',`<ol class="form">${e.structure.map(([n,b,w])=>`<li style="--b:${b}"><i></i><b>${esc(n)}</b> <span>${b} bars</span><p>${esc(w)}</p></li>`).join('')}</ol>${note(esc(e.structureNote))}`)],
+  ['Bass',kit('basslines')],['Chords',kit('chords')],
+  ['Lineage',`<div class="lin">${col('Ancestors',x.parents)}${col('Descendants',x.kids)}</div>${note(`Source${cite(e.lineageCite)}. Descendants include each genre whose own entry names this one as an ancestor. A name without a square has no entry here. <a class="link" href="#map=${encodeURIComponent(x.n)}">Show it on the map</a>`)}`],
+  ['Arrangement',`<ol class="form">${e.structure.map(([n,b,w])=>`<li style="--b:${b}"><i></i><b>${esc(n)}</b> <span>${b} bars</span><p>${esc(w)}</p></li>`).join('')}</ol>`,'',flag(e,'form',e.structureNote)],
   ['Sounds and instruments',`${craft?`${said(craft,cite)}<h4>In the toolkit</h4>`:''}${kit('sounds','instruments')}`],
   ['Reference tracks',bullets(e.references.map(t=>`<b>${out(t.url,`${t.artist}: ${t.title}`)}</b>${t.year?`, ${t.year}`:''}${t.origin?' <span class="tag">Landmark</span>':''}<br>${esc(t.why)}${cite(t.cite)}<br><button class="btn sm" data-embed="${esc(new URL(t.url).searchParams.get('v'))}" aria-label="${esc(`Play ${t.artist}: ${t.title} here`)}">Play here</button>`))+note(`Copyrighted records, linked or played from YouTube and not copied. Each one starts at the beginning. ${esc(e.refNote||'')}`)],
-  ['Clip',guess(e,'clip',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${c.made?'Generated audio, not a released record':`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}`}. ${c.licenseNote?esc(c.licenseNote)+' ':''}${esc(c.evidence)} ${c.tempoEstimate?`A script estimated ${c.tempoEstimate} BPM. `:''}${verdict('clip:'+c.id)?'':'Nobody has checked this clip by ear.'}${e.clipNote?` ${esc(e.clipNote)}`:''}`)}${judge('clip:'+c.id,'The clip fits the genre','It does not fit')}`:note(esc(e.clipNote||'No clip is saved for this genre.')))]]}
+  ['Clip',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${c.made?'Generated audio, not a released record':`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}`}. ${c.licenseNote?esc(c.licenseNote)+' ':''}${esc(c.evidence)} ${c.tempoEstimate?`A script estimated ${c.tempoEstimate} BPM. `:''}${verdict('clip:'+c.id)?'':'Nobody has checked this clip by ear.'}${e.clipNote?` ${esc(e.clipNote)}`:''}`)}${judge('clip:'+c.id,'The clip fits the genre','It does not fit')}`:note(esc(e.clipNote||'No clip is saved for this genre.')),'',flag(e,'clip')],
+  ['Prompt',`<p class="prompt">${esc(e.prompt)}${tested(e)?' <span class="tag">Tested prompt</span>':''}</p>${judge('prompt:'+e.name,'I heard a take: it fits','A take does not fit')}${(e.prompts||[]).map(o=>`<h4>Shorter prompt${o.n==e.name?'':`, as ${esc(o.n)}`}</h4><p>${esc(o.p)}. ${samples(o.u)}</p>`).join('')}${named.length?note(`Named in the prompts of ${named.map(w=>link(w.n)).join(', ')}`):''}`,'',flag(e,'prompt')]]}
 /** The measured numbers of a genre, else those of a style that its entry names as a parent: [numbers, that parent]. */
 const measured=(table,x)=>{const n=[x.n,...x.parents].find(n=>table[n]);return n?[table[n],n==x.n?'':n]:null};
 const middle=([mid,lo,hi],unit='')=>`${mid}${unit}<small>${lo} to ${hi}</small>`;
@@ -369,7 +365,7 @@ function counted(x,cite){
  return `${m.tempo?`<p>Median ${m.tempo.bpm[0]} BPM, the middle half ${m.tempo.bpm[1]} to ${m.tempo.bpm[2]}, on ${m.tempo.n} tracks${m.tempo.set=='raveform'?` from DJ mixes.${cite('x-raveform')}`:`.${cite('x-gs-tempo')} Listeners had reported a wrong tempo in the shop for these tracks, so they are no fair sample.`}</p>`:''}${m.mode?`<p>${m.mode.minor}% of ${m.mode.n} tracks with a hand-labelled key are in minor.${cite('x-gs-key')}</p>`:''}`}
 function makeLens(x,cite){
  const e=x.full,sk=sketchOf(x),form=measured(Object.fromEntries(Object.entries(D.measured).filter(m=>m[1].form).map(([n,m])=>[n,m.form])),x),loud=measured(D.loudness,x),of=n=>n?` <span class="tag">${esc(n)}, a parent</span>`:'',count=counted(x,cite);
- return [['',`${sketchView(sk,Object.fromEntries(LAYERS.map(([tab])=>[tab,offers(x,tab)])),'Sketch')}${guess(e,'sketch',note('One pattern per layer, played in the tempo and key of the prompt. No source says that these parts belong to one record.'))}`,'wide'],
+ return [['',`${sketchView(sk,Object.fromEntries(LAYERS.map(([tab])=>[tab,offers(x,tab)])),`Sketch ${flag(e,'sketch','One pattern per layer, in the tempo and key of the prompt. No source says that these parts belong to one record')}`)}`,'wide'],
   ['Tempo and key',`<p>${x.bpm} BPM${x.k?`, ${keyName(sk.pc,x.k.endsWith('m'))}`:''}. <span class="tag">From the prompt</span></p>${numbers(x.bpm,sk.pc)}${note(`A quarter note lasts 60,000 / BPM ms.${cite('x-sos-delay','ms = 60,000')} The pitches are equal temperament with A4 at 440 Hz.`)}`,'wide'],
   ...(count?[['Measured on released tracks',count]]:[]),
   ...(form?[['Measured sections',`${of(form[1])}<dl class="nums">${[['Intro','intro'],['Build-up','build'],['First drop at bar','dropAt'],['First drop','drop'],['Breakdown','breakdown'],['Outro','outro'],['Whole track','track']].map(([l,k])=>`<div><dt>${l}</dt><dd>${middle(form[0][k],k=='dropAt'?'':' bars')}</dd></div>`).join('')}</dl>
@@ -384,17 +380,17 @@ function historyLens(x,cite){
  return [['Origin',`${e.began?`<p><b>${[span(e.began),e.began.where?.map(esc).join('; ')].filter(Boolean).join('. ')}.</b>${cite(e.began.cite,e.began.words)}</p>`:''}${guessed(e,'origin',cite)}`],
   ['Timeline',rows.length?`${events(rows,cite)}${note('Grey rows come from the entries of this reference: the year each genre began, or the middle of its range, and the landmark records. A row whose year contradicts the lineage is left out.')}`:note('No year is recorded for this genre.')],
   ...(g?[['People','people'],['Labels','labels'],['Places','places']].filter(a=>g[a[1]]?.length).map(([l,k])=>[l,who(g[k],cite)]):[]),...(scenesOf(x.n).length?[['Scenes',scenesOf(x.n).map(s=>kitRow(byName.get(s.name),s.place)).join('')]]:[])]}
-/** The genres to compare a genre with: its parents, what it led to, those that share a parent, and its family within 6 BPM. */
-function nearby(x){
- const sib=new Set(x.parents.flatMap(p=>[...(kidsOf.get(p)||[])])),tie=o=>x.parents.includes(o.n)?'parent':x.kids.includes(o.n)?'child':sib.has(o.n)?'shares a parent':o.g==x.g&&Math.abs(o.bpm-x.bpm)<=6?'same family':'';
- return genres.filter(o=>o!=x&&tie(o)).map(o=>[({parent:4,child:4,'shares a parent':2,'same family':1})[tie(o)]+(o.g==x.g?1:0)-Math.abs(o.bpm-x.bpm)/20,o,tie(o)]).sort((a,b)=>b[0]-a[0]).slice(0,6)}
+/** The genres close to one, best first, as [score, genre, reason]: its parents, what it led to, those that share a parent, and its family within 6 BPM. */
+function ties(x){
+ const sib=new Set(x.parents.flatMap(p=>[...(kidsOf.get(p)||[])])),tie=o=>x.parents.includes(o.n)?'ancestor':x.kids.includes(o.n)?'descendant':sib.has(o.n)?'shares an ancestor':o.g==x.g&&Math.abs(o.bpm-x.bpm)<=6?'same family':'';
+ return genres.filter(o=>o!=x&&tie(o)).map(o=>[({ancestor:4,descendant:4,'shares an ancestor':2,'same family':1})[tie(o)]+(o.g==x.g?1:0)-Math.abs(o.bpm-x.bpm)/20,o,tie(o)]).sort((a,b)=>b[0]-a[0])}
 const NAMED={everynoise:'Every Noise at Once',ishkur:'Ishkur’s Guide',lsa:'London Sound Academy',musicbrainz:'MusicBrainz',wikidata:'Wikidata','wikipedia-category':'Wikipedia categories','wikipedia-list':'Wikipedia’s list',edmprod:'EDMProd',melodigging:'Melodigging'};
 function relationsLens(x){
  const e=x.full;
  const names=[x.n,...e.synonyms].filter(s=>s.length>4).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')),re=new RegExp(`\\b(${names.join('|')})\\b`,'i');
  const named=names.length?genres.filter(o=>o!=x&&!x.parents.includes(o.n)&&!x.kids.includes(o.n)&&re.test(FIELDS.flatMap(k=>o.full[k].map(f=>f[0])).join(' '))):[];
  const byPrompt=naming(e),lists=e.lists;
- return [['Close to',`<div class="near">${nearby(x).map(([,o,tie])=>`${node(o.n,true)}<span class="num">${tie}, ${o.bpm==x.bpm?'same tempo':`${o.bpm>x.bpm?'+':'−'}${Math.abs(o.bpm-x.bpm)} BPM`}</span><a class="btn sm" href="${compareAt([x.n,o.n])}">Compare</a>`).join('')}</div>${note('Chosen by a rule: lineage first, then the same family at a tempo within 6 BPM.')}`],
+ return [['Close to',`<div class="near">${ties(x).slice(0,6).map(([,o,tie])=>`${node(o.n,true)}<span class="num">${tie}, ${o.bpm==x.bpm?'same tempo':`${o.bpm>x.bpm?'+':'−'}${Math.abs(o.bpm-x.bpm)} BPM`}</span><a class="btn sm" href="${compareAt([x.n,o.n])}">Compare</a>`).join('')}</div>${note('Chosen by a rule: lineage first, then the same family at a tempo within 6 BPM.')}`],
   ...(named.length?[['Named in other entries',`${flow(named.slice(0,14).map(o=>link(o.n)))}${note(`${named.length} ${named.length==1?'entry names':'entries name'} this genre in ${named.length==1?'its':'their'} text without a lineage link.`)}`]]:[]),
   ['Names',`<p>${e.synonyms.length?`Also written ${e.synonyms.map(esc).join(', ')}.`:'No other name is recorded.'}</p>${lists.length?note(`${lists.length} of the source lists name it: ${lists.map(s=>NAMED[s]||s).join(', ')}.`):''}${byPrompt.length?note(`${byPrompt.length} short ${byPrompt.length==1?'entry names':'entries name'} it in the prompt: ${byPrompt.map(w=>link(w.n)).join(', ')}`):''}`]]}
 const GENRE={sound:soundLens,make:makeLens,history:historyLens,relations:relationsLens};
@@ -440,7 +436,7 @@ function harmonyView(t){
  <div class="keys" role="group" aria-label="Key">${Array.from({length:12},(_,i)=>`<button data-key="${i}" aria-pressed="${i==k%12}">${spell(i,mode)[i]}${mode=='minor'?'m':''}</button>`).join('')}</div>`}
 // the variation of a technique that its entry shows
 const current=t=>techs.get(S.shown[t.base]||t.base);
-const variationRow=(o,{name,sum},on)=>`<div class="kit var ${on?'on':''}"><button class="pl" data-tech="${o.id}" aria-label="Play ${esc(o.name)}">${ICON.play}</button><button data-show="${o.id}" aria-pressed="${on}"><b>${esc(name)}</b><small>${esc(sum)}</small></button><span class="pre">${mini(o,Math.min(64,o.bars*16))}</span></div>`;
+const variationRow=(o,{name,sum},on)=>`<div class="kit var ${on?'on':''}"><button class="pl" data-tech="${o.id}" aria-label="Play ${esc(o.name)}">${ICON.play}</button><button data-show="${o.id}" aria-pressed="${on}"><b>${esc(name)}</b><small>${esc(sum)}</small></button><span class="pre">${mini(o,Math.min(64,o.bars*16))}</span>${midiBtn(o)}</div>`;
 function techParts(t,cite){
  const used=usedIn(t),demo=techs.get(t.demo),r=[];
  if(t.parts){
@@ -466,8 +462,8 @@ function techParts(t,cite){
 
 /* ---------- the entry ---------- */
 const back=`<button class="back" data-back>${ICON.left}List</button>`;
-// a part is [title, html, class]: `wide` runs across all columns, `long` may break between two
-const sheet=r=>`<div class="sheet">${r.map(([h,b,c=''])=>`<section class="sec ${c}">${h?`<h3>${esc(h)}</h3>`:''}${b}</section>`).join('')}</div>`;
+// a part is [title, html, class, flag]: `wide` runs across all columns, `long` may break between two
+const sheet=r=>`<div class="sheet">${r.map(([h,b,c='',mark=''])=>`<section class="sec ${c}">${h?`<h3>${esc(h)} ${mark}</h3>`:''}${b}</section>`).join('')}</div>`;
 const head=(name,sub,facts='',sum='')=>$('#head').innerHTML=`${back}<div><h1>${esc(name)}</h1><p class="sub">${sub}</p>${sum&&`<p class="sum">${esc(sum)}</p>`}</div>${facts}`;
 function drawLens(){
  const x=byName.get(S.cur),[ids,cite]=citer();
@@ -499,11 +495,12 @@ const refresh=()=>{list();drawPlayer()},home=()=>$('#table .at')?.scrollIntoView
 function route(){
  const h=Object.fromEntries(location.hash.slice(1).split('&').filter(Boolean).map(s=>s.split('=')).map(([k,v])=>[k,decodeURIComponent(v||'')])),x=byName.get(h.entry);
  const names=(h.compare||'').split('|').filter(n=>byName.get(n)?.full).slice(0,3),was=S.screen;
- S.screen=names.length>1?'compare':'map' in h?'map':'';
+ S.screen=names.length>1?'compare':'map' in h?'map':'prompt' in h?'prompt':'';
  document.body.classList.toggle('reading',!!(h.entry||h.tag||'about' in h));document.body.classList.toggle('full',!!S.screen);
  if(S.screen=='compare')S.cur=names[0];else if(S.screen&&byName.get(h.map)?.full)S.cur=h.map;
- $('#mapbtn').innerHTML=S.screen?`${ICON.list}List`:`${ICON.map}Map`;$('#mapbtn').href=S.screen?address(S.cur||'Acid house'):'#map';
- if(S.screen!=was)$('#screen').innerHTML='';
+ $('#mapbtn').innerHTML=S.screen=='map'||S.screen=='compare'?`${ICON.list}List`:`${ICON.map}Map`;$('#mapbtn').href=S.screen&&S.screen!='prompt'?address(S.cur||'Acid house'):'#map';
+ if(S.screen!=was){$('#screen').innerHTML='';drawGroups()}
+ if(S.screen=='prompt'){drawPrompt();return drawPlayer()}
  if(S.screen=='compare'){S.pair=names;drawCompare(names);$('#screen').scrollTop=0;return drawPlayer()}
  if(S.screen=='map'){drawMap(h.map);return drawPlayer()}
  if(LENS.some(l=>l[0]==h.lens))S.lens=h.lens;
@@ -511,13 +508,13 @@ function route(){
  else if('about' in h){S.cur='';drawAbout()}
  else{
   if(x)S.cur=x.n;const item=byName.get(S.cur)||byName.get('Acid house');S.cur=S.last[item.tab]=item.n;$('#main').style.setProperty('--l',item.l);drawEntry(item);
-  if(h.entry&&!S.rows.includes(item)){S.q=$('#q').value='';S.scope=S.group=S.sort='';S.tab=item.tab;S.rows=results();if(!S.rows.includes(item))reset();list()}}
+  if(h.entry&&!S.rows.includes(item)){S.q=$('#q').value='';S.scope=S.group=S.sort='';S.tab=item.tab;S.rows=results();if(!S.rows.includes(item)){reset();if(item.u)S.info=INFO[4]}list()}}
  for(const r of $$('#table [data-row]'))r.classList.toggle('at',r.dataset.row==S.cur);
  home();drawPlayer();
  if(byName.get(S.cur)?.full)jump();else $('#main').scrollTop=0}
 const address=n=>`#entry=${encodeURIComponent(n)}${byName.get(n)?.full&&S.lens!='sound'?'&lens='+S.lens:''}`;
 function open(n,replace){const h=S.screen=='map'&&byName.get(n)?.full?'#map='+encodeURIComponent(n):address(n);if(location.hash==h)return route();if(replace){history.replaceState(null,'',h);route()}else location.hash=h}
-function reset(){S.q=S.scope=S.group=S.sort=S.feel=S.era=S.land=S.full='';S.lo=S.hi=0;S.heard=false;$('#q').value=''}
+function reset(){S.q=S.scope=S.group=S.sort=S.feel=S.era=S.land=S.full='';S.lo=S.hi=0;S.heard=false;S.info=INFO[0];$('#q').value=''}
 /** Draws a part of the open entry again and keeps its place. */
 function keep(draw){const y=$('#main').scrollTop;draw();$('#main').scrollTop=y}
 /** Moves to the part of the genre that S.lens names. */
@@ -539,7 +536,7 @@ document.addEventListener('click',e=>{
  else if(d.sketch)playTech(techOf(d.sketch));else if(d.toggle)toggle(d.toggle);else if(d.open)open(d.open);else if(d.row)open(d.row);
  else if(d.skmidi)download(sketches[d.skmidi],sketches[d.skmidi].name);
  else if(d.mute){const names=sk.layer[d.mute]||[],off=names.every(n=>sk.muted.has(n));for(const n of names)off?sk.muted.delete(n):sk.muted.add(n);b.setAttribute('aria-pressed',off);b.closest('.lay').classList.toggle('off',!off)}
- else if(d.move){const [i,by]=d.move.split(',').map(Number);[S.blend[i],S.blend[i+by]]=[S.blend[i+by],S.blend[i]];drawBlend();drawPlayer()}
+ else if(d.move){const [i,by]=d.move.split(',').map(Number);[S.blend[i],S.blend[i+by]]=[S.blend[i+by],S.blend[i]];W.list=null;drawPrompt();drawPlayer()}
  else if(d.tag)location.hash='tag='+encodeURIComponent(d.tag);
  else if(d.from)playTech(techOf(current(byName.get(S.cur).tech).id),+d.from);
  else if(d.sweep)sweep(b);else if('restore' in d)restore(b);
@@ -551,7 +548,7 @@ document.addEventListener('click',e=>{
  else if('theme' in d){const t=document.documentElement.dataset.theme=='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.theme=t}catch{}}
  // in a search a section narrows the matches, and a second click shows all of them again
  else if(d.tab){if(S.screen)location.hash='';S.screen='';S.group=S.sort='';if(S.q)S.scope=S.scope==d.tab?'':d.tab;else S.tab=d.tab;refresh();$('#rows').scrollTop=0;if(innerWidth<=900)location.hash='';else if(!S.q){const x=S.rows.find(x=>x.n==S.last[d.tab])||S.rows[0];if(x)open(x.n)}}
- else if('tall' in d)document.body.classList.toggle('tall');else if('clear' in d){S.blend=[];S.hue={};blendChanged()}else if('copy' in d)copy(b);
+ else if('clear' in d){mark();S.blend=[];S.hue={};W.list=null;blendChanged()}else if('own' in d)location.hash='prompt';else if(promptClick(d,b));
  else if('wide' in d)document.body.classList.toggle('wide');
  else if('back' in d)location.hash='';
  else if('none' in d)location.hash='map';
@@ -563,30 +560,38 @@ document.addEventListener('click',e=>{
  else if('resend' in d)sendAll().then(()=>keep(drawAbout));
  else if('examples' in d)save(new Blob([JSON.stringify(given,null,1)+'\n'],{type:'application/json'}),'better-examples.json');
  else if('export' in d)save(new Blob([JSON.stringify(Object.fromEntries(Object.entries({...D.review,...kept}).filter(v=>v[1])),null,1)+'\n'],{type:'application/json'}),'review.json');
+ else if('short' in d){S.info=INFO[4];refresh()}
  else if('reset' in d){reset();refresh()}});
 document.addEventListener('input',e=>{const el=e.target;
  if(el.dataset.dial)setDial(el);else if(el.dataset.turn)slide(el);
  else if(el.id=='q'){if(S.screen)location.hash='';S.q=el.value;S.scope=S.group='';refresh();$('#rows').scrollTop=0}
+ else if(el.id=='own-text')W.text=el.value;
  else if(el.id=='lo'||el.id=='hi'){S[el.id]=+el.value||0;drawGroups();drawRows()}});
 document.addEventListener('change',e=>{const el=e.target;
  if(el.dataset.dial)setDial(el,true);else if(el.dataset.turn)slide(el,true);
  else if(el.dataset.choose)turn(el.closest('[data-fig]').dataset.fig,{[el.dataset.choose]:el.value},el.dataset.choose,true);
+ else if(el.id=='many')W.n=+el.value;
+ else if(el.id=='seed')W.seed=el.value;
+ else if(el.id=='addany'){const x=byName.get(el.value);if(x?.p&&!S.blend.includes(x.n))toggle(x.n)}
  else if('kit' in el.dataset){const id=el.dataset.kit;kits[id]=!!el.value;const now=P.tech&&P.last;if(now&&(now.base||now.id)==id)again(now.id)}
  else if(el.id=='mapfam'||el.id=='maphue'){M[el.id=='mapfam'?'family':'hue']=el.value;drawPlot()}
  else if((el.id=='find'||el.id=='addg')&&byName.get(el.value)?.full){if(el.id=='find'){location.hash='map='+encodeURIComponent(el.value);el.value=''}else if(!S.pair.includes(el.value))location.hash=compareAt([...S.pair,el.value])}
- else if(['sort','group','feel','era','land','full'].includes(el.id)){S[el.id]=el.value;drawGroups();drawRows()}
+ else if(['sort','group','feel','era','land','full','info'].includes(el.id)){S[el.id]=el.value;drawGroups();drawRows()}
  else if(el.id=='heard'){S[el.id]=el.checked;drawGroups();drawRows()}
  else if(el.dataset.pick){ // another pattern for a layer of the sketch
   const old=sketches[el.closest('.sk').dataset.sk],sk=sketches[old.id]=stack(old.of,old.bpm,old.pc,{...old.picks,[el.dataset.pick]:techs.get(el.value)});
   for(const l of Object.keys(old.layer))if(old.layer[l].every(n=>old.muted.has(n)))for(const n of sk.layer[l]||[])sk.muted.add(n);
-  sk.minor=old.minor;if(old==bench){S.picked[el.dataset.pick]=el.value;drawBlend()}else keep(drawLens);again(sk.id)}});
+  sk.minor=old.minor;if(old==bench){S.picked[el.dataset.pick]=el.value;drawPrompt()}else keep(drawLens);again(sk.id)}});
 addEventListener('keydown',e=>{
  // a field of the shelf around the page sits in a shadow root, which hides it behind its host
  if(e.composedPath()[0]!=e.target||e.target.type=='range'||e.target.closest?.('dialog'))return;
  if(e.ctrlKey||e.metaKey||e.altKey)return;
- if(e.target.matches('input,select')){if(e.key=='Escape')e.target.blur();if(e.key=='Enter'&&e.target.id=='q')($('.vs')||$('#rows .tr'))?.click();return}
+ if(e.target.matches('input,select,textarea')){if(e.key=='Escape')e.target.blur();if(e.key=='Enter'&&e.target.id=='q')($('.vs')||$('#rows .tr'))?.click();return}
  const seekable=e.target.closest?.('.seek'),by={ArrowLeft:-.05,ArrowRight:.05}[e.key];
  if(seekable&&by){e.preventDefault();return seek(seekable,+seekable.getAttribute('aria-valuenow')/100+by)}
+ const word=e.target.dataset?.word,move={ArrowLeft:-1,ArrowRight:1}[e.key];
+ if(word&&move){e.preventDefault();return shift(+word,+word+move)}
+ if(word&&(e.key=='Delete'||e.key=='Backspace'))return edit(list=>list.filter((w,i)=>i!=word));
  const row=S.rows.findIndex(x=>x.n==S.cur),step=n=>{const x=S.rows[Math.max(0,Math.min(S.rows.length-1,row+n))];if(x){e.preventDefault();open(x.n,true)}},x=byName.get(S.cur);
  if(e.key=='/'){e.preventDefault();$('#q').focus()}
  else if(S.screen){const y=S.screen=='compare'&&byName.get(S.pair[e.key-1]);if(y?.clip)playClip(y.n);else if(e.key==' '&&!e.target.matches('button,a')){e.preventDefault();$('#deck .pl').click()}}
@@ -600,7 +605,7 @@ addEventListener('hashchange',route);
 let hover=0;
 function card(b){
  const x=byName.get(b.dataset.open),box=b.getBoundingClientRect(),c=$('#card');
- if(!x?.full||!b.isConnected||b.closest('#deck,#blend'))return;
+ if(!x?.full||!b.isConnected||b.closest('#deck'))return;
  c.innerHTML=`<b>${esc(x.n)}</b> <span class="note">${esc(x.g)}</span>${vitals(x)}<p>${esc(x.full.definition[0][0])}</p>`;c.hidden=false;
  c.style.left=Math.max(8,Math.min(innerWidth-276,box.left))+'px';c.style.top=(box.bottom+c.offsetHeight+10>innerHeight?box.top-c.offsetHeight-6:box.bottom+6)+'px'}
 if(matchMedia('(hover:hover)').matches){
@@ -610,4 +615,5 @@ document.addEventListener('pointermove',e=>{
  const x=byName.get(e.target.dataset?.g),tip=$('#tip');tip.hidden=!x;if(!x)return;
  tip.innerHTML=`<b>${esc(x.n)}</b> <span>${esc(x.g)}, ${x.bpm} BPM${x.year?`, ${x.year}`:''}</span>`;tip.style.left=Math.min(innerWidth-tip.offsetWidth-8,e.clientX+12)+'px';tip.style.top=e.clientY-34+'px'});
 addEventListener('resize',()=>{if(S.screen=='map')drawPlot()});
+$('#things').innerHTML=all.filter(x=>x.p).map(x=>`<option value="${esc(x.n)}">`).join('');
 $('#names').innerHTML=genres.map(x=>`<option value="${esc(x.n)}">`).join('');

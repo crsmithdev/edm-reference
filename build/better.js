@@ -16,15 +16,16 @@ function guessOf(e,part){
 /** What the entry says now, as text for the one who replaces it. */
 const nowOf=(e,part)=>part=='prompt'?e.prompt:part=='clip'?(c=>c?`${c.title} by ${c.artist}`:'No clip')(clips.get(e.clip)):part=='form'?e.structure.map(([n,b])=>`${n} ${b}`).join(', ')
  :part=='sketch'?Object.values(sketchOf(byName.get(e.name)).picks).filter(Boolean).map(t=>t.name).join(', '):e[part].filter(unsourced).map(f=>f[0]).join(' ');
-/** Marks a part as a guess of a kind and offers to replace it. Without a kind the part comes back as it is. */
-function guess(e,part,html,kind=guessOf(e,part)){
+/** The mark of a guess, which takes a better example: a yellow sign, with the reason in its tooltip. Nothing when the part is backed. */
+function flag(e,part,why='',kind=guessOf(e,part)){
  const id=`${part}:${e.name}`,last=given.findLast(g=>g.id==id);
- if(D.examples[id])return `${html}<p><span class="tag">Your example</span></p>`;
- return kind?`<div class="guess">${html}<div class="ask"><span class="tag">Guess, ${kind}</span><button class="btn sm" data-better="${esc(id)}">Better example</button>${last?`<span class="note">${last.sent?'Sent':`Saved, not sent: ${esc(last.why||'')}`}</span>`:''}</div></div>`:html}
-/** The lines of a field: the sourced ones as they are, then the others as a guess, even beside a sourced line. */
+ if(D.examples[id])return '<span class="tag">Your example</span>';
+ const say=`Guess, ${kind}. ${why?why.replace(/\.$/,'')+'. ':''}${last?last.sent?'Your example is sent. ':'Your example is saved, not sent. ':''}Click to give a better example`;
+ return kind?`<button class="flag" data-better="${esc(id)}" aria-label="${esc(say)}" title="${esc(say)}">!</button>`:''}
+/** The lines of a field: the sourced ones, then the others with the mark of a guess at their end. */
 const guessed=(e,part,cite,more='')=>{
  const bare=e[part].filter(unsourced),backed=e[part].filter(f=>!unsourced(f));
- return facts(backed,cite)+(bare.length?guess(e,part,facts(bare,cite)+(backed.length?'':more),bare.some(f=>/^no source/i.test(f[0]))?'no source':'template'):'')};
+ return facts(backed,cite)+(bare.length?(facts(bare,cite)+(backed.length?'':more)).replace(/<\/p>$/,` ${flag(e,part,'',bare.some(f=>/^no source/i.test(f[0]))?'no source':'template')}</p>`):'')};
 
 /** Hands an example to the project, or throws. This is the one place that knows the host: the shelf that serve.ts puts around the page, which wakes the session that waits. */
 async function deliver(x){
@@ -38,7 +39,7 @@ async function sendAll(){for(const x of given.filter(x=>!x.sent)){try{await deli
 
 function askBetter(id){
  const [part,name]=split(id),box=$('#better');
- box.innerHTML=`<form method="dialog"><h3>Better ${PARTS[part].toLowerCase()} for ${esc(name)}</h3><p class="note">Now: ${esc(nowOf(byName.get(name).full,part))}</p>
+ box.innerHTML=`<form method="dialog"><h3>Better ${PARTS[part].toLowerCase()} for ${esc(name)}</h3><p class="note">${esc(nowOf(byName.get(name).full,part))}</p>
  <label>Link or file path<input name="link" autocomplete="off" placeholder="https://"></label>
  <label>Or describe it<textarea name="text" rows="4"></textarea></label>
  <label>Rights<select name="rights">${RIGHTS.map(r=>`<option>${r}</option>`).join('')}</select></label>

@@ -12,7 +12,7 @@ An electronic genre that only one source names. It still gets a full entry, with
 _Avoid_: unverified genre, thin entry
 
 **Short entry**:
-A genre with only a name, a prompt and sample songs, from a scraped list of 939. It exists to be found and blended. A
+A genre with only a name, a prompt and sample songs, from a scraped list of 939. It exists to be found and mixed; the list hides it until the user shows it. A
 name of that list that matches a full entry or its synonym gives the full entry a second prompt instead.
 _Avoid_: wheel genre, blend genre
 
@@ -76,7 +76,7 @@ The MIDI notes of a technique, playable on the page.
 The same pattern with other notes, steps, accents or lengths. It plays, exports and joins a sketch like the pattern.
 
 **Sketch**:
-One drum pattern, bassline and chord progression of a genre, or of the blend, played together in one tempo and key. It is
+One drum pattern, bassline and chord progression of a genre, or of the Prompt tab, played together in one tempo and key. It is
 a template.
 
 **Groove print**:

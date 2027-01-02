@@ -32,15 +32,19 @@ A desktop browser beside a DAW, often in a short window (about 1280 by 613 CSS p
   `bun serve.ts` serves it with the shelf around it.
 - 568 local clips, Web Audio playback of patterns and sketches, MIDI download, one search over all things, and a dark
   mode with a switch to a light one.
-- Ten sections run along the top, the items of one stand in a list by family or kind, and the chosen item fills the rest. Its parts
+- Nine sections and the Prompt tab run along the top, the items of one stand in a list by family or kind, and the chosen item fills the rest. Its parts
   flow into as many columns as the window holds, with no tabs inside (`docs/mocks/layouts/README.md`).
-- The blend rule stays: one item from each in turn, repeats skipped, only the first tempo and key kept, 1,000 characters.
+- The Prompt tab mixes genres, by hand, by fit (lineage, family, tempo, shared patterns) or at random. The rule stays: one item
+  from each in turn, repeats skipped, only the first tempo and key kept, 1,000 characters. The user can then move and remove
+  words, drop repeats, arrange them, or clean up a prompt of their own.
+- The Genres list shows the 757 full entries, and a filter adds the short ones or keeps those with 3, 4 or 5 sourced fields.
 - Two or three genres compare on one screen, and a map places the 757 full entries by year and tempo.
 - Section lengths, tempo, minor keys and loudness come from open datasets, for the styles that those cover.
 - The user can judge a clip or a prompt on the page and export the verdicts to `data/review.json`.
-- Every guess is marked: templates, silent fields, unheard clips and untested prompts. Each takes a better example, which the page
+- Every guess has a yellow sign: templates, silent fields, unheard clips and untested prompts. Each takes a better example, which the page
   sends to the session that waits on the shelf.
-- The values of a recipe move with sliders, and twelve concepts each have a figure to try.
+- The values of a recipe move with sliders, and twelve concepts each have a figure to try. 49 more hold steps to set by hand: 28 on
+  synthesis and building a sound, 21 on rhythm, harmony, mixing and sampling. Their settings are starting points, not sourced facts.
 - 577 genres have a sourced year range and 516 a place. 510 have history or production facts: 278 read from their
   own article, 232 from pages about a related genre or scene.
   22 scenes, from Kingston to Johannesburg, link the genres to places, people and labels.

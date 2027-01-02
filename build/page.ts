@@ -135,6 +135,7 @@ for (const c of concepts) {
   if (names.has(c.name)) throw new Error(`${c.id}: the name ${c.name} is taken`);
   names.add(c.name);
   for (const id of c.see) if (!byId.has(id)) throw new Error(`${c.id}: no technique ${id}`);
+  if (c.knobs?.some((k) => k.length !== 3 || !k.every(Boolean))) throw new Error(`${c.id}: a step needs a control, a setting and an effect`);
   for (const [fact, id, words] of c.facts) if (!sources[id] || !words) throw new Error(`${c.id}: no source or no words for ${fact}`);
 }
 for (const name of Object.keys(began)) if (!genre.has(name) || began[name].cite.some((id: string) => !sources[id])) throw new Error(`data/began.json: ${name}`);
@@ -174,11 +175,12 @@ const parts: Record<string, string> = {
   "/*DATA*/": JSON.stringify(data).replaceAll("</", "<\\/"),
   "/*PLAYER*/": await text("build/player.js"),
   "/*SCREENS*/": await text("build/screens.js"),
+  "/*PROMPT*/": await text("build/prompt.js"),
   "/*BETTER*/": await text("build/better.js"),
   "/*FIGURES*/": await text("build/figures.js"),
   "/*APP*/": await text("build/app.js"),
   "/*FONT*/": Buffer.from(await Bun.file("build/familjen.woff2").arrayBuffer()).toString("base64"),
 };
-const page = (await text("build/page.html")).replace(/\/\*(?:DATA|PLAYER|SCREENS|BETTER|FIGURES|APP|FONT)\*\//g, (slot) => parts[slot]);
+const page = (await text("build/page.html")).replace(/\/\*(?:DATA|PLAYER|SCREENS|PROMPT|BETTER|FIGURES|APP|FONT)\*\//g, (slot) => parts[slot]);
 await Bun.write("site/index.html", page);
 console.log(`site/index.html: ${page.length} characters`);

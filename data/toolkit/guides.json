@@ -1,0 +1,1208 @@
+{
+ "sources": {
+  "am-acid-synthmaster": ["Attack Magazine: Tearing acid techno bassline with SynthMaster2", "https://www.attackmagazine.com/technique/tutorials/tearing-acid-techno-bassline-with-synthmaster2/"],
+  "am-ambient-pad": ["Attack Magazine: The ambient pad that holds it all together", "https://www.attackmagazine.com/technique/synth-secrets/the-ambient-pad-that-holds-it-all-together/"],
+  "am-clap": ["Attack Magazine: Synthesizing a clap with white noise", "https://www.attackmagazine.com/technique/tutorials/synthesizing-a-clap-with-white-noise/"],
+  "am-kick-diva": ["Attack Magazine: How to make your own kick drums in Diva", "https://www.attackmagazine.com/technique/synth-secrets/how-to-make-your-own-kick-drums-in-diva/"],
+  "am-neuro": ["Attack Magazine: Twisted neuro bass", "https://www.attackmagazine.com/technique/synth-secrets/twisted-neuro-bass/"],
+  "am-rave-stab": ["Attack Magazine: Make rave stabs like the Landlord stab", "https://www.attackmagazine.com/technique/synth-secrets/make-rave-stabs-like-the-landlord-stab/"],
+  "am-reese": ["Attack Magazine: Reese bass redux, 2014", "https://www.attackmagazine.com/technique/tutorials/reese-bass-redux/"],
+  "am-resampled-rhodes": ["Attack Magazine: Resampled deep house Rhodes", "https://www.attackmagazine.com/technique/synth-secrets/resampled-deep-house-rhodes/"],
+  "am-sylenth-supersaw": ["Attack Magazine: Sylenth supersaw", "https://www.attackmagazine.com/technique/synth-secrets/sylenth-supersaw/"],
+  "am-techno-stab": ["Attack Magazine: Techno synth stabs", "https://www.attackmagazine.com/technique/synth-secrets/techno-synth-stabs/"],
+  "mto-smith": ["Jeremy W. Smith: Continuous processes in electronic dance music. Music Theory Online, 2021", "https://mtosmt.org/issues/mto.21.27.2/mto.21.27.2.smith.html"],
+  "plos-senn-2018": ["Senn and others: Groove in drum patterns. PLOS ONE, 2018", "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199604"],
+  "pmc-senn-2016": ["Senn and others: The effect of expert performance microtiming on listeners' experience of groove. Frontiers in Psychology, 2016", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5050221/"],
+  "sos-bells": ["Sound On Sound: Synthesizing bells (Synth Secrets)", "https://www.soundonsound.com/techniques/synthesizing-bells"],
+  "sos-bounce": ["Sound On Sound: On the bounce", "https://www.soundonsound.com/techniques/bounce"],
+  "sos-brass-minimoog": ["Sound On Sound: Brass synthesis on a Minimoog (Synth Secrets)", "https://www.soundonsound.com/techniques/brass-synthesis-minimoog"],
+  "sos-compression-easy": ["Sound On Sound: Compression made easy", "https://www.soundonsound.com/techniques/compression-made-easy"],
+  "sos-cymbal-practical": ["Sound On Sound: Practical cymbal synthesis (Synth Secrets)", "https://www.soundonsound.com/techniques/practical-cymbal-synthesis"],
+  "sos-fm-intro": ["Sound On Sound: An introduction to frequency modulation (Synth Secrets)", "https://www.soundonsound.com/techniques/introduction-frequency-modulation"],
+  "sos-fm-more": ["Sound On Sound: More on frequency modulation (Synth Secrets)", "https://www.soundonsound.com/techniques/more-frequency-modulation"],
+  "sos-further-filters": ["Sound On Sound: Further with filters (Synth Secrets)", "https://www.soundonsound.com/techniques/further-filters"],
+  "sos-gain-staging": ["Sound On Sound: Gain staging in your DAW software", "https://www.soundonsound.com/techniques/gain-staging-your-daw-software"],
+  "sos-gates": ["Sound On Sound: Envelopes, gates and triggers (Synth Secrets)", "https://www.soundonsound.com/techniques/envelopes-gates-triggers"],
+  "sos-humanise": ["Sound On Sound: Cubase: Humanise your programmed drums", "https://www.soundonsound.com/techniques/cubase-humanise-your-programmed-drums"],
+  "sos-kick": ["Sound On Sound: Synthesizing drums: the bass drum (Synth Secrets)", "https://www.soundonsound.com/techniques/synthesizing-drums-bass-drum"],
+  "sos-kick-practical": ["Sound On Sound: Practical bass drum synthesis (Synth Secrets)", "https://www.soundonsound.com/techniques/practical-bass-drum-synthesis"],
+  "sos-mixing-bass": ["Sound On Sound: Mixing bass", "https://www.soundonsound.com/techniques/mixing-bass"],
+  "sos-mono-lows": ["Sound On Sound: Q. How do you make only low frequencies mono? 2021", "https://www.soundonsound.com/sound-advice/q-how-do-you-make-only-low-frequencies-mono"],
+  "sos-phase": ["Sound On Sound: Of filters and phase relationships (Synth Secrets)", "https://www.soundonsound.com/techniques/filters-phase-relationships"],
+  "sos-pianos": ["Sound On Sound: Synthesizing pianos (Synth Secrets)", "https://www.soundonsound.com/techniques/synthesizing-pianos"],
+  "sos-plucked": ["Sound On Sound: Synthesizing plucked strings (Synth Secrets)", "https://www.soundonsound.com/techniques/synthesizing-plucked-strings"],
+  "sos-responses": ["Sound On Sound: Of responses and resonance (Synth Secrets)", "https://www.soundonsound.com/techniques/responses-resonance"],
+  "sos-reverb-knobs": ["Sound On Sound: Reverb: What do all those knobs do?", "https://www.soundonsound.com/techniques/reverb-what-do-all-those-knobs-do"],
+  "sos-sample-slicing": ["Sound On Sound: Sample slicing: Beatmaking with hardware, 2021", "https://www.soundonsound.com/techniques/sample-slicing-beatmaking-hardware"],
+  "sos-snare": ["Sound On Sound: Synthesizing drums: the snare drum (Synth Secrets)", "https://www.soundonsound.com/techniques/synthesizing-drums-snare-drum"],
+  "sos-snare-practical": ["Sound On Sound: Practical snare drum synthesis (Synth Secrets)", "https://www.soundonsound.com/techniques/practical-snare-drum-synthesis"],
+  "sos-string-machines": ["Sound On Sound: Synthesizing strings: string machines (Synth Secrets)", "https://www.soundonsound.com/techniques/synthesizing-strings-string-machines"],
+  "sos-whats-sound": ["Sound On Sound: What's in a sound? (Synth Secrets)", "https://www.soundonsound.com/techniques/whats-sound"],
+  "wiki-Audio time stretching and pitch scaling": ["Wikipedia: Audio time stretching and pitch scaling", "https://en.wikipedia.org/wiki/Audio_time_stretching_and_pitch_scaling"],
+  "wiki-Auditory masking": ["Wikipedia: Auditory masking", "https://en.wikipedia.org/wiki/Auditory_masking"],
+  "wiki-Call and response (music)": ["Wikipedia: Call and response (music)", "https://en.wikipedia.org/wiki/Call_and_response_(music)"],
+  "wiki-Circle of fifths": ["Wikipedia: Circle of fifths", "https://en.wikipedia.org/wiki/Circle_of_fifths"],
+  "wiki-Comb filter": ["Wikipedia: Comb filter", "https://en.wikipedia.org/wiki/Comb_filter"],
+  "wiki-Distortion (music)": ["Wikipedia: Distortion (music)", "https://en.wikipedia.org/wiki/Distortion_(music)"],
+  "wiki-Dynamic range compression": ["Wikipedia: Dynamic range compression", "https://en.wikipedia.org/wiki/Dynamic_range_compression"],
+  "wiki-Envelope (music)": ["Wikipedia: Envelope (music)", "https://en.wikipedia.org/wiki/Envelope_(music)"],
+  "wiki-Extended chord": ["Wikipedia: Extended chord", "https://en.wikipedia.org/wiki/Extended_chord"],
+  "wiki-Frequency modulation synthesis": ["Wikipedia: Frequency modulation synthesis", "https://en.wikipedia.org/wiki/Frequency_modulation_synthesis"],
+  "wiki-Ghost note": ["Wikipedia: Ghost note", "https://en.wikipedia.org/wiki/Ghost_note"],
+  "wiki-Half-time (music)": ["Wikipedia: Half-time (music)", "https://en.wikipedia.org/wiki/Half-time_(music)"],
+  "wiki-Harmonic mixing": ["Wikipedia: Harmonic mixing", "https://en.wikipedia.org/wiki/Harmonic_mixing"],
+  "wiki-Hoover sound": ["Wikipedia: Hoover sound", "https://en.wikipedia.org/wiki/Hoover_sound"],
+  "wiki-Inversion (music)": ["Wikipedia: Inversion (music)", "https://en.wikipedia.org/wiki/Inversion_(music)"],
+  "wiki-Metre (music)": ["Wikipedia: Metre (music)", "https://en.wikipedia.org/wiki/Metre_(music)"],
+  "wiki-Neurofunk": ["Wikipedia: Neurofunk", "https://en.wikipedia.org/wiki/Neurofunk"],
+  "wiki-Parallel compression": ["Wikipedia: Parallel compression", "https://en.wikipedia.org/wiki/Parallel_compression"],
+  "wiki-Pedal point": ["Wikipedia: Pedal point", "https://en.wikipedia.org/wiki/Pedal_point"],
+  "wiki-Phrase (music)": ["Wikipedia: Phrase (music)", "https://en.wikipedia.org/wiki/Phrase_(music)"],
+  "wiki-Pink noise": ["Wikipedia: Pink noise", "https://en.wikipedia.org/wiki/Pink_noise"],
+  "wiki-Resolution (music)": ["Wikipedia: Resolution (music)", "https://en.wikipedia.org/wiki/Resolution_(music)"],
+  "wiki-Ring modulation": ["Wikipedia: Ring modulation", "https://en.wikipedia.org/wiki/Ring_modulation"],
+  "wiki-Roland Alpha Juno": ["Wikipedia: Roland Alpha Juno", "https://en.wikipedia.org/wiki/Roland_Alpha_Juno"],
+  "wiki-Roland TB-303": ["Wikipedia: Roland TB-303", "https://en.wikipedia.org/wiki/Roland_TB-303"],
+  "wiki-Sampling (music)": ["Wikipedia: Sampling (music)", "https://en.wikipedia.org/wiki/Sampling_(music)"],
+  "wiki-Sawtooth wave": ["Wikipedia: Sawtooth wave", "https://en.wikipedia.org/wiki/Sawtooth_wave"],
+  "wiki-Seventh chord": ["Wikipedia: Seventh chord", "https://en.wikipedia.org/wiki/Seventh_chord"],
+  "wiki-Square wave (waveform)": ["Wikipedia: Square wave (waveform)", "https://en.wikipedia.org/wiki/Square_wave_(waveform)"],
+  "wiki-Sub-bass": ["Wikipedia: Sub-bass", "https://en.wikipedia.org/wiki/Sub-bass"],
+  "wiki-Supersaw": ["Wikipedia: Supersaw", "https://en.wikipedia.org/wiki/Supersaw"],
+  "wiki-Syncopation": ["Wikipedia: Syncopation", "https://en.wikipedia.org/wiki/Syncopation"],
+  "wiki-Tension (music)": ["Wikipedia: Tension (music)", "https://en.wikipedia.org/wiki/Tension_(music)"],
+  "wiki-Timbre": ["Wikipedia: Timbre", "https://en.wikipedia.org/wiki/Timbre"],
+  "wiki-Triangle wave": ["Wikipedia: Triangle wave", "https://en.wikipedia.org/wiki/Triangle_wave"],
+  "wiki-Voice leading": ["Wikipedia: Voice leading", "https://en.wikipedia.org/wiki/Voice_leading"],
+  "wiki-White noise": ["Wikipedia: White noise", "https://en.wikipedia.org/wiki/White_noise"],
+  "wiki-Yamaha DX7": ["Wikipedia: Yamaha DX7", "https://en.wikipedia.org/wiki/Yamaha_DX7"]
+ },
+ "entries": [
+  {
+   "id": "patch-order",
+   "name": "Patch building order",
+   "kind": "Synthesis",
+   "sum": "Build a patch from the source outward. Each step changes what the next one has to fix.",
+   "words": "start from an init patch, one oscillator, dry signal",
+   "listen": "After each step, play the same notes at the same loudness. Change one to three things, then listen again.",
+   "knobs": [
+    ["Initialise the patch", "effects off, one oscillator", "gives a known starting point"],
+    ["Octave and waveform", "set the real pitch first", "sets the register and raw harmonics"],
+    ["Filter cutoff, slope, key tracking", "by ear", "sets the tone across the keyboard"],
+    ["Filter envelope", "decay and amount", "makes the pluck or the sweep"],
+    ["Amp envelope", "attack, decay, sustain, release", "sets the length and punch"],
+    ["Drive", "add last, a little", "adds density and upper harmonics"],
+    ["EQ", "only for what remains", "fixes bumps and dips that stay put"],
+    ["Level-match", "match loudness before judging", "stops louder from seeming brighter"]
+   ],
+   "facts": [
+    ["Subtractive synthesis starts with a rich waveform and removes harmonics from it.", "sos-whats-sound", "attenuate or remove harmonics from harmonically rich waveforms"],
+    ["The frequency content and the envelope both shape how a tone is heard.", "wiki-Timbre", "physical characteristics that govern timbre include frequency spectrum and envelope"]
+   ],
+   "silent": "No opened source prescribes this order. It is a working habit of this reference.",
+   "see": ["acid-line", "arp-pluck", "supersaw"]
+  },
+  {
+   "id": "tone-hollow-metallic",
+   "name": "Hollow and metallic tones",
+   "kind": "Synthesis",
+   "sum": "Hollow means something is missing in the middle or every other harmonic is gone. Metallic means a sharp fixed peak or partials that do not line up.",
+   "words": "hollow square tone, woody, metallic clang, ringing resonant layer",
+   "listen": "Play low and high notes. A peak or dip that stays at one pitch is fixed. One that moves with the note comes from the oscillator or a tracked filter.",
+   "knobs": [
+    ["Waveform", "square or pulse near 50%", "hollow, because even harmonics are missing"],
+    ["EQ dip", "-4 to -8 dB, 300 to 500 Hz", "hollows a saw without changing its waveform"],
+    ["Notch filter", "key tracking off", "a dip that stays at one pitch"],
+    ["EQ peak", "+4 to +8 dB, 800 to 1200 Hz, narrow", "a metallic ring that does not move"],
+    ["Extra layer", "one octave up through a band-pass", "adds edge without more main resonance"],
+    ["Ring modulator or FM", "non-integer ratio, such as 1:1.41", "clangorous, bell-like partials"],
+    ["Main filter resonance", "keep moderate", "its peak slides with the envelope, so sounds squelchy"]
+   ],
+   "facts": [
+    ["A square wave holds only odd harmonics.", "wiki-Square wave (waveform)", "contains only components of odd-integer harmonic frequencies"],
+    ["Ring modulating two unrelated pitches gives bell-like or metallic sounds.", "wiki-Ring modulation", "often producing bell-like or otherwise metallic sounds"],
+    ["A comb filter cuts a series of evenly spaced notches into a sound.", "wiki-Comb filter", "a series of regularly spaced notches"]
+   ],
+   "silent": "No source ties these words to exact frequencies. The ranges are starting points of this reference.",
+   "see": ["cowbell-lead", "organ-bass", "fm-piano"]
+  },
+  {
+   "id": "tone-bright-thin",
+   "name": "Thin, harsh, muddy, dull, wide",
+   "kind": "Synthesis",
+   "sum": "Each complaint points to one control first. Fix the level and the octave before you touch the tone.",
+   "words": "warm not muddy, bright but smooth, full body, wide stereo",
+   "listen": "Compare at equal loudness, on the same note, at the same moment of the note.",
+   "knobs": [
+    ["Thin", "lower an octave or add a sine below", "restores body"],
+    ["Dull", "raise cutoff, then try 12 dB slope", "lets more highs through"],
+    ["Harsh", "lower cutoff or drive; cut 2 to 5 kHz", "softens the bite"],
+    ["Muddy", "high-pass non-bass parts at 100 to 200 Hz", "clears room for kick and bass"],
+    ["Muddy, one sound", "cut 200 to 400 Hz by 2 to 5 dB", "thins the low middle"],
+    ["Sub is gone", "check octave; 27 Hz is barely heard", "brings the note back into range"],
+    ["Wider", "pan two layers apart, or add chorus", "spreads the sound; keep bass centred"]
+   ],
+   "facts": [
+    ["Brightness means the amount of high-frequency content in a sound.", "wiki-Timbre", "an indication of the amount of high-frequency content in a sound"],
+    ["A sawtooth sounds harsh and clear because it has both even and odd harmonics.", "wiki-Sawtooth wave", "sound is harsh and clear and its spectrum contains both"],
+    ["In one supersaw recipe, panning two tuned layers apart adds width.", "am-sylenth-supersaw", "The panning adds width and the subtle pitch detuning adds"]
+   ],
+   "silent": "No opened source gives these frequency ranges for these words. They are starting points of this reference.",
+   "see": ["supersaw", "reese-bass", "house-piano"]
+  },
+  {
+   "id": "waveforms",
+   "name": "Waveforms and their harmonics",
+   "kind": "Synthesis",
+   "sum": "The waveform decides which harmonics exist. Filters can only remove or boost what is there.",
+   "words": "buzzy sawtooth, hollow square, soft triangle, pure sine",
+   "listen": "Hold one low note and switch waveforms. Listen for buzz (saw), hollowness (square), softness (triangle) and a plain tone (sine).",
+   "knobs": [
+    ["Sine", "fundamental only", "pure low end, almost invisible on small speakers"],
+    ["Triangle", "odd harmonics, falling fast", "soft, flute-like, a little body"],
+    ["Square", "odd harmonics", "hollow, reedy"],
+    ["Pulse width", "50% down to 10%", "thinner and more nasal as it narrows"],
+    ["Sawtooth", "every harmonic", "buzzy and full, the usual starting point"],
+    ["Filter after", "low-pass to taste", "removes the upper harmonics"]
+   ],
+   "facts": [
+    ["A sawtooth holds all the whole-number harmonics, so it suits subtractive synthesis.", "wiki-Sawtooth wave", "Because it contains all the integer harmonics"],
+    ["A triangle has only odd harmonics.", "wiki-Triangle wave", "the triangle wave contains only odd harmonics"],
+    ["Its upper harmonics fade much faster than those of a square.", "wiki-Triangle wave", "higher harmonics roll off much faster than in a square wave"]
+   ],
+   "silent": "The descriptive words are this reference's own. Wavetable positions have no standard names.",
+   "see": ["organ-bass", "supersaw", "sub-808"]
+  },
+  {
+   "id": "filter-types",
+   "name": "Filter types and slopes",
+   "kind": "Synthesis",
+   "sum": "Low-pass removes highs, high-pass removes lows, band-pass keeps a band and notch removes one. The slope says how sharply.",
+   "words": "24 dB low-pass, high-passed and thin, band-passed telephone tone, notched phasing",
+   "listen": "Sweep the cutoff with each type. A steeper slope sounds darker at the same cutoff.",
+   "knobs": [
+    ["Low-pass 12 dB", "2-pole", "open and bright; leaves some highs"],
+    ["Low-pass 24 dB", "4-pole", "darker and rounder at the same cutoff"],
+    ["High-pass", "100 to 500 Hz on leads and hats", "removes weight and rumble"],
+    ["Band-pass", "centre 500 Hz to 3 kHz", "narrow, vocal or telephone tone"],
+    ["Notch", "sweep it slowly", "hollow, phasing movement"],
+    ["Resonance", "0 to 30% clean, above 60% whistles", "peak at the cutoff"]
+   ],
+   "facts": [
+    ["12 dB per octave filters are often called 2-pole, and 24 dB ones 4-pole.", "sos-further-filters", "24dB/octave filters are called '4-pole' filters"],
+    ["A low-pass and a high-pass in series make a band-pass filter.", "sos-responses", "combine a low-pass filter and a high-pass filter"]
+   ],
+   "silent": "Filter models differ between synths, so the same number does not sound the same.",
+   "see": ["acid-line", "noise-riser", "dub-chord"]
+  },
+  {
+   "id": "key-tracking",
+   "name": "Key tracking",
+   "kind": "Synthesis",
+   "sum": "Key tracking moves the filter cutoff with the note. Without it, high notes sound duller than low ones.",
+   "words": "consistent tone across the range, brighter high notes, playable filter",
+   "listen": "Play the lowest and highest note of the part. Their brightness should match what you want.",
+   "knobs": [
+    ["Key tracking", "0%", "fixed cutoff; high notes turn dull"],
+    ["Key tracking", "30 to 60%", "high notes open a little; natural"],
+    ["Key tracking", "100%", "same harmonics pass on every note"],
+    ["Cutoff", "reset after changing tracking", "tracking pivots around one note and shifts tone"],
+    ["Check", "lowest and highest note", "confirms the setting"],
+    ["Fixed peaks", "use EQ or an untracked filter", "stay at one pitch on every note"]
+   ],
+   "facts": [
+    ["A Minimoog brass patch tracks at 100 percent, the closest of four fixed choices to the ideal.", "sos-brass-minimoog", "The closest approximation to the theoretical ideal is 100 percent"],
+    ["Piano notes are naturally brighter at high pitches than at low ones.", "sos-pianos", "piano notes are brighter at high pitches"]
+   ],
+   "silent": "The middle values are starting points of this reference. Synths label tracking in different scales.",
+   "see": ["acid-line", "arp-pluck", "house-piano"]
+  },
+  {
+   "id": "filter-envelope",
+   "name": "Filter envelope and pluck",
+   "kind": "Synthesis",
+   "sum": "An envelope that opens the filter and lets it fall makes a note pluck. To sound pluckier, shorten the decay or raise the amount, then lower the cutoff.",
+   "words": "plucky, snappy filter decay, percussive attack, squelchy stab",
+   "listen": "The highs should drop faster than the lows. If the whole note dies, you changed the amp envelope instead.",
+   "knobs": [
+    ["Cutoff", "low, 100 to 800 Hz", "sets where the note ends up"],
+    ["Envelope amount", "+2 to +5 octaves", "sets how bright the start is"],
+    ["Attack", "0 to 2 ms", "hard front edge"],
+    ["Decay", "50 to 300 ms", "shorter is pluckier"],
+    ["Sustain", "0%", "lets the filter close fully"],
+    ["Release", "close to the decay", "stops clicks and jumps"],
+    ["Velocity to amount", "20 to 50%", "harder hits sound brighter"]
+   ],
+   "facts": [
+    ["The attack time decides how percussive a sound is.", "sos-gates", "The Attack time determines how percussive a sound is"],
+    ["Listeners rely on brightness and on the speed of the attack to tell sounds apart.", "wiki-Timbre", "rise time, [15] of the attack are important factors"],
+    ["A techno stab recipe needs only a square wave and envelope modulation.", "am-techno-stab", "all you need is a square wave and some envelope modulation"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["arp-pluck", "rave-stab", "acid-line"]
+  },
+  {
+   "id": "amp-envelope",
+   "name": "Amp envelope shapes",
+   "kind": "Synthesis",
+   "sum": "The volume envelope decides if a sound is a hit, a pluck, a held note or a swell.",
+   "words": "short punchy hits, long sustained notes, slow swell, long release tail",
+   "listen": "Listen to the start and to what happens after you let go of the key.",
+   "knobs": [
+    ["Drum hit", "A 0, D 100 to 500 ms, S 0", "dies on its own"],
+    ["Pluck", "A 0, D 200 to 600 ms, S 0", "struck-string shape"],
+    ["Held bass", "A 0 to 5 ms, S 100%, R 30 ms", "tight, even note"],
+    ["Stab", "A 0, D 300 ms, S 0, R 100 ms", "short chord hit"],
+    ["Pad", "A 0.5 to 3 s, R 1 to 4 s", "swells in and hangs"],
+    ["Click at the start", "raise attack to 1 to 5 ms", "removes the click"]
+   ],
+   "facts": [
+    ["ADSR stands for attack, decay, sustain and release, the usual four stages.", "wiki-Envelope (music)", "four stages: attack, decay, sustain, and release"],
+    ["A piano sounds almost at once and then fades while the key is held.", "wiki-Envelope (music)", "near-immediate initial sound which gradually decreases in volume"],
+    ["Without its attack, a piano or trumpet is harder to identify.", "wiki-Timbre", "it becomes more difficult to identify the sound correctly"]
+   ],
+   "silent": "The times are starting points of this reference. Envelope curves differ between synths.",
+   "see": ["rave-stab", "slow-evolve", "arp-pluck"]
+  },
+  {
+   "id": "phase-retrigger",
+   "name": "Phase and retrigger",
+   "kind": "Synthesis",
+   "sum": "Where each oscillator starts its cycle changes the attack. Restart it for identical hits, or let it run free for variety.",
+   "words": "consistent punchy attack, free-running oscillators, tight low end",
+   "listen": "Play one short low note many times. Notice if each hit has the same weight.",
+   "knobs": [
+    ["Phase retrigger", "on for kick, sub, bass", "same attack every note"],
+    ["Start phase", "try 0 to 90 degrees", "changes the click at the front"],
+    ["Free running", "on for pads and supersaws", "each note slightly different"],
+    ["Two layers", "flip or shift one phase", "restores lows that cancel"],
+    ["Mono retrigger", "envelopes restart each note", "every note speaks"],
+    ["Legato", "no restart on overlaps", "smooth slides"]
+   ],
+   "facts": [
+    ["Two identical sine waves half a cycle apart cancel to silence.", "sos-phase", "if you add these waves together, they cancel each other out"],
+    ["A supersaw recipe turns retrigger off: less consistent, but bigger.", "am-sylenth-supersaw", "the sound is slightly less consistent but is also bigger"],
+    ["A neuro bass recipe restarts oscillator phases on each note for a steady tone.", "am-neuro", "ensure the oscillator phases retrigger for a consistent tone"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["sub-808", "reese-bass", "hard-kick"]
+  },
+  {
+   "id": "fm-basics",
+   "name": "FM ratio and index",
+   "kind": "Synthesis",
+   "sum": "One oscillator wobbles the pitch of another at audio speed. The ratio sets which partials appear and the index sets how many you hear.",
+   "words": "FM bell, glassy electric piano, clangorous metallic, growling FM bass",
+   "listen": "Raise the modulator level slowly. The tone goes from pure to bright. Then change the ratio and hear it turn from musical to clanging.",
+   "knobs": [
+    ["Carrier", "sine, ratio 1", "the pitch you hear"],
+    ["Ratio C:M", "1:1", "full harmonic series, bass and keys"],
+    ["Ratio C:M", "1:2", "odd harmonics, hollow"],
+    ["Ratio C:M", "non-integer, such as 1:3.5", "inharmonic, bell or metal"],
+    ["Index (modulator level)", "low", "nearly a pure sine"],
+    ["Index envelope", "decay 100 ms to 2 s", "bright start, mellow tail"],
+    ["Key scaling", "less index on high notes", "stops high notes turning harsh"]
+   ],
+   "facts": [
+    ["For a given modulator frequency, the modulation index sets the strength of each partial.", "sos-fm-intro", "Modulation Index (and, therefore, the amplitude of the Modulator)"],
+    ["A 1:1 carrier to modulator ratio gives a harmonic series.", "sos-fm-more", "upper side bands of a 1:1 C:M ratio produce a harmonic series"],
+    ["Harmonic sounds need a modulator harmonically related to the carrier.", "wiki-Frequency modulation synthesis", "the modulating signal must have a harmonic relationship"]
+   ],
+   "silent": "The index values depend on each synth's level scale. Settings here are starting points.",
+   "see": ["fm-piano", "organ-bass", "log-drum"]
+  },
+  {
+   "id": "noise-source",
+   "name": "Noise as a source",
+   "kind": "Synthesis",
+   "sum": "Noise has no pitch. Filtered and shaped, it becomes hats, snare wires, claps, breath and risers.",
+   "words": "white noise sweep, noise hat, airy breath layer",
+   "listen": "Filter the noise and notice how much of a drum is nothing but this hiss with an envelope.",
+   "knobs": [
+    ["Noise colour", "white", "bright, even hiss"],
+    ["Noise colour", "pink", "darker, softer"],
+    ["Filter", "high-pass or band-pass", "places the noise in a register"],
+    ["Amp envelope", "20 to 200 ms", "turns hiss into a hit"],
+    ["Cutoff sweep", "rising over 4 to 16 bars", "turns hiss into a riser"],
+    ["Level under a tone", "-20 to -12 dB", "adds air and grit"]
+   ],
+   "facts": [
+    ["White noise is used to make cymbals and snare drums.", "wiki-White noise", "to recreate percussive instruments such as cymbals or snare drums"],
+    ["Pink noise carries equal energy in each octave.", "wiki-Pink noise", "carries an equal amount of noise energy"],
+    ["A neuro bass recipe adds a little white noise for dirt and top end.", "am-neuro", "add a little white noise for dirt and top-end sizzle"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["noise-riser", "trap-hats", "gated-snare"]
+  },
+  {
+   "id": "drive-saturation",
+   "name": "Drive and saturation",
+   "kind": "Synthesis",
+   "sum": "Drive flattens the peaks of a wave and adds harmonics. A little thickens, a lot squashes toward a square.",
+   "words": "warm saturation, overdriven, distorted, crunchy",
+   "listen": "Match the loudness with drive on and off. Listen for new highs and less punch.",
+   "knobs": [
+    ["Drive", "0 to 6 dB", "thickens and brightens gently"],
+    ["Drive", "above 12 dB", "aggressive, flattened, less punch"],
+    ["Soft clip or tube", "first choice", "smooth, warm"],
+    ["Hard clip", "for edge", "harsh, strong upper harmonics"],
+    ["Before the filter", "filter smooths the result", "rounder grit"],
+    ["After the filter", "harmonics stay", "brighter, more obvious"],
+    ["Chords", "use less drive", "intermodulation muddies several notes"]
+   ],
+   "facts": [
+    ["Soft clipping flattens peaks gradually and adds harmonics related to the original tone.", "wiki-Distortion (music)", "gradually flattens the peaks of a signal which creates"],
+    ["Hard clipping puts more power into the higher harmonics.", "wiki-Distortion (music)", "resulting in higher power in higher harmonics"],
+    ["A power chord through distortion gets new subharmonics from intermodulation.", "wiki-Distortion (music)", "results in intermodulation that produces new subharmonics"]
+   ],
+   "silent": "The dB figures depend on how loud the input is. They are starting points.",
+   "see": ["hard-kick", "reverse-bass", "screech"]
+  },
+  {
+   "id": "layering",
+   "name": "Layering",
+   "kind": "Synthesis",
+   "sum": "Give each layer one job, such as weight, body or bite. Two layers fighting for one job only add level.",
+   "words": "layered kick, sub plus mid bass, stacked lead, body and click",
+   "listen": "Mute each layer in turn. If nothing is lost, delete it.",
+   "knobs": [
+    ["Layer 1", "sine or triangle, centre", "weight"],
+    ["Layer 2", "saw or square, high-pass 100 to 200 Hz", "character"],
+    ["Layer 3", "noise or click, very short", "attack"],
+    ["Separate envelopes", "slower attack on body, fast on bite", "soft low end that still plucks"],
+    ["Octaves", "one up for brightness, one down weight", "fills the spectrum"],
+    ["Phase", "check in mono", "finds cancelled lows"],
+    ["Level", "bring each up from silence", "stops one layer hiding another"]
+   ],
+   "facts": [
+    ["A kick recipe layers synth kicks with another kick sample for sub power.", "am-kick-diva", "by layering them with another kick sample"],
+    ["Detuned bass patches with several oscillators can cause trouble in mono.", "sos-mixing-bass", "Multi-oscillator detuned bass synth patches can cause mono compatibility problems"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["reese-bass", "supersaw", "gated-snare"]
+  },
+  {
+   "id": "build-kick",
+   "name": "Build a kick",
+   "kind": "Build a sound",
+   "sum": "A sine or triangle whose pitch drops fast, with a short click on top.",
+   "words": "punchy kick drum, fast pitch drop, deep tail, clicky attack",
+   "listen": "The drop in pitch is the thump. The tail length decides tight or booming.",
+   "knobs": [
+    ["Oscillator", "sine or triangle, phase retrigger on", "the body"],
+    ["Pitch", "40 to 60 Hz resting", "the tail note"],
+    ["Pitch envelope", "+24 to +48 semitones, decay 20 to 80 ms", "thump and punch"],
+    ["Amp envelope", "A 0, D 200 to 600 ms, S 0", "length"],
+    ["Click", "noise or saw, under 10 ms", "cuts through on small speakers"],
+    ["Drive", "2 to 6 dB", "denser, louder body"],
+    ["Tune", "to the key, by ear", "avoids clashing with the bass"]
+   ],
+   "facts": [
+    ["The base of most electronic kicks is a pitch envelope on a triangle or sine.", "am-kick-diva", "applying a pitch envelope to a simple oscillator like a triangle"],
+    ["A drum head sounds higher at the start, and the pitch drops as it decays.", "sos-kick", "will drop as the amplitude of the vibration decays"],
+    ["A recipe for the ARP Axxe sweeps a self-oscillating filter downward to make the tone.", "sos-kick-practical", "it is this that will sweep down in pitch"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["four-on-floor", "hard-kick", "broken-kick"]
+  },
+  {
+   "id": "build-snare",
+   "name": "Build a snare",
+   "kind": "Build a sound",
+   "sum": "Two short pitched tones for the drum head and filtered noise for the wires.",
+   "words": "snappy snare, noise tail, tuned body, crisp backbeat",
+   "listen": "Balance the tone against the noise. More tone sounds like a tom, more noise like a clap.",
+   "knobs": [
+    ["Osc 1 and 2", "sine or triangle, about 180 and 330 Hz", "drum head"],
+    ["Tone amp envelope", "D 50 to 150 ms, S 0", "short body"],
+    ["Noise", "white, separate envelope", "snare wires"],
+    ["Noise filter", "high-pass 1 to 2 kHz", "keeps noise off the body"],
+    ["Noise envelope", "D 100 to 300 ms", "length of the sizzle"],
+    ["Pitch envelope", "small, under 20 ms, optional", "extra snap"],
+    ["Drive", "light", "glues tone and noise"]
+   ],
+   "facts": [
+    ["A snare patch uses two decaying oscillators for the main modes plus shaped noise.", "sos-snare-practical", "two decaying oscillators for the important 0,1 modes"],
+    ["Those two main modes sit near 180 Hz and 330 Hz.", "sos-snare", "approximately 180Hz and 330Hz produced by the 0,1 mode"],
+    ["The noise of a real snare is rich in mids and highs, so keep the low-pass open.", "sos-snare-practical", "rich in mid and high frequencies"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["gated-snare", "snare-roll", "dnb-two-step"]
+  },
+  {
+   "id": "build-clap",
+   "name": "Build a clap",
+   "kind": "Build a sound",
+   "sum": "Filtered noise with a few very fast repeats, then a short tail.",
+   "words": "crisp hand clap, noise burst clap, wide room clap",
+   "listen": "The flutter at the front is what separates a clap from a snare.",
+   "knobs": [
+    ["Source", "white noise only", "no pitch"],
+    ["Filter", "high-pass or band-pass, 800 Hz to 2 kHz", "places the clap"],
+    ["Resonance", "moderate", "bite"],
+    ["Amp envelope", "3 or 4 bursts, 8 to 15 ms apart", "many hands"],
+    ["Tail", "D 100 to 300 ms", "room"],
+    ["Delay instead of bursts", "1/16 or shorter, low feedback", "doubled hit"],
+    ["Reverb", "short, subtle", "depth"]
+   ],
+   "facts": [
+    ["A clap has no pitched content, so noise and a filter do most of the work.", "am-clap", "most of the heavy lifting with white noise and a filter"],
+    ["The envelope is what makes a clap convincing.", "am-clap", "key to a convincing sound, however, lies in the envelope"],
+    ["Old drum machines doubled the clap to sound like several people.", "am-clap", "double up the clap signal to make it seem like a group"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["four-on-floor", "gated-snare", "electro-808"]
+  },
+  {
+   "id": "build-hats",
+   "name": "Build closed and open hats",
+   "kind": "Build a sound",
+   "sum": "Noise or a cluster of clashing square waves, high-passed, with a short envelope for closed and a longer one for open.",
+   "words": "tight closed hi-hat, sizzling open hat, metallic 808 hats",
+   "listen": "Only the length separates closed from open. The closed hat should cut the open one off.",
+   "knobs": [
+    ["Source", "white noise, or 6 detuned squares", "hiss or metal"],
+    ["Square pitches", "unrelated, about 200 to 800 Hz", "clangorous cluster"],
+    ["Band-pass", "around 8 to 10 kHz", "thin metallic band"],
+    ["High-pass", "6 to 8 kHz", "removes body"],
+    ["Closed envelope", "D 30 to 80 ms, S 0", "tick"],
+    ["Open envelope", "D 200 to 600 ms, S 0", "splash"],
+    ["Choke", "closed and open in one group", "closed hat stops the open one"]
+   ],
+   "facts": [
+    ["The TR-808 cymbal circuit starts from six square waves tuned so they do not line up.", "sos-cymbal-practical", "six square-wave oscillators tuned enharmonically"],
+    ["In the TR-808, a closed hat cuts short the decay of the open hat.", "sos-bells", "curtails the decay of the Open Hi-Hat contour generator"],
+    ["White noise is a usual source for cymbal sounds.", "wiki-White noise", "to recreate percussive instruments such as cymbals or snare drums"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["trap-hats", "four-on-floor", "shaker-groove"]
+  },
+  {
+   "id": "build-sub",
+   "name": "Build a sub bass",
+   "kind": "Build a sound",
+   "sum": "One clean low sine, mono, with no stereo effects.",
+   "words": "deep pure sub bass, sine sub, mono low end",
+   "listen": "You may feel it more than hear it. Check on headphones and watch the level meter.",
+   "knobs": [
+    ["Oscillator", "sine, one voice", "pure weight"],
+    ["Octave", "notes between 35 and 70 Hz", "sub range"],
+    ["Phase retrigger", "on", "even attacks"],
+    ["Amp envelope", "A 3 to 10 ms, S 100%, R 50 ms", "no clicks"],
+    ["Glide", "0 ms, or 50 to 150 ms", "slides between notes"],
+    ["Saturation", "very light", "audible on small speakers"],
+    ["Unison and chorus", "off", "keeps it solid in mono"]
+   ],
+   "facts": [
+    ["Sub-bass means pitches below about 70 Hz.", "wiki-Sub-bass", "deep, low-register pitches below approximately 70 Hz"],
+    ["In that range the notes tend to be felt more than heard.", "wiki-Sub-bass", "these notes tend to be felt more than heard"],
+    ["Many large sound systems add the low frequencies of both channels together.", "sos-mixing-bass", "many PAs sum low frequencies to mono"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["sub-808", "jungle-sub", "two-step-sub"]
+  },
+  {
+   "id": "build-reese",
+   "name": "Build a reese",
+   "kind": "Build a sound",
+   "sum": "Two detuned oscillators that beat against each other, low and mono, often filtered and driven.",
+   "words": "dark detuned reese bass, slow phasing, growling low saws",
+   "listen": "Hold a long note and hear the slow throb. More detune makes it faster.",
+   "knobs": [
+    ["Osc 1 and 2", "saws, or sines for softer", "raw material"],
+    ["Detune", "±10 to ±30 cents", "sets the speed of the beating"],
+    ["Voice mode", "mono, legato", "one bass note at a time"],
+    ["Amp envelope", "S 100%, R 20 to 50 ms", "solid held tone"],
+    ["Low-pass", "300 Hz to 2 kHz, 24 dB", "dark to snarling"],
+    ["Drive or distortion", "to taste", "mid-heavy drum and bass tone"],
+    ["Sub layer", "sine, unison off", "steady low end under the beating"]
+   ],
+   "facts": [
+    ["Kevin Saunderson made the original bassline on a Casio CZ synth.", "am-reese", "was created using a Casio CZ phase distortion synth"],
+    ["A simple version tunes two sines 0.27 semitones up and down.", "am-reese", "fine tune oscillator 1 up 0.27 semitones"],
+    ["Drum and bass producers distorted it into mid-heavy basses.", "am-reese", "producers began distorting it"]
+   ],
+   "silent": "The cutoff and drive values are starting points of this reference.",
+   "see": ["reese-bass", "reese-roller", "warped-bass"]
+  },
+  {
+   "id": "build-acid",
+   "name": "Build an acid bass",
+   "kind": "Build a sound",
+   "sum": "One saw or square through a resonant low-pass with a short filter envelope, played as a line with slides and accents.",
+   "words": "squelchy 303 acid bassline, resonant, sliding notes, accented steps",
+   "listen": "The squelch comes on the accents. Turn the cutoff slowly while the line plays.",
+   "knobs": [
+    ["Oscillator", "one saw or square", "raw buzz"],
+    ["Voice mode", "mono, legato glide 60 ms", "slides on overlapped notes"],
+    ["Low-pass", "18 or 24 dB, 200 Hz to 1 kHz", "body of the tone"],
+    ["Resonance", "60 to 85%", "squelch"],
+    ["Filter envelope", "D 100 to 400 ms, S 0", "each note quacks"],
+    ["Accent via velocity", "more level and envelope amount", "stressed steps bite"],
+    ["Distortion", "after the filter, to taste", "harsher, later acid style"]
+   ],
+   "facts": [
+    ["The TB-303 offers a sawtooth or a square wave.", "wiki-Roland TB-303", "can produce a sawtooth wave or a square wave"],
+    ["The diode ladder filter is the source of the 303 squelch.", "am-acid-synthmaster", "source of the TB-303's distinctive squelch"],
+    ["From the late 1980s the 303 was often overdriven for a harsher sound.", "wiki-Roland TB-303", "the 303 was often overdriven, producing a harsher sound"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["acid-line", "tb-303", "psy-triplet"]
+  },
+  {
+   "id": "build-pluck",
+   "name": "Build a pluck",
+   "kind": "Build a sound",
+   "sum": "A bright wave through a low-pass that snaps shut, with no sustain.",
+   "words": "bright synth pluck, short decay, echoing arpeggio",
+   "listen": "Each note should start bright and turn dull within a fraction of a second.",
+   "knobs": [
+    ["Oscillator", "saw, or saw plus square", "harmonics to remove"],
+    ["Low-pass", "200 to 600 Hz, 12 or 24 dB", "resting tone"],
+    ["Filter envelope", "+3 to +4 octaves, D 100 to 200 ms", "the pluck"],
+    ["Filter sustain", "0%", "closes fully"],
+    ["Amp envelope", "A 0, D 300 to 500 ms, S 0", "short note"],
+    ["Key tracking", "30 to 60%", "even tone up the keyboard"],
+    ["Delay", "dotted eighth, low mix", "fills the gaps"]
+   ],
+   "facts": [
+    ["Losing high harmonics fastest is how piano tails behave: the fundamental remains.", "sos-pianos", "dominated by the fundamental, and whose higher harmonics decay"],
+    ["A string plucked at its centre starts as a triangle wave, with only odd harmonics.", "sos-plucked", "When plucked at its centre, the string initially produces a triangle"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["arp-pluck", "chip-arp", "trance-gate"]
+  },
+  {
+   "id": "build-supersaw",
+   "name": "Build a supersaw stack",
+   "kind": "Build a sound",
+   "sum": "Many detuned saws in two or three octaves, spread in stereo, playing chords.",
+   "words": "huge wide supersaw chords, uplifting trance lead, detuned stack",
+   "listen": "It should sound like a choir of saws, with the chord notes still clear.",
+   "knobs": [
+    ["Osc 1", "saw, 7 voices", "the core stack"],
+    ["Detune", "10 to 30 cents", "shimmer and width"],
+    ["Osc 2", "saw, +1 octave, 7 voices", "brightness"],
+    ["Stereo spread", "60 to 100%", "width"],
+    ["Phase retrigger", "off", "bigger, less identical notes"],
+    ["High-pass", "150 to 300 Hz", "leaves room for bass"],
+    ["Amp envelope", "A 5 to 20 ms, R 200 to 500 ms", "smooth chords"],
+    ["Reverb and delay", "moderate", "trance space"]
+   ],
+   "facts": [
+    ["The Roland supersaw is a free-running oscillator.", "wiki-Supersaw", "described as a free-run oscillator"],
+    ["One recipe adds a second saw an octave up to make it sharper and brighter.", "am-sylenth-supersaw", "This makes the sound a bit sharper and brighter"],
+    ["The same recipe says to play it with chords.", "am-sylenth-supersaw", "important you play chords with this type of sound"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["supersaw", "trance-gate", "jp-8000"]
+  },
+  {
+   "id": "build-pad",
+   "name": "Build a warm pad",
+   "kind": "Build a sound",
+   "sum": "Detuned saws or pulses, a gentle low-pass, slow attack and long release.",
+   "words": "warm analog pad, slow attack, lush, soft evolving chords",
+   "listen": "It should fade in without a click and overlap into the next chord.",
+   "knobs": [
+    ["Osc 1 and 2", "saw and pulse, ±5 to ±12 cents", "soft movement"],
+    ["Pulse width LFO", "0.2 to 1 Hz", "chorus-like drift"],
+    ["Low-pass", "800 Hz to 3 kHz, 12 dB", "warmth"],
+    ["Amp envelope", "A 0.5 to 2 s, R 1.5 to 4 s", "swell and tail"],
+    ["Filter envelope", "small, slow attack", "opens gently"],
+    ["High-pass", "100 to 200 Hz", "keeps it out of the bass"],
+    ["Chorus and reverb", "generous", "width and space"]
+   ],
+   "facts": [
+    ["Electronic string ensembles always used a sawtooth or a similarly spiky wave.", "sos-string-machines", "was always a sawtooth or a similarly spiky waveform"],
+    ["A very high attack setting gives a layer a long fade in.", "am-ambient-pad", "has a long and dramatic fade in"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["slow-evolve", "string-machine", "wobble-chords"]
+  },
+  {
+   "id": "build-stab",
+   "name": "Build a stab",
+   "kind": "Build a sound",
+   "sum": "A short, bright chord hit, often sampled and replayed at other pitches.",
+   "words": "short rave chord stab, plucky minor chord hit, echoed techno stab",
+   "listen": "It should stop before the next hit. Delay or reverb carries the space.",
+   "knobs": [
+    ["Oscillator", "saw or square, or FM", "bright core"],
+    ["Chord", "minor triad, played or tuned in", "the hit"],
+    ["Low-pass", "300 Hz to 1 kHz", "resting tone"],
+    ["Filter envelope", "D 150 to 300 ms", "bite at the front"],
+    ["Amp envelope", "A 0, D 200 to 400 ms, S 0", "short hit"],
+    ["Drive", "light soft clip", "density"],
+    ["Delay or reverb", "echo in time", "space between hits"]
+   ],
+   "facts": [
+    ["A stab must have short notes.", "am-rave-stab", "It's a stab, so the notes must be short"],
+    ["A sampled stab played lower plays slower and lasts longer.", "am-rave-stab", "played slower and will last longer"],
+    ["One techno stab uses a square wave with the cutoff brought right down.", "am-techno-stab", "we bring the Cutoff right down"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["rave-stab", "dub-chord", "house-piano"]
+  },
+  {
+   "id": "build-fm-keys",
+   "name": "Build FM keys or a bell",
+   "kind": "Build a sound",
+   "sum": "Sine oscillators modulating each other. A whole-number ratio gives electric piano, an odd one gives a bell.",
+   "words": "glassy FM electric piano, tine attack, shimmering FM bell",
+   "listen": "The start should be bright and the tail nearly pure.",
+   "knobs": [
+    ["Carrier", "sine", "pitch"],
+    ["Modulator ratio, keys", "1:1, plus a quiet 1:14 tine", "round tone with a ping"],
+    ["Modulator ratio, bell", "1:3.5 or 1:1.41", "inharmonic ring"],
+    ["Index envelope", "D 0.3 to 1.5 s", "bright start, mellow tail"],
+    ["Amp envelope", "A 0, D 2 to 5 s, S 0", "struck note"],
+    ["Velocity to index", "high", "harder hits are brighter"],
+    ["Chorus or slight detune", "gentle", "shimmer and beating"]
+   ],
+   "facts": [
+    ["Inharmonic FM settings make bell-like and percussive spectra.", "wiki-Frequency modulation synthesis", "bell-like and percussive spectra can be created"],
+    ["The DX7 electric piano sound was used very widely.", "wiki-Yamaha DX7", "electric piano sound was particularly widely used"],
+    ["A bell can be shaped with a fast first peak and a slower second decay.", "sos-bells", "a rapid initial peak followed by a slower decay"]
+   ],
+   "silent": "The ratios and times are starting points of this reference.",
+   "see": ["fm-piano", "dx7"]
+  },
+  {
+   "id": "build-hoover",
+   "name": "Build a hoover",
+   "kind": "Build a sound",
+   "sum": "Octave-spaced pulse-width-modulated waves with heavy chorus and a pitch bend into each note.",
+   "words": "90s rave hoover, swirling pulse width, thick chorus, pitch swoop",
+   "listen": "Listen for the swirl and the slide up into the note.",
+   "knobs": [
+    ["Oscillators", "saw and pulse, octaves apart", "thick core"],
+    ["Sub", "one or two octaves down", "weight"],
+    ["Pulse width LFO", "2 to 8 Hz, deep", "swirl"],
+    ["Pitch envelope", "start ±7 to ±12 semitones, 100 to 400 ms", "swoop"],
+    ["Glide", "50 to 150 ms", "slurred notes"],
+    ["Low-pass", "mostly open, lower for bass", "tone"],
+    ["Chorus", "heavy", "the hoover thickness"]
+   ],
+   "facts": [
+    ["The hoover can be built from three oscillators an octave apart with PWM and chorus.", "wiki-Hoover sound", "three oscillators, each spaced an octave apart"],
+    ["A fast LFO on pulse width and chorus gives the swirl.", "wiki-Hoover sound", "fast LFO controlling the PWM and the chorus"],
+    ["It began as a factory preset on the Roland Alpha Juno.", "wiki-Roland Alpha Juno", "One of the factory presets, nicknamed a 'hoover sound'"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["hoover", "alpha-juno", "hoover-inst"]
+  },
+  {
+   "id": "build-growl",
+   "name": "Build a growl bass",
+   "kind": "Build a sound",
+   "sum": "A harmonically rich or FM source whose tone is moved in the middle range, over a steady sub.",
+   "words": "talking neuro bass, growling FM bass, moving notch, gritty midrange",
+   "listen": "The mids should change shape like vowels while the sub stays still.",
+   "knobs": [
+    ["Source", "wavetable or FM, ratio 1:1", "rich harmonics"],
+    ["Movement", "LFO to position or index, 1/8 to 1 bar", "the growl"],
+    ["Notch or formant filter", "slow sweep", "vowel-like change"],
+    ["Noise", "low level", "grit and sizzle"],
+    ["Distortion", "heavy, then filter again", "aggression"],
+    ["High-pass", "100 to 150 Hz on this layer", "makes room for the sub"],
+    ["Sub", "clean sine, mono", "steady weight"],
+    ["Resample", "render and process again", "more complex tone"]
+   ],
+   "facts": [
+    ["Neurofunk bass moves the midrange while a steady low part gives the weight.", "wiki-Neurofunk", "a consistent low-frequency component provides its underlying weight"],
+    ["A neuro bass recipe relies on a band reject filter.", "am-neuro", "neuro sound comes from the use of a band reject filter"],
+    ["Listed neuro techniques include FM, filtering, distortion and resampling.", "wiki-Neurofunk", "filtering, distortion, and resampling"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["neuro-bass", "forest-growl", "warped-bass"]
+  },
+  {
+   "id": "build-riser",
+   "name": "Build a riser",
+   "kind": "Build a sound",
+   "sum": "Noise or a tone that climbs in pitch, brightness and level, then stops at the drop.",
+   "words": "white noise riser, rising synth sweep, tension build",
+   "listen": "The climb should keep growing to the last beat, then cut.",
+   "knobs": [
+    ["Source", "white noise, or detuned saws", "raw material"],
+    ["Filter", "high-pass or band-pass", "thins as it climbs"],
+    ["Cutoff automation", "200 Hz to 10 kHz over 4 to 16 bars", "rising brightness"],
+    ["Pitch automation", "up 12 to 24 semitones", "rising tension"],
+    ["Level", "up 6 to 12 dB", "crescendo"],
+    ["Resonance", "20 to 50%", "audible sweep"],
+    ["Reverb", "mix rising", "wash before the drop"],
+    ["End", "hard cut on the downbeat", "makes the drop hit"]
+   ],
+   "facts": [
+    ["Builds mostly use rising slides or noise sweeps and crescendos.", "mto-smith", "ascending pitch slides or noise sweeps, and crescendos"],
+    ["Together these are often called a riser.", "mto-smith", "often referred to collectively as a \"riser\""],
+    ["A riser makes dancers expect a loud drop, which can be used to mislead them.", "mto-smith", "dancers will immediately expect a climactic drop"]
+   ],
+   "silent": "The knob order and values are starting points of this reference, not from a source.",
+   "see": ["noise-riser", "build-and-drop", "snare-roll"]
+  },
+  {
+   "id": "syncopation",
+   "name": "Syncopation and the offbeat",
+   "kind": "Rhythm",
+   "sum": "Syncopation puts stress where the beat does not lead you to expect it. The offbeat, halfway between two kicks, is the plainest case.",
+   "words": "syncopated groove, offbeat stabs, accents between the beats",
+   "listen": "Tap your foot to the kick. Notice which sounds land while your foot is up.",
+   "knobs": [
+    ["Kick", "Place it on steps 1, 5, 9 and 13", "Gives the ear a steady beat to push against"],
+    ["Open hat", "Add steps 3, 7, 11 and 15", "Marks the offbeat and lifts the groove"],
+    ["Stab", "Try steps 4, 7 and 12", "Accents pull ahead of or behind the beat"],
+    ["Rest", "Remove a hit that falls on a beat", "The gap makes the late or early hit stronger"],
+    ["Check", "Mute the kick for one bar", "Without the beat the accents sound less displaced"]
+   ],
+   "facts": [
+    ["Syncopation puts stress or accents where they would not normally fall.", "wiki-Syncopation", "placement of rhythmic stresses or accents where they wouldn't normally occur"],
+    ["The music producer Rick Snoman holds that all dance music uses syncopation.", "wiki-Syncopation", "All dance music makes use of syncopation"],
+    ["A common form stresses an offbeat, a note that is not on the beat.", "wiki-Syncopation", "most often by stressing an off-beat, or a note"]
+   ],
+   "silent": "The step numbers are starting points of this reference and come from no source.",
+   "see": ["offbeat-bass", "dembow", "broken-kick", "two-step"]
+  },
+  {
+   "id": "ghost-notes",
+   "name": "Ghost notes and velocity",
+   "kind": "Rhythm",
+   "sum": "Ghost notes are very quiet hits between the main ones. Velocity, how hard each note plays, separates them from the accents.",
+   "words": "soft ghost snares, dynamic drum programming, human touch",
+   "listen": "The quiet snare taps between the backbeats. Mute them and the loop feels stiffer.",
+   "knobs": [
+    ["Backbeat", "Snare on steps 5 and 13, velocity 100 to 120", "Sets the loud reference"],
+    ["Ghosts", "Add one or two taps, such as steps 8 and 10", "Fills the space between the accents"],
+    ["Velocity", "Set ghosts to about 30 to 50", "They are felt more than heard"],
+    ["Hats", "Alternate strong and weak sixteenths", "The hat line moves instead of ticking"],
+    ["Sample", "Use a softer snare sample if quiet still sounds sharp", "Softer tone, not only lower level"]
+   ],
+   "facts": [
+    ["In drumming, ghost notes are played very softly between the main notes, most often on the snare.", "wiki-Ghost note", "between the 'main' notes"],
+    ["A ghost note is not the same thing as any unaccented note.", "wiki-Ghost note", "Ghost notes are not simply the unaccented notes"],
+    ["Editing velocity by hand lets you accent chosen beats and change the feel.", "sos-humanise", "allows you to accent specific beats to change the rhythmic feel"]
+   ],
+   "silent": "The sources opened give no velocity values. The numbers here are starting points of this reference.",
+   "see": ["drumfunk-ghosts", "funky-drummer", "break-chop-fill"]
+  },
+  {
+   "id": "half-double-time",
+   "name": "Half-time and double-time",
+   "kind": "Rhythm",
+   "sum": "Keep the tempo and move the snare. Half-time makes a track feel half as fast, and double-time makes it feel twice as fast.",
+   "words": "half-time drums, heavy slow backbeat, double-time hats",
+   "listen": "Count along with the snare. The tempo reading stays the same while your head nods slower or faster.",
+   "knobs": [
+    ["Tempo", "Pick one and leave it, for example 140 BPM", "Any change you hear is feel, not speed"],
+    ["Normal", "Snare on beats 2 and 4", "The reference feel"],
+    ["Half-time", "One snare, on beat 3 of each bar", "Sounds slower and heavier"],
+    ["Double-time", "Snare on every offbeat eighth", "Sounds twice as busy and urgent"],
+    ["Switch", "Change feel at a 16-bar boundary", "A new section without a new tempo"]
+   ],
+   "facts": [
+    ["Half-time doubles the space between backbeats, so the snare lands on the third beat of the bar.", "wiki-Half-time (music)", "half time would increase the interval between backbeats"],
+    ["Double-time changes the feel by halving the metric level.", "wiki-Half-time (music)", "essentially halving the tempo resolution or metric division/level"]
+   ],
+   "silent": "The sources describe the meter, not which genres switch or when.",
+   "see": ["half-time", "halftime-170", "grime-beat", "trap-hats"]
+  },
+  {
+   "id": "polyrhythm",
+   "name": "Polyrhythm and polymeter",
+   "kind": "Rhythm",
+   "sum": "Polyrhythm fits two different beat counts into the same bar. Polymeter keeps one pulse and loops two different lengths that drift and meet again.",
+   "words": "polyrhythmic percussion, three against four, shifting loop lengths",
+   "listen": "Follow one layer against the kick. Count how many bars pass before both start together again.",
+   "knobs": [
+    ["Base", "Four kicks per bar in 16 steps", "The grid you measure against"],
+    ["Polymeter", "Loop a 3-step percussion figure over the 16", "Its accent moves every time round"],
+    ["Longer loop", "Try a 5-step or 7-step synth line", "Slower drift and a longer cycle"],
+    ["Polyrhythm", "Place 3 evenly spaced notes across one bar", "A triplet pull against the four kicks"],
+    ["Reset", "Restart the short loop every 8 bars", "Keeps the section clear for the listener and DJ"]
+   ],
+   "facts": [
+    ["Polymeter is the simultaneous use of two or more meters that the ear can tell apart.", "wiki-Metre (music)", "simultaneous use of two or more aurally distinguishable meters"],
+    ["With one shared beat, the meters agree again later: four bars of 7/4 equal seven bars of 4/4.", "wiki-Metre (music)", "the various metres eventually agree"],
+    ["In a polyrhythm the number of beats varies within a fixed bar length.", "wiki-Metre (music)", "the number of beats varies within a fixed bar length"]
+   ],
+   "silent": "The sources use concert and rock examples. The loop lengths here are suggestions of this reference.",
+   "see": ["idm-beat", "hypnotic-techno", "goa-beat", "singeli-beat"]
+  },
+  {
+   "id": "call-and-response",
+   "name": "Call and response",
+   "kind": "Rhythm",
+   "sum": "One phrase asks and a second one answers. It gives a loop a sense of conversation without new sections.",
+   "words": "call and response hook, answering synth, vocal and bass trading phrases",
+   "listen": "Where the first sound stops, something different replies.",
+   "knobs": [
+    ["Call", "Write a short motif in bar 1 and leave space", "Poses the phrase"],
+    ["Response", "Answer in bar 2 with another sound or register", "The ear hears two voices"],
+    ["Ending", "Finish the call up or open, the answer on the root", "Sounds like question and reply"],
+    ["Space", "Keep the two from overlapping much", "Each part stays readable"],
+    ["Vary", "Change only the answer every 4 bars", "Repeats stay fresh"]
+   ],
+   "facts": [
+    ["Call and response is often two distinct phrases that work like a conversation.", "wiki-Call and response (music)", "two distinct phrases that works like a conversation in music"],
+    ["A second player answers the first with a direct comment or reply.", "wiki-Call and response (music)", "a second player answers with a direct commentary or response"]
+   ],
+   "silent": "The source does not cover electronic production. The bar plan is a starting point of this reference.",
+   "see": ["bass-house-answer", "dubstep-answer"]
+  },
+  {
+   "id": "microtiming",
+   "name": "Microtiming and humanising",
+   "kind": "Rhythm",
+   "sum": "Small shifts off the grid, a few milliseconds early or late, are meant to sound human. Research does not show that they make a groove better.",
+   "words": "loose human timing, laid-back snare, slightly pushed hats",
+   "listen": "Compare a fully quantised loop with a shifted one at equal level. Check which you actually move to.",
+   "knobs": [
+    ["Reference", "Keep a fully quantised copy", "Something honest to compare with"],
+    ["Anchor", "Leave the kick on the grid", "The pulse stays firm"],
+    ["One voice", "Nudge the snare 5 to 15 ms late", "A laid-back feel"],
+    ["Hats", "Add random offsets of a few milliseconds", "Less machine-like repetition"],
+    ["Limit", "Undo any shift you hear as a mistake", "Large shifts read as sloppy"]
+   ],
+   "facts": [
+    ["In a study of swing and funk, fully quantised playing and the original human timing rated equally high for groove.", "pmc-senn-2016", "with the originally performed microtiming pattern were rated equally high"],
+    ["Ratings fell when the timing deviations were exaggerated.", "pmc-senn-2016", "decreased for exaggerated microtiming magnitudes"],
+    ["In a test of 248 drum patterns, leftover microtiming showed no effect on groove ratings.", "plos-senn-2018", "residual microtiming and rhythmic variability showed no effect"]
+   ],
+   "silent": "The studies tested swing, funk and popular drum patterns, not electronic tracks. The millisecond values are this reference's own.",
+   "see": ["boom-bap", "deep-house-beat", "impeach-break"]
+  },
+  {
+   "id": "extended-chords",
+   "name": "Seventh and extended chords",
+   "kind": "Harmony and form",
+   "sum": "Stack one more third on a triad for a seventh chord. Keep stacking for ninths, elevenths and thirteenths, which sound richer and softer-edged.",
+   "words": "lush minor ninth chords, jazzy seventh stabs, deep warm harmony",
+   "listen": "Play the plain triad, then add the seventh and then the ninth. Each one blurs the mood a little more.",
+   "knobs": [
+    ["Triad", "Start with A, C, E", "Plain minor colour"],
+    ["Seventh", "Add G for A minor seven", "Warmer and less final"],
+    ["Ninth", "Add B above", "Airy, common in deep house"],
+    ["Thin", "Drop the fifth", "Clearer voicing with fewer notes"],
+    ["Bass", "Let the bass play the root alone", "The chord can leave the root out"]
+   ],
+   "facts": [
+    ["A seventh chord is a triad plus a note a seventh above the root.", "wiki-Seventh chord", "a triad plus a note forming an interval of a seventh"],
+    ["Extended chords are chords built in thirds with notes beyond the seventh.", "wiki-Extended chord", "tertian chords with notes beyond the seventh"],
+    ["In practice players leave some notes out, often the fifth.", "wiki-Extended chord", "the fifth is often omitted"]
+   ],
+   "silent": "The sources do not say which chords a dance genre prefers.",
+   "see": ["dub-chord", "house-piano", "deep-house-bass"]
+  },
+  {
+   "id": "pedal-drone",
+   "name": "Pedal notes and drones",
+   "kind": "Harmony and form",
+   "sum": "A held or repeated note stays put while the harmony above it moves. A very long one is called a drone.",
+   "words": "droning bass note, pedal point, hypnotic static root",
+   "listen": "The low note does not move. Chords above it turn tense and then settle again.",
+   "knobs": [
+    ["Root", "Hold the key note in the bass", "Fixes the home pitch"],
+    ["Move", "Change chords above it every 2 bars", "Motion without losing the centre"],
+    ["Clash", "Include one chord that does not contain the root", "Tension builds over the held note"],
+    ["Return", "Come back to the home chord", "The clash resolves"],
+    ["Motion", "Open a filter slowly on the drone", "Keeps a long note alive"]
+   ],
+   "facts": [
+    ["A pedal point is a sustained tone, typically in the bass, held while other harmony sounds.", "wiki-Pedal point", "is a sustained tone, typically in the bass"],
+    ["Pedal points pull the harmony back toward their root.", "wiki-Pedal point", "'pulling' the harmony back to its root"],
+    ["A drone can be seen as a longer pedal point.", "wiki-Pedal point", "a drone being a longer pedal point"]
+   ],
+   "silent": "The source draws its examples from classical and rock music.",
+   "see": ["slow-evolve", "industrial-drone", "rumble"]
+  },
+  {
+   "id": "inversions-voice-leading",
+   "name": "Inversions and voice leading",
+   "kind": "Harmony and form",
+   "sum": "An inversion puts a chord note other than the root at the bottom. Choosing inversions lets each voice move a short way to the next chord.",
+   "words": "smooth chord changes, close voicings, gliding pads",
+   "listen": "Compare jumping root-position chords with close ones. The close version sounds like one instrument moving.",
+   "knobs": [
+    ["Write", "Enter the progression in root position", "Every chord jumps as a block"],
+    ["Common tone", "Keep shared notes where they are", "Glue between chords"],
+    ["Nearest", "Move other notes by the smallest step", "Smoother lines"],
+    ["Bass", "Give the root to the bass part", "Harmony stays clear under inverted chords"],
+    ["Top", "Check the highest notes form a simple line", "The ear follows it as a melody"]
+   ],
+   "facts": [
+    ["In an inverted chord the root is not the lowest note.", "wiki-Inversion (music)", "In an inverted chord, the root is not the lowest note"],
+    ["Smooth voice leading keeps common tones and steps to the closest chord tone.", "wiki-Voice leading", "steps to the closest chord tone possible"],
+    ["Different voicings and inversions can give smoother voice leading.", "wiki-Voice leading", "voicings and inversions of chords may provide smoother voice leading"]
+   ],
+   "silent": "The rules come from common-practice and jazz teaching. Dance music often moves whole chord shapes on purpose.",
+   "see": ["dub-chord", "house-piano", "arp-pluck"]
+  },
+  {
+   "id": "tension-release",
+   "name": "Tension and release",
+   "kind": "Harmony and form",
+   "sum": "Music makes the listener expect relief, holds it back, and then gives it. Harmony, rhythm and sound can each carry the tension.",
+   "words": "rising tension, suspenseful breakdown, cathartic release",
+   "listen": "Find the moment you start waiting for something, and the moment it arrives.",
+   "knobs": [
+    ["Home", "Establish one chord and groove for 8 bars", "Gives the release somewhere to return"],
+    ["Withhold", "Take out the kick", "The listener waits for it"],
+    ["Raise", "Move pitch, level or filter upward", "Pressure grows"],
+    ["Hang", "Hold a dissonant or unfinished chord", "Delays the answer"],
+    ["Release", "Return kick and home chord on beat 1", "Relief"]
+   ],
+   "facts": [
+    ["Tension is the anticipation of relaxation or release that music creates in the listener.", "wiki-Tension (music)", "the anticipation music creates in a listener's mind"],
+    ["A dissonance resolves when it moves to a consonance.", "wiki-Resolution (music)", "A dissonance has its resolution when it moves to a consonance"],
+    ["Delaying the resolution, or surprising the listener with it, creates drama or suspense.", "wiki-Resolution (music)", "a feeling of drama or suspense is created"]
+   ],
+   "silent": "The sources do not give lengths for the withheld part. The 8 bars are a starting point of this reference.",
+   "see": ["build-and-drop", "noise-riser", "snare-roll", "two-drop"]
+  },
+  {
+   "id": "phrases",
+   "name": "Phrases in 8 and 16 bars",
+   "kind": "Harmony and form",
+   "sum": "A phrase is one musical thought. Dance tracks group them in fours, so changes fall every 4, 8, 16 or 32 bars.",
+   "words": "clear eight-bar phrasing, sixteen-bar sections, predictable changes",
+   "listen": "Count bars in fours. Notice a fill or a new part just before each group of 8 or 16.",
+   "knobs": [
+    ["Loop", "Build 4 bars that work alone", "The smallest unit"],
+    ["Double", "Make 8 bars, with a change in bar 8", "The ear learns where phrases end"],
+    ["Section", "Join two 8s into 16", "Room for a drop or breakdown"],
+    ["Marker", "Add a crash on bar 1 of a new section", "Signals the change"],
+    ["Break the rule", "Cut the last beat before a section", "Surprise that still lands on the grid"]
+   ],
+   "facts": [
+    ["In common-practice music, phrases are often four bars long.", "wiki-Phrase (music)", "phrases are often four bars or measures long"],
+    ["In one analysed dance track, a 16-bar breakdown splits into two 8-bar parts.", "mto-smith", "is sixteen measures long, broken up into two eight-measure parts"],
+    ["In that track a noise sweep marks the section boundary.", "mto-smith", "orient listeners by highlighting the sectional boundary"]
+   ],
+   "silent": "One track is an example, not a rule. No opened source counts phrase lengths across genres.",
+   "see": ["dj-friendly-32s", "build-and-drop", "linear-groove"]
+  },
+  {
+   "id": "harmonic-mixing",
+   "name": "Harmonic mixing and the circle of fifths",
+   "kind": "Harmony and form",
+   "sum": "DJs blend tracks whose keys share most notes. The circle of fifths shows which keys are neighbours.",
+   "words": "compatible keys, seamless key change, harmonic blend",
+   "listen": "Overlap two melodic breakdowns. Matching keys sit together, and distant keys sound sour.",
+   "knobs": [
+    ["Find keys", "Analyse each track, then check by ear", "Software can be wrong"],
+    ["Same key", "Mix 8A into 8A on a Camelot wheel", "The safest blend"],
+    ["Relative", "Swap minor and its relative major", "Same notes, brighter or darker mood"],
+    ["Neighbour", "Move one step around the circle", "Small lift or drop"],
+    ["Far keys", "Blend over drums only", "No melodies to clash"]
+   ],
+   "facts": [
+    ["Tracks can be matched when keys are the same, relative, or a fourth or fifth apart.", "wiki-Harmonic mixing", "their keys are in a subdominant or dominant relationship"],
+    ["The Camelot wheel is based on the circle of fifths and is used for harmonic mixing.", "wiki-Harmonic mixing", "is based on the circle of fifths"],
+    ["The circle puts the most closely related key signatures next to each other.", "wiki-Circle of fifths", "places the most closely related key signatures adjacent"]
+   ],
+   "silent": "The sources do not say how much clash a club crowd notices.",
+   "see": ["dj-friendly-32s", "supersaw", "house-piano"]
+  },
+  {
+   "id": "eq-masking",
+   "name": "EQ and masking",
+   "kind": "Mixing",
+   "sum": "A sound can hide another that shares its frequency range. EQ makes room by cutting where one part matters less.",
+   "words": "clear separated mix, uncluttered mids, defined elements",
+   "listen": "Solo the quiet part, then bring in the others. If it disappears, something is masking it.",
+   "knobs": [
+    ["Level", "Balance faders before touching EQ", "Some clashes are only level"],
+    ["Find", "Mute parts until the hidden one returns", "Names the masker"],
+    ["High-pass", "Remove unneeded lows from non-bass parts", "Frees space for kick and bass"],
+    ["Cut", "Dip the masker 2 to 4 dB where needed", "The hidden part comes forward"],
+    ["Check", "Compare with EQ bypassed, in the full mix", "Solo choices often mislead"]
+   ],
+   "facts": [
+    ["Masking occurs when one sound affects how we perceive another.", "wiki-Auditory masking", "the perception of one sound is affected by the presence"],
+    ["Masking spreads upward in frequency more strongly as the masking sound gets louder.", "wiki-Auditory masking", "a spread of the masking effect upward in frequency"],
+    ["So an interfering sound hides higher frequencies much better than lower ones.", "wiki-Auditory masking", "masks high frequency signals much better than low frequency signals"]
+   ],
+   "silent": "The decibel value is a starting point of this reference. The source covers hearing, not mixing recipes.",
+   "see": ["reese-bass", "supersaw", "rumble"]
+  },
+  {
+   "id": "compression",
+   "name": "Compression: threshold, ratio, attack, release",
+   "kind": "Mixing",
+   "sum": "A compressor turns down what goes over a set level. Four controls decide when, how much and how fast.",
+   "words": "punchy compressed drums, controlled dynamics, glued groove",
+   "listen": "Watch the gain reduction meter and listen to the front of each drum hit.",
+   "knobs": [
+    ["Ratio", "Start at 4:1", "How hard the excess is reduced"],
+    ["Threshold", "Lower until 3 to 6 dB of reduction shows", "More of the signal gets compressed"],
+    ["Attack", "Start near 10 to 30 ms", "Slower lets the hit through, faster blunts it"],
+    ["Release", "Start near 100 ms, tune to the tempo", "Short sounds lively or pumping, long sounds smooth"],
+    ["Make-up", "Match loudness with bypass", "Lets you judge tone, not volume"]
+   ],
+   "facts": [
+    ["At a 4:1 ratio, a signal 4 dB over the threshold comes out 1 dB over it.", "wiki-Dynamic range compression", "if input level is 4 dB over the threshold"],
+    ["Attack is the time the compressor takes to turn the gain down.", "wiki-Dynamic range compression", "The attack is the period when the compressor is decreasing gain"],
+    ["A fast attack responds to the first drum transient and reduces it quickly.", "sos-compression-easy", "respond quickly to the fleeting initial drum transient"],
+    ["A limiter is a compressor with a high ratio and usually a short attack.", "wiki-Dynamic range compression", "A limiter is a compressor with a high ratio"]
+   ],
+   "silent": "The start values are this reference's own. Compressors differ, so the same numbers behave differently.",
+   "see": ["sidechain-pump", "hard-kick", "break-chop-fill"]
+  },
+  {
+   "id": "reverb",
+   "name": "Reverb: pre-delay and decay",
+   "kind": "Mixing",
+   "sum": "Decay sets how long the room rings. Pre-delay sets the gap before it starts, which keeps the dry sound in front.",
+   "words": "spacious hall reverb, long tail, clear upfront vocal",
+   "listen": "Listen for the gap after a snare or vocal word, then for how long the tail lasts.",
+   "knobs": [
+    ["Send", "Put the reverb on a return, fully wet", "Several parts share one space"],
+    ["Decay", "About 1 s for drums, 3 s or more for breakdowns", "Small room to huge hall"],
+    ["Pre-delay", "Try 20 ms, then 100 ms", "Longer brings the source forward"],
+    ["Tone", "High-pass the return around 200 Hz", "Less low-end mud"],
+    ["Level", "Raise until heard, then back off a little", "Depth without washing out"]
+   ],
+   "facts": [
+    ["With no pre-delay the source and the reverb merge.", "sos-reverb-knobs", "With no pre-delay, source and reverb merge together"],
+    ["With a long pre-delay the source stays dry in character and sits in front of the reverb.", "sos-reverb-knobs", "sits in front of the reverb"],
+    ["A hall setting might offer decay from 2 to 10 seconds, an ambience setting 100 ms to 1 second.", "sos-reverb-knobs", "might run from 2 to 10 seconds"]
+   ],
+   "silent": "The drum decay, the 20 ms and the 200 Hz are starting points of this reference.",
+   "see": ["gated-snare", "dub-chord", "build-and-drop"]
+  },
+  {
+   "id": "width-mono-bass",
+   "name": "Stereo width and mono bass",
+   "kind": "Mixing",
+   "sum": "Width comes from differences between left and right. Keeping the lowest frequencies the same on both sides makes the bass solid on every system.",
+   "words": "wide stereo pads, solid mono sub, centred kick",
+   "listen": "Switch the mix to mono. Parts that thin out or vanish relied on the difference between the sides.",
+   "knobs": [
+    ["Centre", "Keep kick, sub and snare in the middle", "Stable foundation"],
+    ["Low cut", "Make everything below about 120 Hz mono", "Sub survives summing"],
+    ["Width", "Widen pads, hats and effects", "Space around the centre"],
+    ["Layers", "Split bass into mono sub and wide top", "Width without losing weight"],
+    ["Check", "Listen in mono often", "Catches cancellation early"]
+   ],
+   "facts": [
+    ["Summing to mono discards whatever was only in the Sides signal.", "sos-mono-lows", "completely discard anything that was carried exclusively in the Sides"],
+    ["Most make-bass-mono plug-ins filter or turn down only the Sides below a chosen cut-off.", "sos-mono-lows", "Sides-only level adjustment below a user-specified cut-off frequency"],
+    ["If a stereo bass patch falls apart in mono, you can filter out its lows and layer a mono sub.", "sos-mixing-bass", "layer in a mono sub-bass synth"]
+   ],
+   "silent": "The 120 Hz point is a starting value of this reference, not a standard.",
+   "see": ["supersaw", "reese-bass", "sub-808"]
+  },
+  {
+   "id": "gain-staging",
+   "name": "Headroom and gain staging",
+   "kind": "Mixing",
+   "sum": "Headroom is the room left between your signal and clipping. Gain staging keeps a sensible level at each step of the chain.",
+   "words": "clean dynamic mix, no clipping, open transients",
+   "listen": "Harshness or crackle on loud hits means something ran out of room.",
+   "knobs": [
+    ["Source", "Set the loudest sound to peak -12 to -18 dBFS", "Safe level into plug-ins"],
+    ["Others", "Balance the rest against it", "Mix bus keeps spare room"],
+    ["Plug-ins", "Match output level to input level", "No hidden build-up"],
+    ["Bus", "Leave the master peaking below -6 dBFS", "Space for mastering"],
+    ["Trim", "If too hot, turn channels down together", "Balance stays, level drops"]
+   ],
+   "facts": [
+    ["Setting the highest peaks between -12 and -18 dBFS should avoid trouble with plug-ins and the mix bus.", "sos-gain-staging", "peaks at between -12 and -18dBFS"],
+    ["Floating-point software is forgiving, but levels still need managing at every stage.", "sos-gain-staging", "manage the levels at every stage of your mix"],
+    ["Digital clipping makes ugly distortion that is not harmonically related.", "sos-gain-staging", "in the digital domain, by contrast, clipping produces anharmonic distortion"]
+   ],
+   "silent": "The master peak figure is a habit this reference suggests, not a requirement from the source.",
+   "see": ["hard-kick", "sidechain-pump"]
+  },
+  {
+   "id": "parallel-processing",
+   "name": "Parallel processing",
+   "kind": "Mixing",
+   "sum": "Send a copy of a sound through heavy processing and blend it under the original. You keep the punch and add the effect.",
+   "words": "thick parallel-compressed drums, dense but punchy",
+   "listen": "Mute and unmute the processed copy. Quiet details rise while the hits keep their shape.",
+   "knobs": [
+    ["Send", "Route drums to a second bus", "Original stays untouched"],
+    ["Crush", "Ratio 10:1 or more, low threshold", "Flat, dense copy"],
+    ["Colour", "Optionally add distortion or EQ to the copy", "Extra character"],
+    ["Blend", "Start muted and raise slowly", "Body comes up under the peaks"],
+    ["Check", "Keep plug-in delay compensation on", "Avoids hollow phase sound"]
+   ],
+   "facts": [
+    ["Parallel compression mixes a dry signal with a heavily compressed copy of it.", "wiki-Parallel compression", "with a heavily compressed version of the same signal"],
+    ["It reduces dynamic range by raising quiet parts instead of lowering peaks.", "wiki-Parallel compression", "it decreases the dynamic range by raising up"],
+    ["Bob Katz coined the term parallel compression.", "wiki-Parallel compression", "Bob Katz coined the term"]
+   ],
+   "silent": "The ratio and blend are starting points of this reference.",
+   "see": ["break-chop-fill", "hard-kick"]
+  },
+  {
+   "id": "chopping",
+   "name": "Chopping a break",
+   "kind": "Sampling",
+   "sum": "Cut a recorded drum phrase into slices and play them in a new order. The feel of the original hits stays.",
+   "words": "chopped breakbeat, rearranged drum break, jungle edits",
+   "listen": "Familiar hits in an unfamiliar order. Listen for repeats, reversals and stutters.",
+   "knobs": [
+    ["Tempo", "Find the loop's tempo and trim to whole bars", "Slices line up with the grid"],
+    ["Slice", "Cut at transients or into 16 equal parts", "One hit or step per pad"],
+    ["Map", "Spread slices across keys or pads", "The break becomes an instrument"],
+    ["Reorder", "Keep kick and snare anchors, move the rest", "New groove, same feel"],
+    ["Fades", "Add tiny fades at cuts", "Removes clicks"],
+    ["Fill", "Repeat one slice before a new section", "Stutter that signals a change"]
+   ],
+   "facts": [
+    ["Chopping means slicing a sampled phrase into sections, then re-sequencing them into something new.", "sos-sample-slicing", "slicing it into sections, then re-sequencing and reworking the parts"],
+    ["Transient detection places slice points at clear hits, which suits cutting drums into single hits.", "sos-sample-slicing", "drops slice points at clear hit points"],
+    ["Cutting and rearranging a loop to make a new rhythm or melody is called chop sampling.", "wiki-Sampling (music)", "cutting and rearranging sections of a loop"]
+   ],
+   "silent": "The sources do not cover the rights to use a sampled break. Check them before release.",
+   "see": ["break-chop-fill", "jungle-chop", "amen-break", "think-break"]
+  },
+  {
+   "id": "time-stretch-pitch",
+   "name": "Time-stretch and pitch",
+   "kind": "Sampling",
+   "sum": "Changing playback speed moves tempo and pitch together. Time-stretching changes one without the other, at some cost in sound.",
+   "words": "time-stretched vocal, pitched-up break, grainy stretched texture",
+   "listen": "Listen for a chipmunk or slowed voice when speed changes, and for smeared or grainy transients when stretching.",
+   "knobs": [
+    ["Decide", "Choose whether pitch may move with tempo", "Picks speed change or stretch"],
+    ["Speed", "Repitch: 12 semitones up doubles the speed", "Brighter, shorter, tighter drums"],
+    ["Stretch", "Warp to project tempo with pitch locked", "Same note, new length"],
+    ["Mode", "Use a drum mode for drums, vocal mode for voices", "Fewer artefacts"],
+    ["Abuse", "Stretch far past the original length", "Metallic, stuttering texture on purpose"]
+   ],
+   "facts": [
+    ["Time stretching changes duration without changing pitch.", "wiki-Audio time stretching and pitch scaling", "speed or duration of an audio signal without affecting its pitch"],
+    ["Changing playback speed scales all frequencies with it, so pitch moves too.", "wiki-Audio time stretching and pitch scaling", "always scaled at the same ratio as the speed"],
+    ["Time-domain scaling of a vocal can distort the formants into a chipmunk-like effect.", "wiki-Audio time stretching and pitch scaling", "distorts the formants into a sort of Alvin and the Chipmunks-like effect"]
+   ],
+   "silent": "Mode names and results differ between programs.",
+   "see": ["jungle-chop", "amen-break", "rave-break"]
+  },
+  {
+   "id": "resampling",
+   "name": "Resampling",
+   "kind": "Sampling",
+   "sum": "Record your own sound to audio, load it into a sampler and process it again. Each pass can push it further from the start.",
+   "words": "resampled bass, layered processing, mangled synth texture",
+   "listen": "Compare the first patch with the third pass. Movement and grit are baked into the audio.",
+   "knobs": [
+    ["Source", "Play one long note of the patch", "Raw material"],
+    ["Process", "Add distortion, filter movement or effects", "First layer of character"],
+    ["Bounce", "Render it to audio and keep the original", "Fixes the sound, still reversible"],
+    ["Sampler", "Load it and play at new pitches", "Movement speeds up or slows with pitch"],
+    ["Repeat", "Process and bounce again two or three times", "Increasingly changed tone"]
+   ],
+   "facts": [
+    ["Resampling often means exporting a note and reloading it into a sampler, again and again, changing it each time.", "sos-bounce", "reloaded into a sampler, often over and over, while modifying"],
+    ["The effect is most common in the more aggressive forms of dance music.", "sos-bounce", "most commonly found within more aggressive forms of dance music"],
+    ["A sampled note can be shortened but not made longer than the recording, so sample long notes.", "am-resampled-rhodes", "lengthen them any further than the duration of the original sample"]
+   ],
+   "silent": "The number of passes is a suggestion of this reference.",
+   "see": ["reese-bass", "warped-bass", "neuro-bass"]
+  }
+ ]
+}

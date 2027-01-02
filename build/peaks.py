@@ -1,9 +1,9 @@
-"""Writes data/peaks.json: for each clip its length in seconds and 160 loudness steps, 0 to 63, as one string. Run: python3 build/peaks.py"""
+"""Writes data/peaks.json: for each clip its length in seconds and 1,000 loudness steps, 0 to 63, as one string. Run: python3 build/peaks.py"""
 import json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 
-STEPS, RATE = 160, 8000
+STEPS, RATE = 1000, 8000
 CODE = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"
 clips = json.load(open("data/clips.json"))
 folder = sys.argv[1] if len(sys.argv) > 1 else "site/clips"

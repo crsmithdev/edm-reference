@@ -1,6 +1,9 @@
-// Concepts: ideas that many genres share. Each has one figure of build/figures.js to try, facts with the words of their source, and the
+// Concepts: ideas that many genres share. Each has a figure of build/figures.js to try or, in guides.json, steps to set by hand, facts with the words of their source, and the
 // patterns and instruments that show it. The genres of a concept are those that use its patterns.
 import { web, wp } from "../../build/patterns.ts";
+import guides from "./guides.json";
+
+for (const [id, [title, url]] of Object.entries(guides.sources)) web(id, title, url);
 
 const LINN = web("am-linn", "Attack Magazine: Roger Linn on swing, groove and the magic of the MPC's timing, 2013", "https://www.attackmagazine.com/features/interview/roger-linn-swing-groove-magic-mpc-timing/");
 const WITEK = web("plos-witek", "Witek and others: Syncopation, body-movement and pleasure in groove music. PLOS ONE, 2014", "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0094446");
@@ -13,9 +16,12 @@ const STIN = web("stinchcombe-diode", "Tim Stinchcombe: analysis of the Moog lad
 
 const RHYTHM = "Rhythm", FORM = "Harmony and form", SYNTH = "Synthesis", MIX = "Mixing";
 type Fact = [text: string, source: string, words: string];
-type Concept = { id: string; name: string; kind: string; sum: string; words: string; listen: string; facts: Fact[]; silent: string; see: string[] };
+type Concept = { id: string; name: string; kind: string; sum: string; words: string; listen: string; facts: Fact[]; silent: string; see: string[];
+  /** the steps of a guide: [control, setting, what it does] */
+  knobs?: string[][] };
 
 export default ([
+  ...guides.entries as unknown as Concept[],
   { id: "swing", name: "Swing", kind: RHYTHM, sum: "Swing plays every second sixteenth note late. A little loosens a beat, and a lot turns it into a shuffle.",
     words: "swung sixteenth notes, shuffled hi-hats, loose groove", listen: "The hats between the kicks. At 50% they tick evenly. Past 60% they lean into the next beat.",
     facts: [["Swing is the share of an eighth note that the first of its two sixteenths takes. At 50% both are equal.", LINN, "50% is no swing"], ["At 66% the pair is a perfect triplet.", LINN, "66% means perfect"],
