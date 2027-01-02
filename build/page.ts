@@ -48,6 +48,7 @@ for (const w of merged) byName.get(w.n.toLowerCase()).prompts.push(w);
 mkdirSync("site/clips", { recursive: true });
 for (const clip of clips) {
   if (existsSync(`site/clips/${clip.file}`)) continue;
+  if (clip.made) throw new Error(`site/clips/${clip.file} is missing. It was generated, so no page offers it: copy it from a backup or the shelf`);
   const res = await fetch(clip.download, { headers: { "User-Agent": "genre-reference/0.1" } });
   if (!res.ok) throw new Error(`${res.status} ${clip.download}`);
   await Bun.write(`site/clips/${clip.file}`, res);

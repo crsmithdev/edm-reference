@@ -54,7 +54,7 @@ function play(tech, fromBar, loop, onEnd) {
   const ctx = (play.ctx ??= new AudioContext());
   ctx.resume();
   const out = ctx.createGain();
-  out.gain.value = 0.7;
+  out.gain.value = 0.6;
   const limit = ctx.createDynamicsCompressor();
   out.connect(limit).connect(ctx.destination);
   const step = 15 / tech.bpm; // seconds in a sixteenth note
@@ -70,13 +70,22 @@ function play(tech, fromBar, loop, onEnd) {
 
   const noise = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
   noise.getChannelData(0).forEach((_, i, d) => (d[i] = Math.random() * 2 - 1));
+  // the six square waves of the TR-808 cymbals, in Hz, with some noise
+  const metal = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
+  metal.getChannelData(0).forEach((_, i, d) => (d[i] = [205, 304, 370, 523, 540, 800].reduce((sum, f) => sum + Math.sign(Math.sin((2 * Math.PI * f * i) / ctx.sampleRate)), 0) / 6 + Math.random() * 0.8 - 0.4));
+  const warm = Float32Array.from({ length: 512 }, (_, i) => Math.tanh(2.2 * (i / 255.5 - 1)));
+  const tail = ctx.createBuffer(2, ctx.sampleRate * 1.6, ctx.sampleRate);
+  for (const side of [0, 1]) tail.getChannelData(side).forEach((_, i, d) => (d[i] = (Math.random() * 2 - 1) * Math.exp((-4.5 * i) / d.length)));
   const node = (kind, values, to) => {
     const n = ctx[kind]();
     for (const [k, v] of Object.entries(values)) n[k] instanceof AudioParam ? (n[k].value = v) : (n[k] = v);
     if (to) n.connect(to);
     return n;
   };
-  // Each part has its own chain into the mix, for the effects its voice asks for: drive, ducking and a delay.
+  const room = node("createBiquadFilter", { type: "highpass", frequency: 350 }, node("createConvolver", { buffer: tail }, out));
+  // how much of a part goes to the room; kick and bass stay dry
+  const ROOM = { snare: 0.16, roll: 0.16, clap: 0.2, rim: 0.2, tom: 0.15, hat: 0.04, ohat: 0.06, ride: 0.06, crash: 0.2, shaker: 0.05, perc: 0.15, cowbell: 0.12, chord: 0.25, lead: 0.25, pad: 0.35 };
+  // Each part has its own chain into the mix, for the effects its voice asks for: drive, ducking, a delay and the room.
   const buses = {};
   function bus(name, v) {
     if (buses[name]) return buses[name];
@@ -92,6 +101,8 @@ function play(tech, fromBar, loop, onEnd) {
       delay.connect(feedback);
       mix.connect(delay);
     }
+    const wet = v.room ?? ROOM[name];
+    if (wet) mix.connect(node("createGain", { gain: wet }, room));
     return (buses[name] = { input, mix });
   }
   // the level falls on every beat and climbs back, as under a sidechained compressor
@@ -115,16 +126,30 @@ function play(tech, fromBar, loop, onEnd) {
     o.stop(at + length);
     return o;
   };
-  const hiss = (at, length, filter, freq, peak, to) => {
-    const source = node("createBufferSource", { buffer: noise }, node("createBiquadFilter", { type: filter, frequency: freq }, env(at, peak, length, to)));
+  /** A tone that falls to a pitch. The start needs its own event, or the fall begins when the note is scheduled. */
+  const fall = (type, from, pitch, time, at, length, to) => {
+    const o = tone(type, from, at, length, to);
+    o.frequency.setValueAtTime(from, at);
+    o.frequency.exponentialRampToValueAtTime(pitch, at + time);
+  };
+  const hiss = (at, length, filter, freq, peak, to, buffer = noise) => {
+    const source = node("createBufferSource", { buffer }, node("createBiquadFilter", { type: filter, frequency: freq }, env(at, peak, length, to)));
     source.start(at, Math.random() * 0.5, length);
   };
   // A drum takes the time, the loudness, where to play, the pitch, the length of the note in seconds and its voice.
   const drum = {
-    kick: (at, v, to, pitch, length, { tune = 45 }) => tone("sine", 150, at, 0.35, env(at, v, 0.35, to)).frequency.exponentialRampToValueAtTime(tune, at + 0.1),
-    hardkick: (at, v, to, pitch, length) => tone("sine", hz(pitch) * 6, at, length, env(at, v, length * 1.5, to)).frequency.exponentialRampToValueAtTime(hz(pitch), at + 0.06),
+    kick: (at, v, to, pitch, length, { tune = 45 }) => {
+      fall("sine", 280, tune, 0.07, at, 0.45, node("createWaveShaper", { curve: warm }, env(at, v, 0.45, to)));
+      hiss(at, 0.012, "highpass", 2500, v * 0.35, to);
+    },
+    hardkick: (at, v, to, pitch, length) => fall("sine", hz(pitch) * 6, hz(pitch), 0.06, at, length, env(at, v, length * 1.5, to)),
     // written at MIDI pitch 38; another pitch tunes the drum, as in a roll that climbs
-    snare: (at, v, to, pitch) => { const tune = 2 ** ((pitch - 38) / 12); hiss(at, 0.16, "bandpass", 1800 * tune, v, to); tone("triangle", 185 * tune, at, 0.1, env(at, v * 0.5, 0.1, to)); },
+    snare: (at, v, to, pitch) => {
+      const tune = 2 ** ((pitch - 38) / 12);
+      hiss(at, 0.22, "highpass", 1400 * tune, v * 0.55, to);
+      fall("triangle", 330 * tune, 185 * tune, 0.03, at, 0.14, env(at, v * 0.7, 0.14, to));
+      fall("triangle", 480 * tune, 330 * tune, 0.02, at, 0.08, env(at, v * 0.35, 0.08, to));
+    },
     // noise held at one level, then cut off
     gated: (at, v, to, pitch) => {
       const gate = node("createGain", { gain: 0 }, to);
@@ -134,14 +159,14 @@ function play(tech, fromBar, loop, onEnd) {
       source.start(at, Math.random() * 0.5, 0.3);
       drum.snare(at, v, to, pitch);
     },
-    hat: (at, v, to) => hiss(at, 0.05, "highpass", 7000, v * 0.45, to),
-    ohat: (at, v, to) => hiss(at, 0.22, "highpass", 7000, v * 0.4, to),
+    hat: (at, v, to) => hiss(at, 0.06, "highpass", 7500, v * 0.6, to, metal),
+    ohat: (at, v, to) => hiss(at, 0.3, "highpass", 7000, v * 0.5, to, metal),
     crash: (at, v, to) => hiss(at, 0.95, "highpass", 4500, v * 0.35, to),
     shaker: (at, v, to) => hiss(at, 0.07, "bandpass", 6500, v * 0.35, to),
-    ride: (at, v, to) => { hiss(at, 0.5, "highpass", 6000, v * 0.2, to); tone("square", 5200, at, 0.3, env(at, v * 0.04, 0.3, to)); },
+    ride: (at, v, to) => hiss(at, 0.7, "highpass", 5500, v * 0.28, to, metal),
     clap: (at, v, to) => { for (const [late, length] of [[0, 0.02], [0.012, 0.02], [0.024, 0.18]]) hiss(at + late, length, "bandpass", 1300, v * 1.2, to); },
     rim: (at, v, to) => tone("triangle", 820, at, 0.05, env(at, v * 0.6, 0.05, to)),
-    tom: (at, v, to, pitch) => tone("sine", hz(pitch) * 1.6, at, 0.3, env(at, v, 0.3, to)).frequency.exponentialRampToValueAtTime(hz(pitch), at + 0.08),
+    tom: (at, v, to, pitch) => fall("sine", hz(pitch) * 1.6, hz(pitch), 0.08, at, 0.3, env(at, v, 0.3, to)),
     cowbell: (at, v, to, pitch) => {
       const band = node("createBiquadFilter", { type: "bandpass", frequency: hz(pitch) * 1.5, Q: 1 }, env(at, v * 0.5, 0.3, to));
       for (const interval of [0, 7]) tone("square", hz(pitch + interval), at, 0.3, band);
@@ -237,7 +262,8 @@ function play(tech, fromBar, loop, onEnd) {
     if (v.wobble) tone("sine", 1 / (v.wobble * step), at, last, node("createGain", { gain: v.depth }, filter.frequency));
     for (const octave of octaves)
       for (let i = 0; i < count; i++) {
-        const o = tone(v.wave ?? "sawtooth", hz(pitch + octave), at, last, gain);
+        // detuned voices spread from left to right
+        const o = tone(v.wave ?? "sawtooth", hz(pitch + octave), at, last, count > 1 ? node("createStereoPanner", { pan: i % 2 ? 0.7 : -0.7 }, gain) : gain);
         o.detune.value = count > 1 ? v.detune * ((2 * i) / (count - 1) - 1) : 0;
         // frequency modulation: a sine at v.ratio times the pitch bends it by v.index times its own frequency, and fades first
         if (v.index) {

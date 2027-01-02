@@ -289,7 +289,7 @@
    "break-chop-fill",
    "reese-bass"
   ],
-  "clip": "break-revolution",
+  "clip": "sample-jungle",
   "from": [
    "Breakbeat hardcore",
    "Reggae",
@@ -299,7 +299,7 @@
    "Funk"
   ],
   "tested": false,
-  "clipNote": "From 2025. The release is tagged jungle, atmospheric and jazzy jungle and amen break, so it leans to the atmospheric side and not to ragga. Tags cover the whole release. Not checked by ear."
+  "clipNote": ""
  },
  {
   "name": "Trance",
@@ -460,7 +460,7 @@
    "snare-roll",
    "acid-line"
   ],
-  "clip": "funkplanet",
+  "clip": "sample-trance",
   "from": [
    "House",
    "Techno",
@@ -471,7 +471,7 @@
    "New age"
   ],
   "tested": false,
-  "clipNote": "From 2024. The item is tagged trance and uplifting trance and describes itself only as a trance track. It is not checked by ear and it is not a current label release."
+  "clipNote": ""
  },
  {
   "name": "House",
@@ -633,8 +633,8 @@
    "linear-groove",
    "dj-friendly-32s"
   ],
-  "clip": "house-peru",
-  "clipNote": "Tagged both House and Deep House by the uploader. It was released in January 2025, so it is not the newest upload with a house tag. A 2026 house track by Meninjau was passed over because its description looks AI-written.",
+  "clip": "sample-house",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -772,8 +772,8 @@
    "linear-groove",
    "slow-evolve"
   ],
-  "clip": "deep-spirit",
-  "clipNote": "Tagged Deep House and Deep Tech. The item says an AI promoter distributes it for the artist and that the music is human-made.",
+  "clip": "sample-deep-house",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -930,8 +930,8 @@
    "build-and-drop",
    "dj-friendly-32s"
   ],
-  "clip": "tech-stellar",
-  "clipNote": "From 2016. The release lists Techno and Tech-house. The newer uploads seen with this tag were mostly mixes or AI songs. Not every result was checked.",
+  "clip": "sample-tech-house",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -1082,8 +1082,8 @@
    "dj-friendly-32s",
    "noise-riser"
   ],
-  "clip": "prog-still-soft",
-  "clipNote": "Tagged progressive house and vocal. The item also carries the tag 1994, so the track may be much older than its 2026 upload date.",
+  "clip": "sample-progressive-house",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -1524,8 +1524,8 @@
    "slow-evolve",
    "dj-friendly-32s"
   ],
-  "clip": "techno-chab",
-  "clipNote": "A 2026 netlabel track tagged techno, ambient and dark. It may be slower or more ambient than club techno.",
+  "clip": "sample-techno",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -1659,8 +1659,8 @@
    "slow-evolve",
    "dj-friendly-32s"
   ],
-  "clip": "minimal-bozo",
-  "clipNote": "From 2016. The netlabel describes the release as leftfield melodic minimal techno. The licence is non-commercial, no derivatives.",
+  "clip": "sample-minimal-techno",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -1793,8 +1793,8 @@
    "slow-evolve",
    "linear-groove"
   ],
-  "clip": "dub-tabi",
-  "clipNote": "A 2026 netlabel track tagged dub techno. The same uploader tags releases csound, so it is probably composed in code.",
+  "clip": "sample-dub-techno",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -1937,8 +1937,8 @@
    "snare-roll",
    "build-and-drop"
   ],
-  "clip": "hard-dragon-girl",
-  "clipNote": "A December 2026 release tagged Hard Techno, with Psy and Industrial in the style line. The licence is non-commercial, no derivatives.",
+  "clip": "sample-hard-techno",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -2100,7 +2100,7 @@
    "dj-friendly-32s",
    "two-drop"
   ],
-  "clip": "bass-dnb",
+  "clip": "sample-drum-and-bass",
   "clipNote": "",
   "tested": false
  },
@@ -3509,8 +3509,8 @@
    "linear-groove",
    "dj-friendly-32s"
   ],
-  "clip": "secret-level",
-  "clipNote": "From 2021. The item tags mix Psytrance with Psy-Prog and Progressive Trance, so it can be a softer example. Not checked by ear.",
+  "clip": "sample-psychedelic-trance",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -3665,8 +3665,8 @@
    "noise-riser",
    "arp-pluck"
   ],
-  "clip": "visionary-feelings",
-  "clipNote": "From 2015. The item is tagged Uplifting Trance. Not checked by ear.",
+  "clip": "sample-uplifting-trance",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -3818,8 +3818,8 @@
    "build-and-drop",
    "two-drop"
   ],
-  "clip": "muller-on-fire",
-  "clipNote": "Weak fit and old (2016). The item is tagged Hardstyle, but also Trance and EDM, and its description speaks of EDM and uplifting trance. Not checked by ear.",
+  "clip": "sample-hardstyle",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -6084,8 +6084,8 @@
    "rolling-16ths",
    "acid-line"
   ],
-  "clip": "bearded-electronics-set",
-  "clipNote": "The clip is a live set of about 90 minutes.",
+  "clip": "sample-dark-psytrance",
+  "clipNote": "",
   "tested": false,
   "from": [
    "Psychedelic trance"
@@ -6421,8 +6421,8 @@
    "slow-evolve",
    "arp-pluck"
   ],
-  "clip": "goa-sbatronico",
-  "clipNote": "From 2024. The item is tagged goa trance.",
+  "clip": "sample-goa-trance",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -6696,8 +6696,8 @@
    "slow-evolve",
    "dj-friendly-32s"
   ],
-  "clip": "progpsy-merlin",
-  "clipNote": "Tagged progressive psytrance by the uploader. The license forbids derivatives.",
+  "clip": "sample-progressive-psytrance",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -7116,8 +7116,8 @@
    "slow-evolve",
    "snare-roll"
   ],
-  "clip": "acidtrance-user083",
-  "clipNote": "Tagged Acid Trance and Hard Techno, so it may lean to techno. The license forbids derivatives.",
+  "clip": "sample-acid-trance",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -7245,8 +7245,8 @@
    "arp-pluck",
    "build-and-drop"
   ],
-  "clip": "balearic-seraphim",
-  "clipNote": "Old (2007) and a short psytrance-leaning edit. It is tagged balearic trance.",
+  "clip": "sample-balearic-trance",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -7379,8 +7379,8 @@
    "build-and-drop",
    "dj-friendly-32s"
   ],
-  "clip": "dream-sweet",
-  "clipNote": "From 2014. The item is tagged dream trance and dream house.",
+  "clip": "sample-dream-trance",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -7657,8 +7657,8 @@
    "snare-roll",
    "rave-stab"
   ],
-  "clip": "hardtrance-magelan",
-  "clipNote": "From 2023. The item is tagged Hard Trance and Acid Trance. The license forbids derivatives.",
+  "clip": "sample-hard-trance",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -7815,8 +7815,8 @@
    "four-on-floor",
    "arp-pluck"
   ],
-  "clip": "kydubz-rome-nutrance",
-  "clipNote": "The release tags cover all four tracks, which also include ambient and drum and bass. The fit of this track to progressive trance rests on those tags and its title.",
+  "clip": "sample-progressive-trance",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -7964,8 +7964,8 @@
    "sidechain-pump",
    "dj-friendly-32s"
   ],
-  "clip": "schwengel-mindscape",
-  "clipNote": "Weak fit: the release tags include tech trance, but the track file genre is Techno.",
+  "clip": "sample-tech-trance",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -10330,8 +10330,8 @@
    "acid-line",
    "four-on-floor"
   ],
-  "clip": "acid-techno-paint-it-acid",
-  "clipNote": "The item is also tagged breakbeat and hard techno.",
+  "clip": "sample-acid-techno",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -10462,8 +10462,8 @@
    "arp-pluck",
    "dub-chord"
   ],
-  "clip": "ambient-techno-echo-mist",
-  "clipNote": "The tags apply to the whole remix release.",
+  "clip": "sample-ambient-techno",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -10727,8 +10727,8 @@
    "dj-friendly-32s",
    "arp-pluck"
   ],
-  "clip": "detroit-techno-fmap",
-  "clipNote": "A code-made track (Csound) from a small uploader, not a Detroit artist. Not listened to.",
+  "clip": "sample-detroit-techno",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -10851,8 +10851,8 @@
    "linear-groove",
    "noise-riser"
   ],
-  "clip": "industrial-techno-cold-case",
-  "clipNote": "Fit rests on the item tags. Not listened to.",
+  "clip": "sample-industrial-techno",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -10979,8 +10979,8 @@
    "slow-evolve",
    "rolling-16ths"
   ],
-  "clip": "melodic-techno-say",
-  "clipNote": "A 2023 upload that its description calls a demo. Fit rests on one tag. Not listened to.",
+  "clip": "sample-melodic-techno",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -12004,8 +12004,8 @@
    "noise-riser",
    "snare-roll"
   ],
-  "clip": "drone2-electro-house",
-  "clipNote": "From 2014, on a release titled electro-house. Newer tagged items seen were Jamendo stock tracks or AI songs. Not heard.",
+  "clip": "sample-electro-house",
+  "clipNote": "",
   "structureNote": "The bar counts are a common template written for this page. They are not from a source.",
   "tested": false
  },
@@ -12348,7 +12348,7 @@
    "dj-friendly-32s",
    "slow-evolve"
   ],
-  "clip": "norman-ritter-valour",
+  "clip": "sample-french-house",
   "clipNote": "",
   "structureNote": "The bar counts are a common template written for this page. They are not from a source.",
   "tested": false
@@ -15680,8 +15680,8 @@
    "dj-friendly-32s",
    "linear-groove"
   ],
-  "clip": "breaks-freshenup",
-  "clipNote": "From 2019. Newer tagged releases seen either mixed several styles or offered only archive files.",
+  "clip": "sample-breakbeat",
+  "clipNote": "",
   "tested": false
  },
  {
@@ -27461,10 +27461,10 @@
    "dj-friendly-32s",
    "snare-roll"
   ],
-  "clipNote": "A 2023 netlabel track tagged Schranz, not a chart release.",
+  "clipNote": "",
   "structureNote": "The bar counts are a common template written for this page. They are not from a source.",
   "tested": false,
-  "clip": "atheist-raver"
+  "clip": "sample-schranz"
  },
  {
   "name": "Sigilkore",
@@ -35411,9 +35411,9 @@
    "dub-chord",
    "dj-friendly-32s"
   ],
-  "clip": "oziro-the-groove",
+  "clip": "sample-deep-techno",
   "tested": false,
-  "clipNote": "An older 2011 album track. The deep techno tag covers the album, which also has a downtempo tag."
+  "clipNote": ""
  },
  {
   "name": "Experimental techno",
@@ -61909,7 +61909,7 @@
    "slow-evolve",
    "dj-friendly-32s"
   ],
-  "clip": "029-busted",
+  "clip": "sample-dark-techno",
   "tested": false,
   "from": [
    "Detroit techno",
@@ -61917,7 +61917,7 @@
    "Industrial"
   ],
   "to": [],
-  "clipNote": "The clip is from 2018. Its fit rests on the item tags only."
+  "clipNote": ""
  },
  {
   "name": "Hypertechno",

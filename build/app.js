@@ -47,9 +47,11 @@ const staples=(family,tab)=>(common[family+tab]??=[...Map.groupBy(D.entries.filt
 const fits=(t,bpm)=>!t.bpm||!bpm||Math.abs(t.bpm/bpm-1)<=.15;
 // a fill is no beat, and a bassline made from the kick has no notes of its own
 const layered=t=>t.parts&&(t.tab=='drums'?isBeat(t):t.tab!='basslines'||tuneOf(t).length);
-/** The patterns a genre offers for one layer: its own first, the nearest tempo in front, then those common in its family at a tempo within 15%. */
+const PLAIN=['four-on-floor','half-time','hard-kick']; // beats that many genres share, so they say little about one
+/** The patterns a genre offers for one layer: its own first, the one named after it in front, then those that few genres share at a tempo within 15%, then the nearest tempo, then those common in its family at a tempo within 15%. */
 function offers(x,tab){
- const own=x.full.techniques.map(i=>techs.get(i)).filter(t=>t.tab==tab&&layered(t)).sort((a,b)=>Math.abs(a.bpm-x.bpm)-Math.abs(b.bpm-x.bpm));
+ const late=t=>t.name.startsWith(x.n+' ')?-1:+(PLAIN.includes(t.id)||!fits(t,x.bpm));
+ const own=x.full.techniques.map(i=>techs.get(i)).filter(t=>t.tab==tab&&layered(t)).sort((a,b)=>late(a)-late(b)||Math.abs(a.bpm-x.bpm)-Math.abs(b.bpm-x.bpm));
  return [...own.map(t=>[t,true]),...staples(x.g,tab).filter(t=>!own.includes(t)&&fits(t,x.bpm)&&layered(t)).slice(0,4).map(t=>[t,false])]}
 
 // every thing that has a list row and can join the blend, by name; g is its family or its kind
@@ -347,7 +349,7 @@ function soundLens(x,cite){
   ['Prompt',`${guess(e,'prompt',`<p class="prompt">${esc(e.prompt)}${tested(e)?' <span class="tag">Tested prompt</span>':''}</p>${judge('prompt:'+e.name,'I heard a take: it fits','A take does not fit')}`)}${(e.prompts||[]).map(o=>`<h4>Shorter prompt${o.n==e.name?'':`, as ${esc(o.n)}`}</h4><p>${esc(o.p)}. ${samples(o.u)}</p>`).join('')}${named.length?note(`Named in the prompts of ${named.map(w=>link(w.n)).join(', ')}`):''}`],
   ['Character',kv([['Tempo',guessed(e,'tempo',cite,`<p>The prompt uses ${x.bpm} BPM.</p>`)],['Groove',guessed(e,'groove',cite)],['Palette',guessed(e,'palette',cite)]])],
   ['Reference tracks',bullets(e.references.map(t=>`<b>${out(t.url,`${t.artist}: ${t.title}`)}</b>${t.year?`, ${t.year}`:''}${t.origin?' <span class="tag">Landmark</span>':''}<br>${esc(t.why)}${cite(t.cite)}<br><button class="btn sm" data-embed="${esc(new URL(t.url).searchParams.get('v'))}" aria-label="${esc(`Play ${t.artist}: ${t.title} here`)}">Play here</button>`))+note(`Copyrighted records, linked or played from YouTube and not copied. Each one starts at the beginning. ${esc(e.refNote||'')}`)],
-  ['Listen',guess(e,'clip',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}. ${c.licenseNote?esc(c.licenseNote)+' ':''}${esc(c.evidence)} ${c.tempoEstimate?`A script estimated ${c.tempoEstimate} BPM. `:''}${verdict('clip:'+c.id)?'':'Nobody has checked this clip by ear.'}${e.clipNote?` ${esc(e.clipNote)}`:''}`)}${judge('clip:'+c.id,'The clip fits the genre','It does not fit')}`:note(esc(e.clipNote||'No clip is saved for this genre.')))]]}
+  ['Listen',guess(e,'clip',c?`${kitRow(x,`${c.title} by ${c.artist}${c.year?`, ${c.year}`:''}`)}${note(`${c.made?'Generated audio, not a released record':`${out(c.licenseUrl,c.license)}. Source: ${out(c.source,c.itemTitle)}`}. ${c.licenseNote?esc(c.licenseNote)+' ':''}${esc(c.evidence)} ${c.tempoEstimate?`A script estimated ${c.tempoEstimate} BPM. `:''}${verdict('clip:'+c.id)?'':'Nobody has checked this clip by ear.'}${e.clipNote?` ${esc(e.clipNote)}`:''}`)}${judge('clip:'+c.id,'The clip fits the genre','It does not fit')}`:note(esc(e.clipNote||'No clip is saved for this genre.')))]]}
 /** The measured numbers of a genre, else those of a style that its entry names as a parent: [numbers, that parent]. */
 const measured=(table,x)=>{const n=[x.n,...x.parents].find(n=>table[n]);return n?[table[n],n==x.n?'':n]:null};
 const middle=([mid,lo,hi],unit='')=>`${mid}${unit}<small>${lo} to ${hi}</small>`;

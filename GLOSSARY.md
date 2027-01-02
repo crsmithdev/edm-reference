@@ -97,7 +97,8 @@ The techniques and instruments that a genre page offers.
 ## Examples
 
 **Clip**:
-A saved recording under a Creative Commons or public domain license, with its artist, license and source (ADR-0001).
+A saved recording under a Creative Commons or public domain license, with its artist, license and source (ADR-0001), or
+a generated sample of the genre (`made` in `data/clips.json`). The repo holds no audio.
 
 **Reference track**:
 A fully copyrighted track that defines a genre or technique. The page links to it and holds no copy.
