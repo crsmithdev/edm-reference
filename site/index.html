@@ -34,9 +34,8 @@ cite{font-style:normal;margin-left:3px}cite a{font-size:var(--mark);vertical-ali
 /* search, the sections and the tools */
 #bar{grid-area:bar;display:flex;background:var(--land);color:#fff;min-width:0}
 #q{width:250px;flex:none;padding:0 18px;border:0;outline:0;background:none}#q::placeholder{color:#b9bdc4}#q:focus{background:#2b2e33}
-#tabs{display:flex;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}#tabs button{flex:none;padding:0 12px;font-weight:500;white-space:nowrap}#tabs small{display:none;margin-left:5px;font-size:var(--note);font-weight:400;color:#a9aeb6}#tabs .hit,#own small{display:inline}#tabs #own:not([aria-pressed=true]){color:#9cc2ff}#tabs button:hover,#tools>:hover{background:#2b2e33}#tabs button[aria-pressed=true]{background:#fff;color:#15171a}:root[data-theme=dark] #tabs button[aria-pressed=true]{background:var(--ink)}#tabs [aria-pressed=true] small{color:#4f5352}
+#tabs{display:flex;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}#tabs button{flex:none;padding:0 11px;font-weight:500;white-space:nowrap}#tabs small{margin-left:5px;font-size:var(--note);font-weight:400;color:#a9aeb6}#tabs #own:not([aria-pressed=true]){color:#9cc2ff}#tabs button:hover,#tools>:hover{background:#2b2e33}#tabs button[aria-pressed=true]{background:#fff;color:#15171a}:root[data-theme=dark] #tabs button[aria-pressed=true]{background:var(--ink)}#tabs [aria-pressed=true] small{color:#4f5352}
 #tools{display:flex;flex:none}#tools>*{display:flex;align-items:center;gap:6px;height:100%;width:auto;padding:0 12px;font-weight:500;text-decoration:none}
-@media(min-width:1640px){#tabs small{display:inline}}
 /* the list: a name and one number. The buttons of a row take the place of the number. */
 #table{grid-area:table;display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--line)}#rows{flex:1;overflow:auto;position:relative}
 #table .filt{flex:none;border-bottom:1px solid var(--line);font-size:var(--note)}#table .filt summary{display:flex;align-items:center;height:36px;padding:0 18px;cursor:pointer;list-style:none;font-weight:500}#table .filt summary::-webkit-details-marker{display:none}#table .filt summary:hover{background:var(--lift)}#table .filt summary::after{content:"+";width:12px;text-align:right;font-size:var(--text)}#table .filt[open] summary::after{content:"−"}#table .filt .count{margin-right:auto;color:var(--soft);font-weight:400;font-variant-numeric:tabular-nums}#table .filt.on .count{color:var(--ink);font-weight:600}#table .filt>.link{margin:6px 18px 12px}#table .filt:not(.on)>.link{display:none}
@@ -163,6 +162,7 @@ select{appearance:none;border:0;outline:0;cursor:pointer;background:url("data:im
 :root{--dock-bg:var(--page);--dock-field:var(--lift);--dock-sunk:var(--lift);--dock-ink:var(--ink);--dock-muted:var(--soft);--dock-rule:var(--line);--dock-accent:var(--acc);--dock-font:Familjen,sans-serif}
 #dock-host{flex-direction:row-reverse!important;right:14px!important;bottom:10px!important}
 #main{padding-bottom:58px}.full #main{padding-bottom:0}
+@media(min-width:901px) and (max-width:1439px){#tabs button{line-height:1.15}#tabs small{display:block;margin:0}}
 @media(max-width:1180px){#tabs button{padding:0 9px}#q{width:200px}#deck .acts .btn span{display:none}#deck .acts .btn{padding:0 8px}}
 @media(max-width:900px){
 body{grid:auto auto minmax(0,1fr)/minmax(0,1fr);grid-template-areas:"bar" "main" "table"}
