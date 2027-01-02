@@ -38,6 +38,9 @@ A desktop browser beside a DAW, often in a short window (about 1280 by 613 CSS p
 - The Prompt tab mixes genres, by hand, by fit (lineage, family, tempo, shared patterns) or at random. The rule stays: one item
   from each in turn, repeats skipped, only the first tempo and key kept, 1,000 characters. The user can then move and remove
   words, drop repeats, arrange them, or clean up a prompt of their own.
+  The words come without repeats and in order. A distance setting picks from the same family, any family or other families.
+  Each ingredient can be locked or picked again. An instrumental switch, the words to leave out and the cues for structure and
+  lyrics start from the first genre, and the user can change them.
 - The Genres list shows the 757 full entries, and a filter adds the short ones or keeps those with 3, 4 or 5 sourced fields.
 - Two or three genres compare on one screen, and a map places the 757 full entries by year and tempo.
 - Section lengths, tempo, minor keys and loudness come from open datasets, for the styles that those cover.

@@ -37,9 +37,10 @@ const store=()=>{try{localStorage.examples=JSON.stringify(given)}catch{}};
 /** Sends each example that has not left this browser. */
 async function sendAll(){for(const x of given.filter(x=>!x.sent)){try{await deliver(x);x.sent=true;delete x.why}catch(err){x.why=err.message;break}}store()}
 
-function askBetter(id){
+/** Asks for a better example. `about` is the explanation of the part, which a touch screen shows only here. */
+function askBetter(id,about=''){
  const [part,name]=split(id),box=$('#better');
- box.innerHTML=`<form method="dialog"><h3>Better ${PARTS[part].toLowerCase()} for ${esc(name)}</h3><p class="note">${esc(nowOf(byName.get(name).full,part))}</p>
+ box.innerHTML=`<form method="dialog"><h3>Better ${PARTS[part].toLowerCase()} for ${esc(name)}</h3><p class="note">${esc(nowOf(byName.get(name).full,part))}</p>${about?note(about):''}
  <label>Link or file path<input name="link" autocomplete="off" placeholder="https://"></label>
  <label>Or describe it<textarea name="text" rows="4"></textarea></label>
  <label>Rights<select name="rights">${RIGHTS.map(r=>`<option>${r}</option>`).join('')}</select></label>
